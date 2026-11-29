@@ -1,0 +1,26 @@
+{
+  "environment": "prod",
+  "storeId": "STO_2wJaDltxfD7acBzbHTmGF5",
+  "saved": false,
+  "changes": [
+    {
+      "productId": "PROD_3KCp093KTM7k60pjeQA5Ol",
+      "oldCredits": 60,
+      "newCredits": 80,
+      "amountUSD": "12.99"
+    },
+    {
+      "productId": "PROD_6za5jnw3ln7Dh6OT1cZvN8",
+      "oldCredits": 150,
+      "newCredits": 300,
+      "amountUSD": "29.99"
+    }
+  ],
+  "unchanged": [
+    "prices",
+    "tax category",
+    "product IDs",
+    "20-credit product",
+    "subscription products"
+  ]
+}

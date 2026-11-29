@@ -1,0 +1,192 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "",
+        "width": 512,
+        "height": 512
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "ゴーストマネキン",
+          "url": "/ghost-mannequin"
+        },
+        {
+          "title": "平置き",
+          "url": "/flat-lay"
+        },
+        {
+          "title": "料金",
+          "url": "/pricing"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "マイ画像",
+          "url": "/my-images",
+          "icon": "Images"
+        },
+        {
+          "title": "お支払い",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "use_cases_title": "活用シーン",
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "",
+      "description": "手元にある服の写真から、ゴーストマネキンと平置きの商品画像を。",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "",
+        "width": 512,
+        "height": 512
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "ツール",
+          "children": [
+            {
+              "title": "ゴーストマネキン",
+              "url": "/ghost-mannequin"
+            },
+            {
+              "title": "平置き",
+              "url": "/flat-lay"
+            },
+            {
+              "title": "料金",
+              "url": "/pricing"
+            }
+          ]
+        },
+        {
+          "title": "運営",
+          "children": [
+            {
+              "title": "私たちについて",
+              "url": "/about"
+            },
+            {
+              "title": "お問い合わせ",
+              "url": "/contact"
+            },
+            {
+              "title": "プライバシー",
+              "url": "/privacy-policy"
+            },
+            {
+              "title": "利用規約",
+              "url": "/terms-of-service"
+            },
+            {
+              "title": "コンテンツ利用ポリシー",
+              "url": "/acceptable-use-policy"
+            }
+          ]
+        }
+      ]
+    },
+    "copyright": "All rights reserved."
+  },
+  "skip": "本文へスキップ",
+  "menu_open": "メニューを開く",
+  "menu_close": "メニューを閉じる",
+  "nav": {
+    "tools": "ツール",
+    "use_cases": "活用シーン",
+    "examples": "作例",
+    "guides": "ガイド",
+    "pricing": "料金",
+    "by_problem": "写真の状態から",
+    "by_platform": "販売先から",
+    "by_task": "目的から選ぶ",
+    "all_use_cases": "すべての活用シーン",
+    "all_examples": "すべての作例",
+    "ghost_desc": "マネキン・ハンガー・平置きの写真からゴーストマネキン画像に",
+    "flat_desc": "マネキン・ハンガー・着用写真から真上から見た平置き画像に",
+    "solutions": "ソリューション",
+    "learn": "学ぶ",
+    "all_guides": "すべてのガイド",
+    "recolor": "服の色を変える",
+    "recolor_desc": "商品画像を最大 6 色に。1 色ごとに 1 枚の画像",
+    "onmodel": "AIモデル着用",
+    "onmodel_desc": "女性・男性・大きいサイズ・キッズのモデルに着せる"
+  },
+  "hub": {
+    "home": {
+      "use_cases": {
+        "title": "写真の状態や販売先から選ぶ",
+        "intro": "解決したい悩み、または出品先を選んでください。",
+        "all": "すべての活用シーン"
+      },
+      "all_examples": "すべての作例を見る",
+      "guides": {
+        "title": "ガイド",
+        "all": "すべてのガイド"
+      },
+      "sized_for": "対応プラットフォーム",
+      "showcase": {
+        "title": "ドラッグで比較。レタッチなし。",
+        "intro": "ハンガー、平置き、マネキン。3種類の写真で撮った3着です。境界線をドラッグして、元写真と未加工の結果を比べられます。",
+        "drag": "{garment}の元写真と結果を比較",
+        "changed": "AIが変えたところ"
+      }
+    },
+    "tool": {
+      "use_cases": "このツールの活用シーン",
+      "all_examples": "すべての作例を見る",
+      "sample_note": "元画像と仕上がりを比較し、襟元・プリント・生地の細部をご確認ください。"
+    }
+  },
+  "conversion": {
+    "title": "小さなアパレルショップのために",
+    "start_title": "同じような服の写真はありますか？",
+    "start_note": "ご自身の服でお試しください。鮮明なメイン写真が1枚あれば開始できます。襟元や別角度の参考写真は任意です。",
+    "try": "自分の写真で試す",
+    "benefits": [
+      {
+        "title": "手元の写真から始める",
+        "body": "ハンガー・マネキン・平置きの鮮明な写真1枚で始められます。見えない部分には、必要に応じて参考写真を追加できます。"
+      },
+      {
+        "title": "まず1着、その後まとめて",
+        "body": "まず1着で仕上がりを確認し、同じ設定で最大10枚をまとめて処理。公開前に、それぞれ実物と見比べてください。"
+      },
+      {
+        "title": "必要な分だけ購入",
+        "body": "[[pack1Price]]でStandardを[[pack1Images]]回生成できます。買い切りで自動更新なし。クレジットは[[pack1Days]]日間有効で、再生成にもクレジットを使います。"
+      }
+    ],
+    "detail_title": "購入前に細部を確認",
+    "detail_note": "元画像と仕上がりを比較し、襟元・プリント・生地の細部をご確認ください。",
+    "detail_labels": [
+      "襟元",
+      "プリント",
+      "生地"
+    ],
+    "open": "細部を比較"
+  }
+}

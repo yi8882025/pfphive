@@ -1,0 +1,192 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "",
+        "width": 512,
+        "height": 512
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Ghost Mannequin",
+          "url": "/ghost-mannequin"
+        },
+        {
+          "title": "Flat Lay",
+          "url": "/flat-lay"
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "My images",
+          "url": "/my-images",
+          "icon": "Images"
+        },
+        {
+          "title": "Billing",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "use_cases_title": "Use cases",
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "",
+      "description": "Clean invisible mannequin and flat lay product photos from the clothing photos you already have.",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "",
+        "width": 512,
+        "height": 512
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Tools",
+          "children": [
+            {
+              "title": "Ghost Mannequin",
+              "url": "/ghost-mannequin"
+            },
+            {
+              "title": "Flat Lay",
+              "url": "/flat-lay"
+            },
+            {
+              "title": "Pricing",
+              "url": "/pricing"
+            }
+          ]
+        },
+        {
+          "title": "Company",
+          "children": [
+            {
+              "title": "About",
+              "url": "/about"
+            },
+            {
+              "title": "Contact",
+              "url": "/contact"
+            },
+            {
+              "title": "Privacy",
+              "url": "/privacy-policy"
+            },
+            {
+              "title": "Terms",
+              "url": "/terms-of-service"
+            },
+            {
+              "title": "Acceptable Use Policy",
+              "url": "/acceptable-use-policy"
+            }
+          ]
+        }
+      ]
+    },
+    "copyright": "All rights reserved."
+  },
+  "skip": "Skip to content",
+  "menu_open": "Open menu",
+  "menu_close": "Close menu",
+  "nav": {
+    "tools": "Tools",
+    "use_cases": "Use cases",
+    "examples": "Examples",
+    "guides": "Guides",
+    "pricing": "Pricing",
+    "by_problem": "By photo problem",
+    "by_platform": "By platform",
+    "by_task": "Start by task",
+    "all_use_cases": "All use cases",
+    "all_examples": "All examples",
+    "ghost_desc": "Mannequin, hanger or flat lay photo to an invisible-mannequin product image",
+    "flat_desc": "Mannequin, hanger or worn photo to a neat top-down flat lay",
+    "solutions": "Solutions",
+    "learn": "Learn",
+    "all_guides": "All guides",
+    "recolor": "Clothes Color Changer",
+    "recolor_desc": "A product image in up to six new colors, one image per colorway",
+    "onmodel": "AI Fashion Model",
+    "onmodel_desc": "Put a garment on women, men, plus-size or kids' models"
+  },
+  "hub": {
+    "home": {
+      "use_cases": {
+        "title": "Start from your photo or your store",
+        "intro": "Pick the problem you want to fix, or the marketplace you sell on.",
+        "all": "All use cases"
+      },
+      "all_examples": "See all examples",
+      "guides": {
+        "title": "Guides",
+        "all": "All guides"
+      },
+      "sized_for": "Sized for",
+      "showcase": {
+        "title": "Drag to compare. Nothing retouched.",
+        "intro": "Three garments, three kinds of photo: on a hanger, laid flat and on a mannequin. Drag the divider to see the original and the untouched result.",
+        "drag": "Compare the original and the result for the {garment}",
+        "changed": "What changed"
+      }
+    },
+    "tool": {
+      "use_cases": "Use cases for this tool",
+      "all_examples": "See all examples",
+      "sample_note": "Compare the original photo and result, including the neckline, print and fabric."
+    }
+  },
+  "conversion": {
+    "title": "Made for small clothing stores",
+    "start_title": "Have a similar clothing photo?",
+    "start_note": "Try your own garment. One clear main photo is enough to start; extra reference photos are optional.",
+    "try": "Try your photo",
+    "benefits": [
+      {
+        "title": "Use the photos you already have",
+        "body": "Start with one clear hanger, mannequin or flat lay photo. Optional reference photos can help with hidden details."
+      },
+      {
+        "title": "One item or a small batch",
+        "body": "Try one garment first, then process up to 10 photos with the same settings. Check each result before adding it to your store."
+      },
+      {
+        "title": "Buy only when you need more",
+        "body": "Start with [[pack1Images]] Standard generations for [[pack1Price]]. One-time payment, no automatic renewal; credits last [[pack1Days]] days. Additional versions use more credits."
+      }
+    ],
+    "detail_title": "Look closer before you decide",
+    "detail_note": "Compare the original photo and result, including the neckline, print and fabric.",
+    "detail_labels": [
+      "Neckline",
+      "Print",
+      "Fabric"
+    ],
+    "open": "Compare details"
+  }
+}

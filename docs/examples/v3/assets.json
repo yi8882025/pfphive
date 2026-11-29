@@ -1,0 +1,306 @@
+[
+  {
+    "id": "V1",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V1-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v1-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 401,
+      "top": 150,
+      "width": 451,
+      "height": 451
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V1",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V1-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v1-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 655,
+      "top": 82,
+      "width": 737,
+      "height": 737
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V2",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V2-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v2-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 364,
+      "top": 150,
+      "width": 527,
+      "height": 527
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V2",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V2-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v2-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 594,
+      "top": 123,
+      "width": 860,
+      "height": 860
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V3",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V3-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v3-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 326,
+      "top": 25,
+      "width": 577,
+      "height": 577
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V3",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V3-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v3-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 553,
+      "top": 102,
+      "width": 942,
+      "height": 942
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V4",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V4-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v4-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 339,
+      "top": 301,
+      "width": 577,
+      "height": 577
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V4",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V4-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v4-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 553,
+      "top": 492,
+      "width": 942,
+      "height": 942
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V5",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V5-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v5-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 477,
+      "top": 226,
+      "width": 251,
+      "height": 251
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V5",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V5-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v5-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 717,
+      "top": 492,
+      "width": 655,
+      "height": 655
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V6",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V6-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v6-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 477,
+      "top": 276,
+      "width": 288,
+      "height": 288
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V6",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V6-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v6-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 819,
+      "top": 512,
+      "width": 553,
+      "height": 553
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V7",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V7-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v7-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 339,
+      "top": 188,
+      "width": 577,
+      "height": 577
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V7",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V7-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v7-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 553,
+      "top": 246,
+      "width": 942,
+      "height": 942
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V8",
+    "step": "input",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V8-input-1.jpg",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "file": "public/examples/v3/v8-input.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 314,
+      "top": 113,
+      "width": 627,
+      "height": 627
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  },
+  {
+    "id": "V8",
+    "step": "ghost",
+    "attempt": 1,
+    "source": ".examples-cache/v3/V8-ghost-1.jpg",
+    "sourceWidth": 2048,
+    "sourceHeight": 2048,
+    "file": "public/examples/v3/v8-ghost.webp",
+    "width": 1024,
+    "height": 1024,
+    "crop": {
+      "left": 512,
+      "top": 102,
+      "width": 1024,
+      "height": 1024
+    },
+    "detailWidth": 640,
+    "detailHeight": 640
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "source": "/ghost-mannequin",
+    "target": "/remove-hanger-from-photo",
+    "anchors": [
+      "remove the hanger",
+      "Ghost mannequinRemove a hanger from a photoTurn a photo of clothes on a hanger into a clean product image. AI removes the hanger and hook, rounds the shoulders and puts the garment on a plain background."
+    ]
+  },
+  {
+    "source": "/flat-lay",
+    "target": "/remove-hanger-from-photo",
+    "anchors": [
+      "hanger-free product photo"
+    ]
+  },
+  {
+    "source": "/clothing-photo-editor",
+    "target": "/remove-hanger-from-photo",
+    "anchors": [
+      "remove a hanger from a clothing photo",
+      "Ghost mannequinRemove a hanger from a photoTurn a photo of clothes on a hanger into a clean product image. AI removes the hanger and hook, rounds the shoulders and puts the garment on a plain background."
+    ]
+  },
+  {
+    "source": "/guides/clothing-product-photo-requirements",
+    "target": "/remove-hanger-from-photo",
+    "anchors": [
+      "remove visible hanger hardware"
+    ]
+  },
+  {
+    "source": "/guides/clothing-product-photography-cost",
+    "target": "/remove-hanger-from-photo",
+    "anchors": [
+      "hanger removal workflow",
+      "Remove a hanger from a photo"
+    ]
+  }
+]

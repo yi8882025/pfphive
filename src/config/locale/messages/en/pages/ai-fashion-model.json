@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "title": "AI Fashion Model Generator: Clothes on Virtual Models",
+    "description": "Put your clothes on AI models: choose women, men, plus-size or kids' models by age, pick pose and framing, and get on-model product photos from one garment image."
+  },
+  "breadcrumb": "AI Fashion Model",
+  "h1": "AI Fashion Model Generator: Put Your Clothes on Virtual Models",
+  "subtitle": "Put your clothes on models without a photoshoot. Turn a ghost mannequin, flat lay or mannequin photo into on-model product photos with up to four virtual models from our library of AI women, men, plus-size and kids' models, then pick the pose, framing and background.",
+  "examples": {
+    "title": "On-Model Photo Examples",
+    "intro": "Each pair shows the garment image and the same garment on a library model, made with the live tool.",
+    "before": "Garment",
+    "after": "On model",
+    "items": {
+      "O1": {
+        "title": "Silk blouse, woman in her 20s",
+        "note": "The bow, front buttons and cuffs are kept. The satin sheen is softer than in the garment image.",
+        "alt": "Champagne silk tie-neck blouse on an AI model in her 20s"
+      },
+      "O2": {
+        "title": "Oxford shirt, man in his 30s, head to knee",
+        "note": "The button-down collar and chest pocket are kept; the neck label is hidden when worn.",
+        "alt": "Ivory oxford shirt on an AI model in his 30s, framed to the knee"
+      },
+      "O3": {
+        "title": "Printed T-shirt, girl aged 7",
+        "note": "The print keeps its colors and is drawn smaller to suit a child's size. Fit is an illustration.",
+        "alt": "Printed T-shirt on a 7-year-old AI model"
+      },
+      "O4": {
+        "title": "Rib-knit dress, plus-size model, walking",
+        "note": "The ribbing, square neckline and midi length are kept; the drape follows the walking pose.",
+        "alt": "Teal rib-knit midi dress on a plus-size AI model, walking pose"
+      }
+    }
+  },
+  "how": {
+    "title": "How to Put Clothes on a Model with AI",
+    "steps": [
+      {
+        "title": "Start from your garment image",
+        "description": "Use a ghost mannequin, flat lay or color result (Put on a model under it), or upload a mannequin or hanger photo. The garment type is detected automatically, including two-piece sets, or you can choose it."
+      },
+      {
+        "title": "Choose models and settings",
+        "description": "Filter by gender, age and body, pick up to four models, then choose framing, pose, background and ratio."
+      },
+      {
+        "title": "Check and download",
+        "description": "Compare each photo with the garment image, then download 2048 px images for your listings."
+      }
+    ]
+  },
+  "best": {
+    "title": "When On-Model Photos Work Best",
+    "intro": "The tool keeps the garment from your image and shows it on a library model. These inputs give the most reliable results.",
+    "items": [
+      {
+        "title": "A clean garment image",
+        "body": "Ghost mannequin and flat lay results show the whole garment clearly, so the AI has the least to guess."
+      },
+      {
+        "title": "The right garment type",
+        "body": "Tops and jackets are worn with the model's plain trousers, bottoms with a plain white t-shirt, and dresses replace both."
+      },
+      {
+        "title": "The same models across a collection",
+        "body": "Each library model's photo is used as the reference for every image, so the face and body stay consistent and a whole collection can share one or two models."
+      }
+    ]
+  },
+  "limits": {
+    "title": "What the AI Changes and What It Keeps",
+    "paragraphs": [
+      "The AI is told to keep the garment's color, fabric, print, collar, buttons, pockets and lengths, and to keep the model's face, body and age. It draws how the garment drapes on the body, which your image cannot show.",
+      "The fit is an illustration, not a measurement: a garment can look longer, shorter or looser than it really is on a person of that size. Fine prints, small text and sheer fabric can change. Describe real sizes and fit in your listing and keep real close-up photos.",
+      "Models come only from our library: the person in your garment photo, if there is one, is never used. Underwear, swimwear and sleepwear are not supported. Children's models are used for regular children's clothing in neutral catalog poses."
+    ]
+  },
+  "check": {
+    "title": "Check Each Photo Before You Publish",
+    "intro": "On-model photos set buyers' expectations about fit. Before you use one, compare it with the garment.",
+    "items": [
+      {
+        "title": "Details",
+        "body": "Count buttons and pockets and check collar, print, logo and hem against the garment image."
+      },
+      {
+        "title": "Length and fit",
+        "body": "Check that sleeve and hem lengths look plausible, and state the model size and real measurements in your listing if you have them."
+      },
+      {
+        "title": "Disclosure",
+        "body": "These are AI-generated models. Follow your marketplace's rules on generated images and don't present them as real customer photos."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing",
+    "body": "Standard uses 2 credits per generation. Each new version uses another 2 credits. Failed generations return the full charge automatically. Sign in with email or Google. New accounts can try 1 Standard image (2 trial credits).",
+    "link": "See pricing"
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "Are the models real people?",
+        "answer": "No. Every model in the library is AI-generated. The model's photo is used as the reference each time, so the face and body stay consistent across your photos."
+      },
+      {
+        "question": "What is a virtual model?",
+        "answer": "An AI-generated person used to show clothes in product photos. Ours come from a fixed library, so each model looks the same across your catalog."
+      },
+      {
+        "question": "Is an AI model cheaper than a model photoshoot?",
+        "answer": "Standard uses 2 credits per generation. Each new version uses another 2 credits. Failed generations return the full charge automatically."
+      },
+      {
+        "question": "Is this an AI photoshoot for my clothing?",
+        "answer": "For product photos, yes: you get studio-style images of AI-generated models wearing your garment, without booking a shoot. It does not edit photos of real people; the library models are the only people it shows."
+      },
+      {
+        "question": "Can I put clothes on a model from a flat lay photo?",
+        "answer": "Yes. Flat lay, ghost mannequin, mannequin and hanger images all work. Flat lays and ghost mannequin results give the clearest view of the garment, so the AI has the least to guess."
+      },
+      {
+        "question": "Can I upload my own model or a photo of a person?",
+        "answer": "You can't choose a person from your photos as the model: models come only from our library. Your garment photo can show someone wearing the clothes, for example a supplier photo; only the clothing is used, and the person is replaced by the library model you choose."
+      },
+      {
+        "question": "Which models can I choose?",
+        "answer": "Women and men in their 20s, 30s to 40s and 50s and over, plus-size women and men, and girls and boys aged about 4, 7 and 11."
+      },
+      {
+        "question": "Which garments work?",
+        "answer": "Tops, jackets and coats, trousers and skirts, dresses and one-pieces, and sets of a top and a bottom: both pieces are put on the model. Underwear, swimwear and sleepwear are not supported."
+      },
+      {
+        "question": "Does the photo show the real fit?",
+        "answer": "No. The AI draws a plausible drape, not the garment's measured fit. Use the photos to show style and color, and give real sizes and measurements in your listing."
+      },
+      {
+        "question": "What size are the downloads?",
+        "answer": "2048 px on the short edge, in 3:4, 4:5 or 1:1, as JPG."
+      }
+    ]
+  },
+  "cross": {
+    "title": "Start With a Ghost Mannequin Image",
+    "before": "On-model photos work best from a clean garment image. Make one with the ",
+    "anchor": "ghost mannequin generator",
+    "after": ", then put it on a model.",
+    "url": "/ghost-mannequin"
+  },
+  "virtual": {
+    "title": "What Is a Virtual Model?",
+    "paragraphs": [
+      "A virtual model is an AI-generated person used to show clothes, instead of a model booked for a photoshoot. Our library models are generated people with fixed faces and bodies, so the same virtual model can wear every item in a collection.",
+      "Compared with a fashion model photoshoot, there is no booking, studio, styling or retouching, and you can show the same garment on several ages and sizes in minutes. What you give up is real fit: a photoshoot shows how the garment actually sits on a body, while an AI model shows a plausible drape.",
+      "Many stores use both: real model photos for hero items and campaigns, and clothes on virtual models to show every product and colorway consistently."
+    ]
+  },
+  "best_for": "For clothing sellers who want an on-model view from a garment photo, choose up to four preset library models in one run. This workflow suits exploring product presentation without photographing a person. People uploads are not supported. Check garment fit, proportions and print against the real item before using the images."
+}

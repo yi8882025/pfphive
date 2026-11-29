@@ -1,0 +1,43 @@
+{
+  "fullSQLiteSuite": {
+    "tests": 164,
+    "passed": 164,
+    "failed": 0
+  },
+  "additionalFinalCleanupSuite": {
+    "tests": 4,
+    "passed": 4,
+    "failed": 0
+  },
+  "finalAuthAndSecuritySubset": {
+    "tests": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "noDatabaseBaseline": {
+    "ref": "6e88a9b",
+    "tests": 145,
+    "passed": 133,
+    "failed": 12
+  },
+  "noDatabaseCurrentOldTests": {
+    "tests": 145,
+    "passed": 133,
+    "failed": 12
+  },
+  "sameBaselineFailures": true,
+  "baselineFailures": [
+    "Google-only signup grants one Standard trial exactly once without email auth or a mail provider",
+    "a clothing-shop mailbox can retry delivery, verify and receive its trial once",
+    "a new third-party identity (Google) without a verified email is never promoted or given trial credits",
+    "initial roles reject reserved names and custom roles with admin permissions, at save and signup",
+    "isolated administrator password flow preserves Google-only and existing authorization",
+    "missing event table never interrupts real generation or atomic payment ledger operations",
+    "partial credential cleanup cannot leave old sessions on a retry",
+    "tests/trial-purchase.test.ts",
+    "unverified password signup + real third-party callback (github)",
+    "unverified password signup + real third-party callback (google)",
+    "verification-required signup is recovered by third-party login (Google) without sending an email",
+    "verified password signup + real third-party callback (google)"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "desktop-chrome",
+    "pricing": true,
+    "threePackCheckouts": true,
+    "standardOnly": true,
+    "trialStandard": true,
+    "successfulResultStarter": true,
+    "insufficientCreditsStarter": true,
+    "errors": []
+  },
+  {
+    "name": "android-chrome-emulation",
+    "pricing": true,
+    "threePackCheckouts": true,
+    "standardOnly": true,
+    "trialStandard": true,
+    "successfulResultStarter": true,
+    "insufficientCreditsStarter": true,
+    "errors": []
+  },
+  {
+    "name": "ios-safari-webkit-emulation",
+    "pricing": true,
+    "threePackCheckouts": true,
+    "standardOnly": true,
+    "trialStandard": true,
+    "successfulResultStarter": true,
+    "insufficientCreditsStarter": true,
+    "errors": []
+  }
+]

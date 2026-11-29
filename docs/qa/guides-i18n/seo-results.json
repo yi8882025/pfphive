@@ -1,0 +1,374 @@
+{
+  "pages": [
+    {
+      "path": "/guides",
+      "status": 200,
+      "h1": 1,
+      "title": "Clothing photo guides | Ghost Mannequin Tool",
+      "titleLength": 44,
+      "descriptionLength": 126,
+      "hreflang": 7,
+      "schema": ["BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Ghost Mannequin vs Flat Lay: Which Should You Use?",
+      "titleLength": 50,
+      "descriptionLength": 121,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "h1": 1,
+      "title": "How to Photograph Clothes for Ghost Mannequin Images",
+      "titleLength": 52,
+      "descriptionLength": 135,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "h1": 1,
+      "title": "Clothing Photo Requirements: Shopify, Etsy and Amazon",
+      "titleLength": 53,
+      "descriptionLength": 131,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "How to Shoot a Clothing Flat Lay at Home",
+      "titleLength": 40,
+      "descriptionLength": 129,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/guides/clothing-product-photography-cost",
+      "status": 200,
+      "h1": 1,
+      "title": "How Much Does Clothing Product Photography Cost?",
+      "titleLength": 48,
+      "descriptionLength": 153,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/zh/guides",
+      "status": 200,
+      "h1": 1,
+      "title": "服装商品图指南 | Ghost Mannequin Tool",
+      "titleLength": 30,
+      "descriptionLength": 50,
+      "hreflang": 7,
+      "schema": ["BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/zh/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "隐形模特还是平铺：服装商品图怎么选",
+      "titleLength": 17,
+      "descriptionLength": 42,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/zh/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "h1": 1,
+      "title": "隐形模特原图怎么拍：服装拍摄指南",
+      "titleLength": 16,
+      "descriptionLength": 40,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/zh/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "h1": 1,
+      "title": "Shopify、Etsy、Amazon 服装商品图要求",
+      "titleLength": 27,
+      "descriptionLength": 33,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/zh/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "在家拍服装平铺图：手机拍摄指南",
+      "titleLength": 15,
+      "descriptionLength": 40,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/zh/guides/clothing-product-photography-cost",
+      "status": 200,
+      "h1": 1,
+      "title": "服装商品摄影要多少钱？",
+      "titleLength": 11,
+      "descriptionLength": 47,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/es/guides",
+      "status": 200,
+      "h1": 1,
+      "title": "Guías de fotos de ropa | Ghost Mannequin Tool",
+      "titleLength": 45,
+      "descriptionLength": 121,
+      "hreflang": 7,
+      "schema": ["BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/es/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Maniquí invisible o foto en plano: ¿cuál elegir?",
+      "titleLength": 48,
+      "descriptionLength": 99,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/es/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "h1": 1,
+      "title": "Cómo fotografiar ropa para un maniquí invisible",
+      "titleLength": 47,
+      "descriptionLength": 108,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/es/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "h1": 1,
+      "title": "Fotos de ropa: requisitos de Shopify, Etsy y Amazon",
+      "titleLength": 51,
+      "descriptionLength": 108,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/es/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Cómo hacer fotos de ropa en plano en casa",
+      "titleLength": 41,
+      "descriptionLength": 112,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/es/guides/clothing-product-photography-cost",
+      "status": 200,
+      "h1": 1,
+      "title": "Cuánto cuesta fotografiar ropa para una tienda",
+      "titleLength": 46,
+      "descriptionLength": 108,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/pt/guides",
+      "status": 200,
+      "h1": 1,
+      "title": "Guias de fotos de roupas | Ghost Mannequin Tool",
+      "titleLength": 47,
+      "descriptionLength": 106,
+      "hreflang": 7,
+      "schema": ["BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/pt/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Manequim invisível ou flat lay: qual foto usar?",
+      "titleLength": 47,
+      "descriptionLength": 102,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/pt/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "h1": 1,
+      "title": "Como fotografar roupas para manequim invisível",
+      "titleLength": 46,
+      "descriptionLength": 102,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/pt/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "h1": 1,
+      "title": "Fotos de roupa: regras de Shopify, Etsy e Amazon",
+      "titleLength": 48,
+      "descriptionLength": 94,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/pt/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Como fotografar roupas em flat lay em casa",
+      "titleLength": 42,
+      "descriptionLength": 106,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/pt/guides/clothing-product-photography-cost",
+      "status": 200,
+      "h1": 1,
+      "title": "Quanto custa fotografar roupas para uma loja?",
+      "titleLength": 45,
+      "descriptionLength": 96,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/vi/guides",
+      "status": 200,
+      "h1": 1,
+      "title": "Hướng dẫn ảnh quần áo | Ghost Mannequin Tool",
+      "titleLength": 44,
+      "descriptionLength": 107,
+      "hreflang": 7,
+      "schema": ["BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/vi/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Ảnh ma-nơ-canh ẩn hay ảnh trải phẳng?",
+      "titleLength": 37,
+      "descriptionLength": 95,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/vi/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "h1": 1,
+      "title": "Cách chụp quần áo để tạo ảnh ma-nơ-canh ẩn",
+      "titleLength": 42,
+      "descriptionLength": 108,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/vi/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "h1": 1,
+      "title": "Yêu cầu ảnh quần áo: Shopify, Etsy và Amazon",
+      "titleLength": 44,
+      "descriptionLength": 83,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/vi/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "Cách chụp quần áo trải phẳng tại nhà",
+      "titleLength": 36,
+      "descriptionLength": 88,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/vi/guides/clothing-product-photography-cost",
+      "status": 200,
+      "h1": 1,
+      "title": "Chụp ảnh quần áo bán hàng tốn bao nhiêu?",
+      "titleLength": 40,
+      "descriptionLength": 100,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/ja/guides",
+      "status": 200,
+      "h1": 1,
+      "title": "服の商品写真ガイド | Ghost Mannequin Tool",
+      "titleLength": 32,
+      "descriptionLength": 54,
+      "hreflang": 7,
+      "schema": ["BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/ja/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "ゴーストマネキンと平置き、商品写真はどちら？",
+      "titleLength": 22,
+      "descriptionLength": 37,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/ja/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "h1": 1,
+      "title": "ゴーストマネキン用の服の写真を撮るには",
+      "titleLength": 19,
+      "descriptionLength": 43,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/ja/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "h1": 1,
+      "title": "服の商品画像要件：Shopify・Etsy・Amazon",
+      "titleLength": 28,
+      "descriptionLength": 40,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/ja/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "h1": 1,
+      "title": "自宅で服の平置き写真を撮る方法",
+      "titleLength": 15,
+      "descriptionLength": 41,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    },
+    {
+      "path": "/ja/guides/clothing-product-photography-cost",
+      "status": 200,
+      "h1": 1,
+      "title": "服の商品撮影はいくらかかる？",
+      "titleLength": 14,
+      "descriptionLength": 47,
+      "hreflang": 7,
+      "schema": ["Article", "BreadcrumbList", "Organization", "WebSite"]
+    }
+  ],
+  "guideSitemapUrls": 30,
+  "uniqueInternalLinks": 132,
+  "sourceLinkParity": "all 25 translations",
+  "costUsd": 0,
+  "backgroundCapabilityAudit": {
+    "ghost": ["white", "lightgray"],
+    "flatlay": ["white", "lightgray", "wood", "linen"],
+    "translatedRequirementsChecked": ["zh", "es", "pt", "vi", "ja"],
+    "result": "flatlay wood/linen generator options restored; English content unchanged"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "White Background Clothing Photos for Amazon, Etsy and Shopify",
+    "description": "Turn mannequin, hanger, flat lay or worn clothing photos into AI-generated white background product images, 2048 px, for Amazon, Etsy and Shopify."
+  },
+  "anchor": "White background clothing photos",
+  "breadcrumb": "White background",
+  "h1": "White Background Photos for Clothing",
+  "subtitle": "Upload a mannequin, hanger, flat lay or worn photo and get a new AI-generated product image on white, centered with the same padding every time. The AI redraws the garment, so check color, print and details before you publish.",
+  "generate_label": "Make a white background photo",
+  "sections": [
+    {
+      "title": "How the White Background Is Made",
+      "paragraphs": [
+        "This is not a cut-out. The AI draws a new product image of your garment on white, then post-processing trims it, centers it with your padding and places it on a #FFFFFF canvas. Because the garment is redrawn, colors, prints, lettering, buttons, labels and shape can change.",
+        "Sometimes the AI paints its own gray backdrop that can't be trimmed cleanly. In that case the tool keeps the AI's frame instead of leaving a visible box, and the background may not be pure white, so look at the corners before you upload to a marketplace.",
+        "An existing flat lay photo is rebuilt as a three-dimensional ghost mannequin image. There is currently no option that keeps your flat lay exactly as shot and only replaces its background."
+      ]
+    },
+    {
+      "title": "White Garments on a White Background",
+      "paragraphs": [
+        "A white shirt on a pure white background can lose its outline, especially along the shoulders and sleeves where the fabric is lightest. On a product grid it then looks like a floating collar and buttons.",
+        "Two settings help. Light gray (#F2F2F2) keeps the edge visible while the page still reads as white. Or keep pure white and make a flat lay instead: the flat lay tool can add a soft shadow under the garment, which carries the outline on white. If a marketplace requires pure white for the main image, use it there and light gray for your own store."
+      ]
+    },
+    {
+      "title": "Marketplace Basics",
+      "items": [
+        {
+          "title": "Amazon",
+          "body": "Main images need a pure white background, and apparel main images shouldn't show a visible mannequin or hanger. Ghost mannequin, flat lay or on-model are the usual styles. Check your category's current style guide in Seller Central."
+        },
+        {
+          "title": "Etsy",
+          "body": "Etsy recommends images at least 2000 px on the shortest side. Every download here is 2048 px on the short edge, in 1:1, 4:5 or 3:4."
+        },
+        {
+          "title": "Shopify",
+          "body": "Shopify suggests square images at 2048 × 2048 for product photos. What matters most is one ratio across a collection, so product grids line up."
+        }
+      ]
+    },
+    {
+      "title": "The Same Spacing on Every Product",
+      "paragraphs": [
+        "Padding decides how much of the frame the garment fills: Tight uses about 90% of the canvas, Standard about 85% and Loose about 75%. Pick one and the tool remembers it, so a T-shirt and a long dress end up sized the same way in your listings.",
+        "Marketplace rules change, and some categories have their own. Treat the list above as a starting point and check the current requirements for where you sell."
+      ]
+    },
+    {
+      "title": "Official sources · checked 2026-11-13",
+      "paragraphs": [
+        "No approval is guaranteed. Check the current rules for your marketplace and category, the actual product and every generated detail."
+      ],
+      "links": [
+        {
+          "title": "Amazon",
+          "href": "https://m.media-amazon.com/images/G/39/help/Clothing_Styleguide_EN_AE._CB1198675309_.pdf"
+        },
+        {
+          "title": "Etsy",
+          "href": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop"
+        },
+        {
+          "title": "Shopify",
+          "href": "https://help.shopify.com/en/manual/products/product-media/product-media-types"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "White Background FAQ",
+    "items": [
+      {
+        "question": "Is the background really pure white?",
+        "answer": "Usually. The garment is placed on a #FFFFFF canvas after generation. When the AI paints a gray backdrop that can't be trimmed, the tool keeps that frame instead, so check the corners of each image."
+      },
+      {
+        "question": "Will my image pass Amazon's review?",
+        "answer": "No approval is guaranteed. Check the current rules for your marketplace and category, the actual product and every generated detail."
+      },
+      {
+        "question": "Can I add a shadow?",
+        "answer": "Ghost mannequin images have no shadow, which suits main images. If you want a soft shadow, the flat lay tool offers one on white."
+      },
+      {
+        "question": "Can I get a transparent background instead?",
+        "answer": "Not in this tool. It makes white or light gray JPGs, the backgrounds marketplaces ask for. If you need a cut-out for an ad layout, run the white result through a background remover."
+      },
+      {
+        "question": "What sizes can I download?",
+        "answer": "2048 × 2048 for 1:1, 2048 × 2560 for 4:5 and 2048 × 2731 for 3:4."
+      }
+    ]
+  },
+  "related_title": "More ways to use it"
+}

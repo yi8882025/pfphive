@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "title": "Remove Mannequin From Photo, Including Jackets and Coats",
+    "description": "Remove the mannequin from a clothing photo, including the neck, arms and stand. AI fills in the inner neck so the garment looks worn by an invisible form."
+  },
+  "anchor": "Remove a mannequin from a photo",
+  "breadcrumb": "Remove mannequin",
+  "h1": "Remove the Mannequin From Your Clothing Photo",
+  "subtitle": "Upload a photo of a garment on a mannequin or dress form. The AI removes the mannequin, its neck and stand, and fills in the inside collar. For a jacket or coat, add an inside-collar reference photo in Single item processing at no extra credit cost, then compare the neckline with your reference. Output is [[outputShortEdge]] px on the short edge in [[outputRatios]].",
+  "generate_label": "Remove the mannequin",
+  "sections": [
+    {
+      "title": "Why a Background Remover Isn't Enough",
+      "paragraphs": [
+        "Most background removers keep everything in the foreground, and the mannequin is in the foreground. You get the garment cut out, but the mannequin's neck still sticks out of the collar, or there is an empty hole where it used to be.",
+        "Removing a mannequin properly means two jobs: taking out every part of the form, and drawing what would be behind it: the inside of the back neck, the lining of a hood, the inner collar of a shirt. That second part is what editors spend the most time on when they build a ghost mannequin image by hand, and it's what this tool does for you."
+      ]
+    },
+    {
+      "title": "What Happens to Your Photo",
+      "steps": [
+        {
+          "title": "The mannequin goes",
+          "body": "The torso, neck, arms and stand are removed, including the parts showing through armholes and under the hem."
+        },
+        {
+          "title": "The neck is filled in",
+          "body": "The inner back of the neck is drawn in so the garment has depth, like it's worn by an invisible body. Back views skip this, because you wouldn't see it from behind."
+        },
+        {
+          "title": "The frame is set",
+          "body": "The garment is centered on your chosen background, with the aspect ratio and padding you pick, and exported at 2048 px on the short edge."
+        }
+      ]
+    },
+    {
+      "title": "Mannequins That Work Well, and Ones That Don't",
+      "items": [
+        {
+          "title": "Works well",
+          "body": "White, light gray or clear torsos and dress forms, shot straight on in even light, with the whole garment in frame from collar to hem."
+        },
+        {
+          "title": "Works, with care",
+          "body": "Mannequins with arms or a head. They're removed too, but sleeves that were pulled over arms can come out a little stiff. Check the sleeves before you publish."
+        },
+        {
+          "title": "Avoid",
+          "body": "Black or printed mannequins that blend into dark garments, heavy shadows behind the form, and photos that crop the hem or a sleeve."
+        }
+      ]
+    },
+    {
+      "title": "What to Check Before You Publish",
+      "items": [
+        {
+          "title": "Inside of the neck",
+          "body": "This part is drawn, because the mannequin hides it in your photo. Look for a neck label or printed text your garment doesn't have, and a lining color that doesn't match. If your real label matters, add a close-up photo of it to the listing."
+        },
+        {
+          "title": "Sleeves and armholes",
+          "body": "On mannequins with arms, check that both sleeves are the same length and that no skin-colored or white patches are left inside the armholes."
+        },
+        {
+          "title": "Hem and stand",
+          "body": "Where the stand met the garment, the hem should be a clean, continuous edge. Long dresses on a dress form are the case to look at most closely."
+        },
+        {
+          "title": "Color",
+          "body": "Hold the result next to the garment in daylight. A photo taken under warm room light can carry that tint into the result, and the fix is a better-lit photo, not more edits."
+        }
+      ]
+    },
+    {
+      "title": "What It Keeps",
+      "paragraphs": [
+        "The AI regenerates the whole image. Garment color, prints, lettering, stitching and shape may change. The inner neck is AI-drawn and may not match your garment's real lining, and it sometimes gets a neck label with made-up text. Compare the result with the product before you publish it, and remove anything your garment doesn't have."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Remove Mannequin FAQ",
+    "items": [
+      {
+        "question": "Does it remove the mannequin's stand and pole too?",
+        "answer": "Yes. The stand, pole and base are removed along with the torso. If the stand is hidden behind a long dress, nothing needs removing there, but the generated hem still needs checking."
+      },
+      {
+        "question": "Does it work with a dress form or tailor's dummy?",
+        "answer": "Yes. Choose Mannequin under \"What does your photo show?\". Dress forms with a fabric cover work well as long as the cover doesn't match the garment's color."
+      },
+      {
+        "question": "Can I keep the mannequin and only change the background?",
+        "answer": "No. This tool always removes the mannequin. If you want the mannequin in the picture, a plain background remover is the better fit."
+      },
+      {
+        "question": "Can I make several garments look the same?",
+        "answer": "Yes. The tool remembers your background, aspect ratio and padding, so every photo you upload afterwards comes out with the same framing."
+      },
+      {
+        "question": "What if the result still shows part of the mannequin?",
+        "answer": "Try again creates a new generation and uses another 2 credits. If a finished image isn't usable, contact us with it and we'll take a look."
+      },
+      {
+        "question": "Can AI remove the mannequin neck and arms?",
+        "answer": "The ghost mannequin workflow is designed to remove the visible form, including its neck and arms, and reconstruct garment areas they covered. Inspect the neckline and sleeve openings: hidden fabric is generated and may not match the real garment. A collar-interior reference can help in single-item processing."
+      },
+      {
+        "question": "Can it remove a mannequin stand or support pole?",
+        "answer": "The AI is instructed to remove the mannequin and its stand. If a pole overlaps a hem or skirt, that area must be reconstructed. Check for remaining supports and changed edges before publishing; another generation is charged again."
+      },
+      {
+        "question": "Will a dress keep its shape after removing the mannequin?",
+        "answer": "The tool aims to retain the dress silhouette while showing it on an invisible body, but exact shape preservation is not guaranteed. Keep the full dress in frame and compare the waist, skirt volume, hem length and sheer or lace panels against the original. Use original detail photos alongside the generated image when accuracy matters."
+      }
+    ]
+  },
+  "related_title": "More ways to use it",
+  "task_navigation": {
+    "label": "Jacket and coat photo workflow",
+    "links": [
+      {
+        "title": "View pricing",
+        "href": "/pricing"
+      },
+      {
+        "title": "Edit mannequin photos in bulk",
+        "href": "/batch-clothing-photo-editor"
+      }
+    ]
+  }
+}

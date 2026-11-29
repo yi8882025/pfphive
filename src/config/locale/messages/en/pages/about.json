@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "About",
+    "description": "Who we are and why we build AI tools that turn existing clothing photos into clean ghost mannequin and flat lay product images."
+  },
+  "h1": "About",
+  "intro": "Ghost Mannequin Tool is an AI web app for clothing sellers that turns garment photos into ghost mannequin and flat lay product images, with clothing recoloring and preset fashion models on the same account.",
+  "blocks": [
+    {
+      "title": "Why we built this",
+      "paragraphs": [
+        "Most small clothing sellers already have photos of their products: on a mannequin, on a hanger, laid on a bed or worn. What they don't have is the time or budget to turn those into the clean, consistent product images that stores and marketplaces reward.",
+        "Ghost mannequin photos normally need a mannequin with removable parts, two shots per garment and careful editing. Flat lays need space, a steady overhead camera and patience. We wanted a way to get both from the photos sellers already have."
+      ]
+    },
+    {
+      "title": "What we believe",
+      "paragraphs": [
+        "The garment has to stay true to what you sell. Our tools are built to keep the color, print, logo and shape of your product, and we're clear about the parts that AI has to draw.",
+        "Your photos are yours. Uploads and results are stored privately, only you can see or download them, and they're deleted automatically after the period in our privacy policy.",
+        "You buy credit packs once. Standard uses 2 credits per generation, and failed generations return their credits. A single-image unlock removes the watermark from an existing image without adding generations."
+      ]
+    }
+  ],
+  "next": "Try the <ghost>Ghost Mannequin</ghost> or <flat>Flat Lay</flat> tool, or <contact>get in touch</contact>."
+}

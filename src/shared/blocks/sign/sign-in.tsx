@@ -1,0 +1,278 @@
+'use client';
+
+import { useState } from 'react';
+import { Loader2 } from 'lucide-react';
+import { useLocale, useTranslations } from 'next-intl';
+import { toast } from 'sonner';
+
+import { authClient, signIn } from '@/core/auth/client';
+import { Link, useRouter } from '@/core/i18n/navigation';
+import { defaultLocale } from '@/config/locale';
+import { Button } from '@/shared/components/ui/button';
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from '@/shared/components/ui/card';
+import { Input } from '@/shared/components/ui/input';
+import { Label } from '@/shared/components/ui/label';
+
+import { SocialProviders } from './social-providers';
+
+export function SignIn({
+  configs,
+  callbackUrl = '/',
+  defaultEmail = '',
+  adminPassword = false,
+}: {
+  configs: Record<string, string>;
+  callbackUrl: string;
+  defaultEmail?: string;
+  adminPassword?: boolean;
+}) {
+  const router = useRouter();
+  const locale = useLocale();
+  const t = useTranslations('common.sign');
+  const [email, setEmail] = useState(defaultEmail || '');
+  const [password, setPassword] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
+
+  const isEmailAuthEnabled =
+    adminPassword || configs.email_auth_enabled === 'true';
+
+  if (callbackUrl) {
+    if (
+      locale !== defaultLocale &&
+      callbackUrl.startsWith('/') &&
+      !callbackUrl.startsWith(`/${locale}`)
+    ) {
+      callbackUrl = `/${locale}${callbackUrl}`;
+    }
+  }
+
+  const base = locale !== defaultLocale ? `/${locale}` : '';
+  const stripLocalePrefix = (path: string) => {
+    if (!path?.startsWith('/')) return '/';
+    if (locale === defaultLocale) return path;
+    if (path === `/${locale}`) return '/';
+    if (path.startsWith(`/${locale}/`))
+      return path.slice(locale.length + 1) || '/';
+    return path;
+  };
+
+  const handleSignIn = async () => {
+    if (loading) {
+      return;
+    }
+
+    if (!email || !password) {
+      toast.error('email and password are required');
+      return;
+    }
+
+    // Set loading immediately to avoid duplicate submits before request hooks fire.
+    setLoading(true);
+    setError('');
+
+    try {
+      if (adminPassword) {
+        const response = await fetch('/api/admin/sign-in', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password, locale }),
+        });
+        if (!response.ok) {
+          setError(
+            t(
+              response.status === 429
+                ? 'admin_rate_limited'
+                : 'admin_sign_in_failed'
+            )
+          );
+          setLoading(false);
+          return;
+        }
+        window.location.assign(`${base}/admin`);
+        return;
+      }
+      await signIn.email(
+        {
+          email,
+          password,
+          callbackURL: callbackUrl,
+        },
+        {
+          onRequest: (ctx) => {
+            // loading is already set above; keep as no-op for safety
+          },
+          onResponse: (ctx) => {
+            // Do NOT reset loading here; navigation may not have completed yet.
+          },
+          onSuccess: async (ctx) => {
+            // Keep loading=true until navigation completes.
+          },
+          onError: async (e: any) => {
+            const status = e?.error?.status;
+            if (status === 403) {
+              const normalizedCallbackUrl = stripLocalePrefix(callbackUrl);
+              const delivered = await authClient
+                .sendVerificationEmail({
+                  email,
+                  callbackURL: `${base}${normalizedCallbackUrl || '/'}`,
+                })
+                .then((result) => !result.error)
+                .catch(() => false);
+              if (!delivered) toast.error(t('verification_delivery_failed'));
+              const verifyPath = `/verify-email?${delivered ? 'sent=1&' : ''}email=${encodeURIComponent(
+                email
+              )}&callbackUrl=${encodeURIComponent(normalizedCallbackUrl)}`;
+
+              // i18n router will prefix locale automatically; do NOT include locale here.
+              router.push(verifyPath);
+              return;
+            }
+
+            toast.error(e?.error?.message || 'sign in failed');
+            setLoading(false);
+          },
+        }
+      );
+    } catch (e: any) {
+      if (adminPassword) setError(t('admin_sign_in_failed'));
+      else toast.error(e?.message || 'sign in failed');
+      setLoading(false);
+    }
+  };
+
+  return (
+    <Card className="mx-auto w-full md:max-w-md">
+      <CardHeader>
+        <CardTitle className="text-lg md:text-xl">
+          <h1>{t(adminPassword ? 'admin_sign_in_title' : 'sign_in_title')}</h1>
+        </CardTitle>
+        <CardDescription className="text-xs md:text-sm">
+          <h2>
+            {t(
+              adminPassword
+                ? 'admin_sign_in_description'
+                : 'sign_in_description'
+            )}
+          </h2>
+        </CardDescription>
+      </CardHeader>
+      <CardContent>
+        <div className="grid gap-4">
+          {isEmailAuthEnabled && (
+            <form
+              className="grid gap-4"
+              onSubmit={(e) => {
+                e.preventDefault();
+                void handleSignIn();
+              }}
+            >
+              <div className="grid gap-2">
+                <Label htmlFor="email">{t('email_title')}</Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder={t('email_placeholder')}
+                  name="email"
+                  autoComplete="username"
+                  required
+                  disabled={loading}
+                  onChange={(e) => {
+                    setEmail(e.target.value);
+                  }}
+                  value={email}
+                />
+              </div>
+
+              <div className="grid gap-2">
+                <div className="flex items-center">
+                  <Label htmlFor="password">{t('password_title')}</Label>
+                  {configs.password_reset_enabled === 'true' && (
+                    <Link
+                      href="/forgot-password"
+                      className="ml-auto inline-block text-sm underline"
+                    >
+                      {t('forgot_password')}
+                    </Link>
+                  )}
+                </div>
+
+                <Input
+                  id="password"
+                  type="password"
+                  placeholder={t('password_placeholder')}
+                  name="password"
+                  autoComplete="current-password"
+                  required
+                  disabled={loading}
+                  aria-invalid={!!error}
+                  aria-describedby={error ? 'sign-in-error' : undefined}
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                />
+              </div>
+
+              {/* <div className="flex items-center gap-2">
+            <Checkbox
+              id="remember"
+              onClick={() => {
+                setRememberMe(!rememberMe);
+              }}
+            />
+            <Label htmlFor="remember">{t('remember_me')}</Label>
+          </div> */}
+
+              {error && (
+                <p
+                  id="sign-in-error"
+                  role="alert"
+                  className="text-destructive text-sm"
+                >
+                  {error}
+                </p>
+              )}
+
+              <Button type="submit" className="w-full" disabled={loading}>
+                {loading ? (
+                  <Loader2 size={16} className="animate-spin" />
+                ) : (
+                  <p> {t('sign_in_title')} </p>
+                )}
+              </Button>
+            </form>
+          )}
+
+          {!adminPassword && (
+            <SocialProviders
+              configs={configs}
+              callbackUrl={callbackUrl || '/'}
+              loading={loading}
+              setLoading={setLoading}
+            />
+          )}
+        </div>
+      </CardContent>
+      {isEmailAuthEnabled && !adminPassword && (
+        <CardFooter>
+          <div className="flex w-full justify-center border-t py-4">
+            <p className="text-center text-xs text-neutral-500">
+              {t('no_account')}
+              <Link href="/sign-up" className="underline">
+                <span className="cursor-pointer dark:text-white/70">
+                  {t('sign_up_title')}
+                </span>
+              </Link>
+            </p>
+          </div>
+        </CardFooter>
+      )}
+    </Card>
+  );
+}

@@ -1,0 +1,477 @@
+{
+  "base": "http://localhost:3315",
+  "sitemapCount": 97,
+  "changedLastmods": [
+    "en:/",
+    "en:/batch-clothing-photo-editor",
+    "en:/clothing-photo-editor",
+    "en:/flat-lay",
+    "en:/flat-lay-to-ghost-mannequin",
+    "en:/ghost-mannequin",
+    "en:/ghost-mannequin-app",
+    "en:/pricing",
+    "en:/remove-hanger-from-photo",
+    "en:/remove-mannequin-from-photo",
+    "en:/remove-person-from-clothing-photo",
+    "es:/pricing",
+    "ja:/pricing",
+    "pt:/pricing",
+    "vi:/pricing"
+  ],
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "AI Ghost Mannequin Tool: Hanger, Flat Lay or Mannequin Photos",
+      "h1": "Turn Hanger, Flat Lay or Mannequin Photos Into Ghost Mannequin Images",
+      "description": "Turn hanger, flat lay or mannequin photos into ghost mannequin images. One-time packs from $2.99 for 10 Standard generations, with no subscription.",
+      "canonical": "https://www.ghostmannequintool.com",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh",
+        "es": "https://www.ghostmannequintool.com/es",
+        "pt-BR": "https://www.ghostmannequintool.com/pt",
+        "vi": "https://www.ghostmannequintool.com/vi",
+        "ja": "https://www.ghostmannequintool.com/ja",
+        "x-default": "https://www.ghostmannequintool.com"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "WebApplication", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/pricing",
+      "status": 200,
+      "title": "AI Clothing Photo Pricing – One-Time Credit Packs",
+      "h1": "Pricing for ghost mannequin, flat lay and AI model photos",
+      "description": "No subscription: pay per image generation for AI clothing product photos. One-time packs from $2.99 for 10 Standard generations; clear budgets for 200 photos.",
+      "canonical": "https://www.ghostmannequintool.com/pricing",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/pricing",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/pricing",
+        "es": "https://www.ghostmannequintool.com/es/pricing",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/pricing",
+        "vi": "https://www.ghostmannequintool.com/vi/pricing",
+        "ja": "https://www.ghostmannequintool.com/ja/pricing",
+        "x-default": "https://www.ghostmannequintool.com/pricing"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/vi/pricing",
+      "status": 200,
+      "title": "Giá ảnh thời trang AI – Gói trả một lần | Ghost Mannequin Tool",
+      "h1": "Bảng giá ảnh ma-nơ-canh vô hình, flatlay và người mẫu AI",
+      "description": "Ảnh sản phẩm quần áo bằng AI, trả theo lượt tạo và không cần đăng ký định kỳ. Gói từ $2.99 cho 10 lượt Standard, có dự toán cho 200 ảnh.",
+      "canonical": "https://www.ghostmannequintool.com/vi/pricing",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/pricing",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/pricing",
+        "es": "https://www.ghostmannequintool.com/es/pricing",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/pricing",
+        "vi": "https://www.ghostmannequintool.com/vi/pricing",
+        "ja": "https://www.ghostmannequintool.com/ja/pricing",
+        "x-default": "https://www.ghostmannequintool.com/pricing"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/ja/pricing",
+      "status": 200,
+      "title": "服の商品画像AIの料金｜買い切りパック | Ghost Mannequin Tool",
+      "h1": "ゴーストマネキン・平置き・AIモデル着用画像の料金",
+      "description": "服の商品画像をAIで生成。定期契約なし、生成回数に応じた買い切り料金。Standard 10回分$2.99から。200枚分の予算も確認できます。",
+      "canonical": "https://www.ghostmannequintool.com/ja/pricing",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/pricing",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/pricing",
+        "es": "https://www.ghostmannequintool.com/es/pricing",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/pricing",
+        "vi": "https://www.ghostmannequintool.com/vi/pricing",
+        "ja": "https://www.ghostmannequintool.com/ja/pricing",
+        "x-default": "https://www.ghostmannequintool.com/pricing"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/es/pricing",
+      "status": 200,
+      "title": "Precios – Desbloqueo de imágenes y paquetes de pago único",
+      "h1": "Precios",
+      "description": "Fotos de productos de ropa con IA, sin suscripción y con pago por generación. Paquetes desde $2.99 por 10 generaciones Standard y presupuesto para 200 fotos.",
+      "canonical": "https://www.ghostmannequintool.com/es/pricing",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/pricing",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/pricing",
+        "es": "https://www.ghostmannequintool.com/es/pricing",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/pricing",
+        "vi": "https://www.ghostmannequintool.com/vi/pricing",
+        "ja": "https://www.ghostmannequintool.com/ja/pricing",
+        "x-default": "https://www.ghostmannequintool.com/pricing"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/pt/pricing",
+      "status": 200,
+      "title": "Preços de fotos de roupas com IA – Sem assinatura",
+      "h1": "Preços para manequim invisível, flat lay e modelos de IA",
+      "description": "Fotos de produtos de roupas com IA, sem assinatura e com pagamento por geração. Pacotes a partir de $2.99 por 10 gerações Standard e orçamento para 200 fotos.",
+      "canonical": "https://www.ghostmannequintool.com/pt/pricing",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/pricing",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/pricing",
+        "es": "https://www.ghostmannequintool.com/es/pricing",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/pricing",
+        "vi": "https://www.ghostmannequintool.com/vi/pricing",
+        "ja": "https://www.ghostmannequintool.com/ja/pricing",
+        "x-default": "https://www.ghostmannequintool.com/pricing"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/batch-clothing-photo-editor",
+      "status": 200,
+      "title": "Batch Clothing Photo Editor for Hanger and Mannequin Photos",
+      "h1": "Batch Clothing Photo Editor for Hanger and Mannequin Photos",
+      "description": "Batch clothing photo editor: process up to 10 photos at a time. Plan 200 Standard generations in 20 batches for $24.97 before tax, with no subscription.",
+      "canonical": "https://www.ghostmannequintool.com/batch-clothing-photo-editor",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/batch-clothing-photo-editor",
+        "x-default": "https://www.ghostmannequintool.com/batch-clothing-photo-editor"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage", "WebApplication"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/ghost-mannequin",
+      "status": 200,
+      "title": "Ghost Mannequin Effect Online: Photo to Invisible Mannequin Image",
+      "h1": "Ghost Mannequin Generator",
+      "description": "Upload a clothing photo to create a hollow, three-dimensional ghost mannequin effect. Review necklines, garment shape and fabric details before publishing.",
+      "canonical": "https://www.ghostmannequintool.com/ghost-mannequin",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/ghost-mannequin",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/ghost-mannequin",
+        "es": "https://www.ghostmannequintool.com/es/ghost-mannequin",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/ghost-mannequin",
+        "vi": "https://www.ghostmannequintool.com/vi/ghost-mannequin",
+        "ja": "https://www.ghostmannequintool.com/ja/ghost-mannequin",
+        "x-default": "https://www.ghostmannequintool.com/ghost-mannequin"
+      },
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/remove-hanger-from-photo",
+      "status": 200,
+      "title": "Hanger Photo to Ghost Mannequin or Flat Lay: Remove the Hanger With AI",
+      "h1": "Turn a Hanger Photo Into a Ghost Mannequin or Flat Lay Image",
+      "description": "Turn a photo of clothes on a hanger into a clean product image. AI removes the hanger and hook, rounds the shoulders and puts the garment on a plain background.",
+      "canonical": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-hanger",
+        "x-default": "https://www.ghostmannequintool.com/remove-hanger-from-photo"
+      },
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/flat-lay-to-ghost-mannequin",
+      "status": 200,
+      "title": "Flat Lay to Ghost Mannequin: Make 3D Clothing Photos With AI",
+      "h1": "Turn Flat Lay Photos Into Ghost Mannequin Images",
+      "description": "Turn flat lay clothing photos into ghost mannequin product images with AI. See inputs, credit use, examples and garment-detail checks before publishing.",
+      "canonical": "https://www.ghostmannequintool.com/flat-lay-to-ghost-mannequin",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/flat-lay-to-ghost-mannequin",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/flat-lay-to-3d-ghost-mannequin",
+        "x-default": "https://www.ghostmannequintool.com/flat-lay-to-ghost-mannequin"
+      },
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/flat-lay",
+      "status": 200,
+      "title": "AI Flat Lay Generator: Turn Hanger, Mannequin or Model Photos Into Flat Lay Clothing Images",
+      "h1": "AI Flat Lay Clothing Generator",
+      "description": "Turn mannequin, hanger or worn clothing photos into top-down flat lay images. Check garment details and download product photos with a consistent layout.",
+      "canonical": "https://www.ghostmannequintool.com/flat-lay",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/flat-lay",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/flat-lay",
+        "es": "https://www.ghostmannequintool.com/es/flat-lay",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/flat-lay",
+        "vi": "https://www.ghostmannequintool.com/vi/flat-lay",
+        "ja": "https://www.ghostmannequintool.com/ja/flat-lay",
+        "x-default": "https://www.ghostmannequintool.com/flat-lay"
+      },
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/remove-person-from-clothing-photo",
+      "status": 200,
+      "title": "Remove Person From Clothing Photo: Model Photo to Flat Lay",
+      "h1": "Remove a Person From a Model Photo and Keep the Garment as a Flat Lay",
+      "description": "Turn a photo of someone wearing a garment into a clean flat lay product image. AI removes the person, keeps the garment and lays it flat on a plain background.",
+      "canonical": "https://www.ghostmannequintool.com/remove-person-from-clothing-photo",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/remove-person-from-clothing-photo",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-model-from-photo",
+        "x-default": "https://www.ghostmannequintool.com/remove-person-from-clothing-photo"
+      },
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/remove-mannequin-from-photo",
+      "status": 200,
+      "title": "Remove Mannequin From Photo, Including Jackets and Coats",
+      "h1": "Remove the Mannequin From Your Clothing Photo",
+      "description": "Remove the mannequin from a clothing photo, including the neck, arms and stand. AI fills in the inner neck so the garment looks worn by an invisible form.",
+      "canonical": "https://www.ghostmannequintool.com/remove-mannequin-from-photo",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/remove-mannequin-from-photo",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-mannequin",
+        "x-default": "https://www.ghostmannequintool.com/remove-mannequin-from-photo"
+      },
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/ghost-mannequin-app",
+      "status": 200,
+      "title": "Ghost Mannequin App: Works in Your Phone Browser, No Install",
+      "h1": "Ghost Mannequin App: Works in Your Phone Browser, No Install",
+      "description": "Use a ghost mannequin app in your iPhone or Android browser. Upload a clothing photo, review the AI result and buy one-time packs from $2.99 for 10 generations.",
+      "canonical": "https://www.ghostmannequintool.com/ghost-mannequin-app",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/ghost-mannequin-app",
+        "x-default": "https://www.ghostmannequintool.com/ghost-mannequin-app"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/clothing-photo-editor",
+      "status": 200,
+      "title": "AI Clothing Photo Editor for Store Photos | Ghost Mannequin Tool",
+      "h1": "Clothing Photo Editor",
+      "description": "Edit clothing photos with AI: remove mannequins or hangers, create ghost mannequin or flat lay images, and get consistent product photos for your store.",
+      "canonical": "https://www.ghostmannequintool.com/clothing-photo-editor",
+      "hreflang": {},
+      "robots": "",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/ja/remove-hanger",
+      "status": 200,
+      "title": "服の商品写真からハンガーを消す | Ghost Mannequin Tool",
+      "h1": "服の商品写真からハンガーを消す",
+      "description": "ハンガー掛けの服を立体感のある商品写真に。襟内側の参考写真、正面・45°、白・薄いグレー背景を選び、タグや縫い目を確認。",
+      "canonical": "https://www.ghostmannequintool.com/ja/remove-hanger",
+      "hreflang": {},
+      "robots": "noindex, follow",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": false
+    },
+    {
+      "path": "/vi/xoa-moc-treo-khoi-anh-quan-ao",
+      "status": 200,
+      "title": "Xóa móc treo khỏi ảnh quần áo bằng AI | Ghost Mannequin Tool",
+      "h1": "Xóa móc treo khỏi ảnh quần áo",
+      "description": "Dùng ảnh quần áo trên móc treo để tạo ảnh ma-nơ-canh vô hình. Xử lý tối đa 10 ảnh mỗi loạt, xem cách tính tín dụng và kiểm tra chi tiết trước khi đăng bán.",
+      "canonical": "https://www.ghostmannequintool.com/vi/xoa-moc-treo-khoi-anh-quan-ao",
+      "hreflang": {},
+      "robots": "noindex, follow",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": false
+    },
+    {
+      "path": "/pt/remover-cabide-foto-roupa",
+      "status": 200,
+      "title": "Remover cabide da foto de roupa com IA | Ghost Mannequin Tool",
+      "h1": "Remover cabide da foto de roupa",
+      "description": "Transforme a foto da peça no cabide em manequim invisível. Use referências da gola, escolha fundo branco ou cinza-claro e confira os detalhes.",
+      "canonical": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+      "hreflang": {},
+      "robots": "noindex, follow",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "serverRendered": true,
+      "inSitemap": false
+    },
+    {
+      "path": "/zh/pricing",
+      "status": 200,
+      "title": "价格 – 单图解锁与一次性积分包 | Ghost Mannequin Tool",
+      "h1": "价格",
+      "description": "单图解锁 $0.50，积分包一次性购买、365 天有效、不自动续费。Standard 每次生成和重新生成都消耗 2 积分，生成失败会退回积分。",
+      "canonical": "https://www.ghostmannequintool.com/zh/pricing",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/pricing",
+        "zh-Hans": "https://www.ghostmannequintool.com/zh/pricing",
+        "es": "https://www.ghostmannequintool.com/es/pricing",
+        "pt-BR": "https://www.ghostmannequintool.com/pt/pricing",
+        "vi": "https://www.ghostmannequintool.com/vi/pricing",
+        "ja": "https://www.ghostmannequintool.com/ja/pricing",
+        "x-default": "https://www.ghostmannequintool.com/pricing"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "FAQPage"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/compare/claid",
+      "status": 200,
+      "title": "Claid vs Ghost Mannequin Tool for Clothing Photos",
+      "h1": "Claid vs Ghost Mannequin Tool for Clothing Photos",
+      "description": "Compare Claid’s documented on-model and API workflows with Ghost Mannequin Tool: outputs, billing, batch work, privacy and when to choose each.",
+      "canonical": "https://www.ghostmannequintool.com/compare/claid",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/compare/claid",
+        "x-default": "https://www.ghostmannequintool.com/compare/claid"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "Article"],
+      "serverRendered": true,
+      "inSitemap": true
+    },
+    {
+      "path": "/guides/photoroom-ghost-mannequin-alternative",
+      "status": 200,
+      "title": "Photoroom Ghost Mannequin vs Ghost Mannequin Tool",
+      "h1": "Photoroom Ghost Mannequin vs Ghost Mannequin Tool",
+      "description": "Compare documented clothing workflows, billing models, batch processing and privacy, with dated sources and guidance on when to choose Photoroom.",
+      "canonical": "https://www.ghostmannequintool.com/guides/photoroom-ghost-mannequin-alternative",
+      "hreflang": {
+        "en": "https://www.ghostmannequintool.com/guides/photoroom-ghost-mannequin-alternative",
+        "x-default": "https://www.ghostmannequintool.com/guides/photoroom-ghost-mannequin-alternative"
+      },
+      "robots": "",
+      "schemaTypes": ["Organization", "WebSite", "BreadcrumbList", "Article"],
+      "serverRendered": true,
+      "inSitemap": true
+    }
+  ],
+  "validation": {
+    "build": "npx pnpm@10.18.3 build: passed",
+    "existingTests": {
+      "passed": 165,
+      "failed": 0,
+      "temporaryPathGuardAdaptation": [
+        "password-reset.test.ts",
+        "apparel-cleanup.test.ts"
+      ]
+    },
+    "finalCopyTests": {
+      "passed": 9,
+      "failed": 0
+    },
+    "sitemapScopedCheck": "15 content dates verified",
+    "uiStaticP0": 0,
+    "browserVisualCheck": "not performed",
+    "physicalDeviceCheck": "not performed",
+    "deployment": "not performed",
+    "indexNow": "not submitted"
+  }
+}

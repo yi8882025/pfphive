@@ -1,0 +1,4 @@
+import {notFound} from 'next/navigation';
+import {localMailEnabled,readLocalMail} from '@/shared/lib/local-mail';
+export const dynamic='force-dynamic';
+export default async function Inbox(){if(!localMailEnabled())notFound();const messages=await readLocalMail();return <main style={{maxWidth:760,margin:'60px auto',padding:24}}><h1>Local preview inbox</h1><p>This inbox is available only in local development. Messages are saved here instead of being sent to an email address.</p>{messages.length===0?<p>No messages yet. Register an account to receive a verification link.</p>:messages.sort((a,b)=>b.createdAt.localeCompare(a.createdAt)).map(m=><article key={m.url} style={{padding:20,borderBottom:'1px solid #777'}}><p>{m.to} · {m.createdAt}</p><a href={m.url}>{m.kind === 'reset' ? 'Reset password' : 'Verify this email'}</a></article>)}<a href="/sign-in">Back to sign in</a></main>}

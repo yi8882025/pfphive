@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "AI Clothing Photo Editor for Store Photos",
+    "description": "Edit clothing photos with AI: remove mannequins or hangers, create ghost mannequin or flat lay images, and get consistent product photos for your store."
+  },
+  "anchor": "Clothing photo editor",
+  "breadcrumb": "Clothing photo editor",
+  "h1": "Clothing Photo Editor",
+  "subtitle": "An AI clothing photo editor made for one job: turning a phone photo of a garment into a store-ready product image. Upload a shot on a mannequin, a hanger, laid flat or worn, choose a ghost mannequin or a flat lay, and get the garment on a clean background in the same size and spacing as the rest of your catalog.",
+  "generate_label": "Edit my clothing photo",
+  "tool_switch": {
+    "label": "Output",
+    "items": {
+      "ghost": {
+        "name": "Ghost mannequin",
+        "generate_label": "Make a ghost mannequin image"
+      },
+      "flatlay": {
+        "name": "Flat lay",
+        "generate_label": "Make a flat lay"
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Built for Product Photos of Clothes, Not Every Kind of Picture",
+      "paragraphs": [
+        "A general photo editor gives you a hundred tools and leaves the work to you: cutting out the garment, hiding the mannequin, straightening the hem, picking a background, then doing it all again so the next product matches. That is fine for one picture. For a rack of new stock it means hours of the same edits.",
+        "This clothing photo editor only does the edits a clothing listing needs. It removes what holds the garment up (a mannequin, a hanger or the person wearing it), gives the garment a clean shape, puts it on a plain background and frames it at a fixed size. You choose the look and the framing once, and every photo after that comes out to match.",
+        "It is not a retouching app: there are no filters, text, stickers or skin tools, and it won't edit a lifestyle photo or a group shot. If your photo shows one garment and you need a product image of it, that's what it's for."
+      ]
+    },
+    {
+      "title": "What the Editor Does to Your Photo",
+      "items": [
+        {
+          "title": "Removes the mannequin, hanger or person",
+          "body": "The form, its neck and stand, the hanger hook or the model's body are taken out of the picture. The garment is regenerated from your reference and its details may change.",
+          "link": {
+            "before": " For hanging garments, see how to ",
+            "anchor": "remove a hanger from a clothing photo",
+            "after": ".",
+            "url": "/remove-hanger-from-photo"
+          }
+        },
+        {
+          "title": "Rebuilds the garment's shape",
+          "body": "For a ghost mannequin image the garment is shown as if worn by an invisible body, with the inside of the neck filled in. For a flat lay it is laid out smooth and symmetrical, seen from directly above."
+        },
+        {
+          "title": "Replaces the background",
+          "body": "Pure white (#FFFFFF) or light gray (#F2F2F2) for both looks; flat lays can also go on light wood or linen, with or without a soft shadow. There is no transparent background option."
+        },
+        {
+          "title": "Frames every image the same way",
+          "body": "Choose 1:1, 4:5 or 3:4 and tight, standard or loose padding. The garment is centered and the image is exported at 2048 px on the short edge, which meets the size Shopify recommends and Etsy's 2000 px recommendation."
+        }
+      ]
+    },
+    {
+      "title": "Ghost Mannequin or Flat Lay: Which Edit to Pick",
+      "paragraphs": [
+        "Both edits start from the same photo and use the same credits, so the choice is about how you want the garment to look on your product page.",
+        "Pick ghost mannequin when fit and shape sell the item: blazers, shirts, dresses, coats and knitwear look fuller and more three-dimensional, and the inner neck shows the collar the way a shopper would see it. It accepts mannequin, hanger, flat lay and worn photos, and you can choose a front, 45° or back view.",
+        "Pick flat lay when you want a neat, styled top-down picture: T-shirts, kidswear, sweatshirts, denim and anything sold on Etsy, Instagram or second-hand marketplaces often look better laid out. It accepts mannequin, hanger and worn photos, and gives you the two textured backgrounds as well as the plain ones.",
+        "Many stores use both: a ghost mannequin image as the main photo and a flat lay as the second. Make one, then switch the output above and run the same photo again."
+      ]
+    },
+    {
+      "title": "How to Edit a Clothing Photo Here",
+      "steps": [
+        {
+          "title": "Upload one garment",
+          "body": "JPG, PNG or WEBP, up to 15 MB and at least 800 px on the short side. Large photos are resized in your browser before upload. Tell the editor what the photo shows: mannequin, hanger, flat lay or worn."
+        },
+        {
+          "title": "Choose the output and framing",
+          "body": "Ghost mannequin or flat lay, then background, aspect ratio and padding. Your choices are remembered, so the next garment comes out the same way."
+        },
+        {
+          "title": "Add optional reference photos",
+          "body": "In single mode you can add a photo of the inside of the collar, to guide the inner neck; small lettering may still change, and a photo from another angle to provide another reference for seams and shape."
+        },
+        {
+          "title": "Compare and download",
+          "body": "Check the result against the original side by side, then download the 2048 px image. If it isn't right, try again for a new version."
+        }
+      ]
+    },
+    {
+      "title": "Editing a Whole Collection",
+      "paragraphs": [
+        "Product pages look professional when every garment sits on the same background at the same size. That is the hardest part to get right by hand, and the part the editor takes care of: the settings you pick are applied to every image, to guide the framing of each generation; compare results individually.",
+        "Batch mode takes up to 10 photos at once. Credits are charged per image, and the credits for any image that fails go back to your balance. Use single mode when you want to add a collar or second-angle photo to one garment."
+      ]
+    },
+    {
+      "title": "Photos That Edit Well",
+      "items": [
+        {
+          "title": "One garment, fully in frame",
+          "body": "Collar to hem and both sleeves visible. A cropped sleeve or hem has to be drawn by the AI and may not match."
+        },
+        {
+          "title": "Even, soft light",
+          "body": "Daylight from a window or two soft lights. Hard shadows and warm room light can carry into the result as darker folds or a color cast."
+        },
+        {
+          "title": "A plain background",
+          "body": "A wall, door or sheet that doesn't match the garment's color. The background is replaced, but a busy one makes the edges harder to read."
+        },
+        {
+          "title": "Straight on",
+          "body": "Shoot from the front at chest height, or from directly above for a flat garment. Steep angles distort the shape the editor has to work from."
+        }
+      ]
+    },
+    {
+      "title": "Check Before You Publish",
+      "paragraphs": [
+        "The editor is told to keep the garment's color, print, logo, text, stitching and shape exactly as they are in your photo and to add nothing that isn't there. AI doesn't always manage that, so treat every result as a draft. Some parts are always drawn rather than kept: the inside of the neck on a ghost mannequin image, and on a flat lay any side of the garment your photo doesn't show. Ghost mannequin images made from mannequin photos sometimes get a neck label with made-up text.",
+        "Hold the result next to the garment in daylight and compare the color, the print, the buttons and zips, the sleeve length and the hem. Publish it only if it shows what the buyer will receive."
+      ]
+    },
+    {
+      "title": "Credits and Privacy",
+      "paragraphs": [
+        "Sign in with email or Google to edit photos. New accounts can try 1 Standard image with a watermarked preview. Standard uses 2 credits per generation. After confirmed payment, download your existing trial image without a watermark; a single-image unlock adds no new generations, while a pack adds more. Failed generations return their credits automatically.",
+        "Your uploads and results are stored privately and are never public links. Only you can see and download them, and they are deleted automatically after the period stated in our privacy policy. You can use the images you make in your store, on marketplaces and in ads, as long as you have the rights to the photo you uploaded."
+      ]
+    },
+    {
+      "title": "Use your phone browser, with no installation",
+      "paragraphs": [
+        "Take a clear clothing photo on your phone, then upload it from your iPhone or Android browser. Sign in with email or Google, choose ghost mannequin or flat lay and check the result before downloading. No app installation is needed. JPG, PNG and WEBP are supported; export HEIC photos to one of those formats first."
+      ],
+      "links": [
+        {
+          "title": "Ghost mannequin app for your phone browser",
+          "href": "/ghost-mannequin-app"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Clothing Photo Editor FAQ",
+    "items": [
+      {
+        "question": "Can I edit clothing photos taken on my phone?",
+        "answer": "Yes. Most sellers start from phone photos. Shoot one garment in even light against a plain background, at least 800 px on the short side, and upload it from your phone or computer.",
+        "link": {
+          "url": "/help/supported-file-formats-and-sizes",
+          "label": "Check supported formats and upload limits"
+        }
+      },
+      {
+        "question": "Do I need to install an app?",
+        "answer": "No. The editor runs in your browser on a computer or phone. You upload a photo, edit it here and download the result."
+      },
+      {
+        "question": "Can it remove the mannequin from my photo?",
+        "answer": "Yes. Choose Mannequin as the photo type. The ghost mannequin output removes the form and fills in the inside of the neck; the flat lay output lays the garment out from above instead."
+      },
+      {
+        "question": "Can I keep the model and only change the background?",
+        "answer": "No. Both outputs remove the person, mannequin or hanger. For photos of the garment on a model, try the AI fashion model tool, or use a plain background remover if you want to keep your own model."
+      },
+      {
+        "question": "Can I change the garment's color?",
+        "answer": "Not in this editor. Once you have a ghost mannequin or flat lay image, the clothes color changer can show the same garment in up to six colors."
+      },
+      {
+        "question": "What size are the edited images?",
+        "answer": "2048 px on the short edge: 2048 × 2048 for 1:1, 2048 × 2560 for 4:5 and 2048 × 2731 for 3:4."
+      },
+      {
+        "question": "What can I try before buying?",
+        "answer": "Sign in with email or Google. New accounts can generate 1 Standard trial image and inspect its watermarked preview before deciding to buy."
+      },
+      {
+        "question": "Why does my trial preview have a watermark?",
+        "answer": "The trial lets you inspect the generated result. A single-image purchase unlocks that image without a watermark; a credit pack unlocks your trial image and adds more generations."
+      },
+      {
+        "question": "Can I download my original trial image after paying?",
+        "answer": "Yes. After payment is confirmed, open the same image in My images and download the original without a watermark. You do not need to generate it again."
+      },
+      {
+        "question": "What is the difference between one image and a pack?",
+        "answer": "A single-image purchase unlocks one existing image and adds no generation credits. Packs provide 10, 40, 150, 450 or 1,200 Standard generations and unlock your existing trial image."
+      },
+      {
+        "question": "Do these purchases renew automatically?",
+        "answer": "No. Single-image unlocks and the credit packs shown here are one-time purchases. They do not start a subscription or renew automatically."
+      },
+      {
+        "question": "What happens if generation fails?",
+        "answer": "Credits for failed generations are returned automatically. If a completed image has changed important garment details, compare it with the original before publishing and contact support for help."
+      }
+    ]
+  },
+  "related_title": "More ways to use it"
+}

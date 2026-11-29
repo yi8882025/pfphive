@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "subscription_no": "Nº da assinatura",
+    "interval": "Intervalo",
+    "provider": "Provedor",
+    "current_period": "Período atual",
+    "plan": "Plano",
+    "status": "Status",
+    "amount": "Valor",
+    "created_at": "Criado em",
+    "end_time": "Data de término",
+    "action": "Ação"
+  },
+  "view": {
+    "title": "Plano atual",
+    "tip": "Sua assinatura será renovada automaticamente em {date}",
+    "end_tip": "Sua assinatura será cancelada automaticamente em {date}",
+    "no_subscription": "Sem plano",
+    "buttons": {
+      "adjust": "Alterar plano",
+      "subscribe": "Assinar",
+      "manage": "Gerenciar assinatura",
+      "cancel": "Cancelar assinatura"
+    },
+    "credit_terms": "Créditos mensais expiram no fim do período pago e não acumulam. Cancelar interrompe a renovação; o período atual e os pacotes avulsos continuam válidos.",
+    "period_credits": "{credits} créditos por período pago",
+    "monthly_cycle": "Todo mês",
+    "past_due_tip": "O pagamento da renovação falhou. Você pode cancelar as próximas renovações. Os créditos já pagos continuam válidos até a data de validade original."
+  },
+  "list": {
+    "title": "Histórico de assinaturas",
+    "tabs": {
+      "all": "Todos",
+      "active": "Ativa",
+      "pending_cancel": "Cancelamento pendente",
+      "canceled": "Cancelada",
+      "trialing": "Em teste",
+      "paused": "Pausada",
+      "expired": "Vencida",
+      "past_due": "Pagamento em atraso"
+    }
+  },
+  "cancel": {
+    "title": "Cancelar assinatura",
+    "description": "Cancelar próximas renovações? O período pago continua até o fim, quando os créditos mensais restantes expiram. Isso não solicita um reembolso.",
+    "fields": {
+      "subscription_no": "Nº da assinatura",
+      "subscription_amount": "Valor da assinatura",
+      "interval_cycle": "Ciclo",
+      "subscription_created_at": "Assinatura criada em",
+      "current_period": "Período atual",
+      "start_at": "Início",
+      "end_at": "Fim"
+    },
+    "crumbs": {
+      "settings": "Configurações",
+      "billing": "Cobrança",
+      "cancel": "Cancelar assinatura"
+    },
+    "buttons": {
+      "confirm_cancel": "Confirmar cancelamento"
+    },
+    "monthly_cycle": "Todo mês"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "transport": "controlled; no real login/payment/storage",
+  "report": [
+    {
+      "name": "desktop",
+      "mode": "trial",
+      "paid": false,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": true,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "mode": "pack-paid",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "mode": "single-paid",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "mode": "trial",
+      "paid": false,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": true,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "mode": "pack-paid",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "mode": "single-paid",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "mode": "trial",
+      "paid": false,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": true,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "mode": "pack-paid",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "mode": "single-paid",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "singleAndPackPurchase": false,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "title": "Maniquí invisible desde una foto plana: ropa en 3D con IA",
+    "description": "Convierte una foto de ropa extendida (flat lay) en una imagen 3D con maniquí invisible. La IA da forma de prenda puesta y rellena el cuello, con el estampado de tu foto."
+  },
+  "anchor": "Maniquí invisible desde una foto plana",
+  "breadcrumb": "De plano a 3D",
+  "h1": "De foto plana a maniquí invisible",
+  "subtitle": "¿Solo tienes fotos de tu ropa extendida? Sube una y la IA le da forma 3D, como si la llevara un cuerpo invisible, con el interior del cuello, sobre fondo blanco o gris claro.",
+  "generate_label": "Pasar a 3D",
+  "sections": [
+    {
+      "title": "Por qué la versión 3D vende mejor",
+      "paragraphs": [
+        "Un flat lay enseña la prenda entera, pero no cómo sienta. Una foto con maniquí invisible muestra la forma que toma en un cuerpo: cómo caen los hombros, cómo cae un jersey, qué profundidad tiene el escote. Muchas tiendas usan las dos, con el maniquí invisible como foto principal.",
+        "Hacer un maniquí invisible de verdad exige un maniquí desmontable y dos fotos por prenda. Si ya fotografiaste tu stock extendido, así consigues el efecto 3D sin repetir la sesión."
+      ]
+    },
+    {
+      "title": "Qué cambia y qué no",
+      "items": [
+        {
+          "title": "Sale de tu foto",
+          "body": "Color, estampado, logo, texto, costuras y textura. La IA tiene la instrucción de no añadir ni rediseñar nada, pero los detalles pequeños pueden cambiar, así que revísalos."
+        },
+        {
+          "title": "Lo dibuja la IA",
+          "body": "El volumen 3D y el interior del cuello. Una foto plana no tiene esa información, así que se genera."
+        },
+        {
+          "title": "Lo eliges tú",
+          "body": "El fondo, la proporción y el margen, iguales para todo el catálogo."
+        }
+      ]
+    },
+    {
+      "title": "Dónde la IA tiene más que adivinar",
+      "paragraphs": [
+        "Una foto plana enseña el contorno y la parte delantera. Todo lo que hace que la versión 3D parezca puesta se dibuja: el volumen del cuerpo, la curva de las mangas, el interior del cuello por detrás y la caída del bajo.",
+        "Por eso funcionan mejor las camisetas, sudaderas y prendas de punto, que tienen una forma sencilla y blanda. Una americana, un abrigo con hombreras o un vestido entallado dependen de un patrón que la foto plana no muestra. Para esas prendas, una foto en maniquí o en percha da un resultado mucho más fiel, y la puedes subir en la misma herramienta."
+      ]
+    },
+    {
+      "title": "Fotos planas que funcionan bien",
+      "steps": [
+        {
+          "title": "Lisa y simétrica",
+          "body": "Extiende la prenda sin arrugas, con las mangas rectas o a los lados, y fotografíala justo desde arriba."
+        },
+        {
+          "title": "Superficie lisa",
+          "body": "Una superficie clara y lisa que contraste con la prenda. Evita sábanas estampadas y suelos con dibujo."
+        },
+        {
+          "title": "Mejor prendas de arriba",
+          "body": "Camisetas, camisas, jerséis y sudaderas son las formas más sencillas de pasar a 3D. Revisa bien los cortes muy entallados o poco comunes."
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿La forma 3D es exacta a cómo sienta la prenda?",
+        "answer": "Es una forma realista, no una medida. La IA no puede saber exactamente cómo cae tu prenda, así que compárala con la real antes de publicar."
+      },
+      {
+        "question": "¿El estampado seguirá nítido?",
+        "answer": "El estampado se toma de tu foto. Un flat lay nítido de al menos 800 px en el lado corto da el estampado más nítido."
+      },
+      {
+        "question": "¿Puedo hacer la espalda desde una foto plana de la espalda?",
+        "answer": "Sí. Elige Espalda en «¿Qué lado de la prenda es?». En la espalda no se añade el interior del cuello."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Estándar usa 2 créditos por generación. Las generaciones fallidas devuelven sus créditos; cada nueva versión usa otros 2 créditos. Los paquetes se compran una sola vez."
+      }
+    ]
+  },
+  "related_title": "Más formas de usarlo"
+}

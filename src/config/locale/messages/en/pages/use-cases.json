@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "title": "Use Cases: Clothing Photo Fixes and Marketplace Image Rules",
+    "description": "Find the right setup for your clothing photos: remove a mannequin, hanger or person, and match the main image rules of Amazon, Shopify, Etsy and eBay."
+  },
+  "breadcrumb": "Use cases",
+  "h1": "Use cases for clothing product photos",
+  "intro": "Start from the photo you have or the store you sell on. Each use case opens the tool with the right settings, and the platform notes sum up what each marketplace asks for in a main image.",
+  "problems": {
+    "title": "Start from your photo",
+    "intro": "The most common starting points, each with its own walkthrough and examples."
+  },
+  "platforms": {
+    "title": "Start from your store",
+    "intro": "What each platform asks for in a clothing main image, and the settings that match it.",
+    "settings": "Settings that match",
+    "open_tool": "Open the tool with these settings",
+    "guide": "Read the full walkthrough",
+    "source": "Official guidance",
+    "checked": "Checked against each platform's help pages in October 2026. Platforms change their rules, so check the source before a large upload.",
+    "items": {
+      "amazon": {
+        "name": "Amazon",
+        "specs": [
+          "The main image must have a pure white background (#FFFFFF).",
+          "The product must fill at least 85% of the image.",
+          "Images need 1,000 px or more on one side for zoom.",
+          "No visible mannequin or hanger in the main image. Adult clothing is preferably shown on a model; ghost mannequin and flat shots are allowed, and children's clothing should be shot flat or on a ghost mannequin.",
+          "Source: Amazon's public clothing style guide for Amazon.ae. The Amazon.com guide is in Seller Central and can differ by category."
+        ]
+      },
+      "shopify": {
+        "name": "Shopify",
+        "specs": [
+          "Square product images usually display best at 2048 × 2048 px.",
+          "Images can be up to 5000 × 5000 px and must be smaller than 20 MB."
+        ]
+      },
+      "etsy": {
+        "name": "Etsy",
+        "specs": [
+          "Etsy recommends listing photos at least 2000 px on the shortest side.",
+          "The first photo is the thumbnail in search, so keep the garment centered."
+        ]
+      },
+      "ebay": {
+        "name": "eBay",
+        "specs": [
+          "At least 500 × 500 px; about 1600 × 1600 px is recommended.",
+          "White backgrounds generally work best.",
+          "Don't add logos, badges, watermarks or other graphics."
+        ]
+      }
+    }
+  },
+  "tools": {
+    "title": "Or go straight to a tool"
+  }
+}

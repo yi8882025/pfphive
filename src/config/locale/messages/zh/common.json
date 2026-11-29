@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "title": "PFPHive",
+    "description": "免费原创动漫头像、情侣头像、高级感头像和横幅，方形下载，微信、QQ、小红书、Discord 都能直接用；还有免费头像制作工具和 AI头像生成器。"
+  },
+  "sign": {
+    "sign_in_title": "登录",
+    "sign_in_description": "欢迎回来，你的积分和 AI 头像都在这里。",
+    "sign_up_title": "注册",
+    "sign_up_description": "免费注册，验证邮箱后送 2 次 AI 头像生成。",
+    "email_title": "邮箱",
+    "email_placeholder": "请输入你的邮箱",
+    "password_title": "密码",
+    "password_placeholder": "请输入你的密码",
+    "forgot_password": "忘记密码？",
+    "or": "或",
+    "continue": "继续",
+    "no_account": "还没有账户？",
+    "already_have_account": "已经有一个账户？",
+    "email_sign_in": "使用邮箱登录",
+    "google_sign_in_title": "使用 Google 登录",
+    "github_sign_in_title": "使用 GitHub 登录",
+    "close_title": "关闭",
+    "cancel_title": "取消",
+    "sign_out_title": "登出",
+    "billing_title": "账单",
+    "name_title": "姓名",
+    "name_placeholder": "请输入你的姓名",
+    "email_verification_hint": "请输入可正常接收邮件的邮箱。注册后需完成邮箱验证才能正常使用。",
+    "admin_title": "管理后台",
+    "credits_title": "积分: {credits}",
+    "verification_delivery_failed": "验证邮件未能发送。请点击「重新发送验证邮件」。",
+    "verify_email_sent": "验证邮件已发送，请前往邮箱完成验证。",
+    "verify_email_required": "请先完成邮箱验证后再登录。",
+    "resend_verification": "重新发送验证邮件",
+    "resend_verification_sent": "验证邮件已重新发送，请查收。",
+    "verify_email_page_title": "请查收邮件",
+    "verify_email_page_description": "继续操作前，请点击发送到以下邮箱的验证链接：",
+    "verify_email_continue": "继续",
+    "verify_email_tip": "完成验证后，请点击「继续」按钮。",
+    "verify_email_not_verified_yet": "尚未完成验证，请先前往邮箱点击验证链接。",
+    "verify_email_account_mismatch": "当前已登录 {current}，本页面等待 {expected} 的验证结果。",
+    "resend_verification_countdown": "重新发送验证邮件（{seconds}秒）",
+    "resend_verification_wait": "请等待 {seconds} 秒后再重新发送。",
+    "back_to_sign_in": "返回登录",
+    "remember_me": "记住我",
+    "popup_blocked": "弹窗被拦截，正在改用跳转登录…",
+    "sign_in_failed": "登录失败",
+    "trial_note": "新账号可试用 1 张 Standard 图片（2 个试用积分）。预览带水印，可使用 PayPal 以 [[unlockPrice]] 解锁一张图片。",
+    "admin_sign_in_title": "管理员登录",
+    "admin_sign_in_description": "使用原有的管理员邮箱和密码登录。",
+    "admin_sign_in_failed": "请核对邮箱、密码和管理员账号后重试。",
+    "admin_rate_limited": "尝试次数过多，请等待一分钟后重试。"
+  },
+  "payment": {
+    "choose_payment_method": "选择支付方式",
+    "choose_payment_method_description": "",
+    "cancel_title": "取消",
+    "unavailable": "该套餐暂时没有可用的付款方式。",
+    "monthly_waffo_only": "月付套餐仅支持 Waffo。"
+  },
+  "locale_detector": {
+    "title": "检测到浏览器语言是: {locale}，是否切换？",
+    "switch_to": "切换到{locale}"
+  },
+  "toast": {
+    "profile_updated": "资料已更新",
+    "apikey_updated": "API Key 已更新",
+    "apikey_deleted": "API Key 已删除",
+    "apikey_created": "API Key 已创建",
+    "subscription_canceled": "订阅已取消",
+    "copied": "已复制"
+  },
+  "uploader": {
+    "upload": "上传",
+    "max": "最大 {size}MB",
+    "uploading": "上传中…",
+    "failed": "上传失败",
+    "replace": "上传新图片替换"
+  },
+  "payment_result": {
+    "pending": {
+      "title": "正在确认付款",
+      "description": "正在等待支付平台确认订单。确认后积分才会到账。"
+    },
+    "paid": {
+      "title": "付款已确认",
+      "description": "付款已确认，积分已加入你的账户。"
+    },
+    "failed": {
+      "title": "付款未完成",
+      "description": "此订单尚未支付成功。再次购买前请先查看订单。"
+    },
+    "refunded": {
+      "title": "付款已退款",
+      "description": "这笔付款已退款，请查看更新后的积分余额。"
+    },
+    "manual_review": {
+      "title": "订单需要人工核查",
+      "description": "此订单需要人工核查，请联系我们并提供订单号。"
+    },
+    "error": {
+      "title": "暂时无法核实付款",
+      "description": "暂时无法查询订单，这并不表示付款失败，请稍后重查。"
+    },
+    "auth": {
+      "title": "登录后查看订单",
+      "description": "登录已过期，请登录购买时使用的账户。"
+    },
+    "still_pending": "确认时间较长，可再次查询，或稍后到订单中查看。",
+    "order": "订单号",
+    "amount": "订单金额",
+    "credits": "已到账积分",
+    "retry": "重新查询",
+    "sign_in": "登录",
+    "balance": "查看余额",
+    "orders": "查看订单",
+    "contact": "联系客服",
+    "invalid_order": "订单号无效。",
+    "image_unlocked": "原图片已解锁，可直接下载无水印版本；本次不增加新的生成次数。",
+    "download_image": "打开图片",
+    "back_photo": "回到刚才的照片",
+    "credited": "积分已到账。"
+  },
+  "purchase": {
+    "starter": "购买 10 张图片 · [[pack1Price]]",
+    "locked": "购买后可继续使用",
+    "taxes": "价格以美元计，不含适用税费。适用税费及最终总额将在结账时显示。确认付款后积分到账。",
+    "summary": "{price} · {credits} 积分 · Standard 每张消耗 [[standardCredits]] 积分。税费在结账时显示。",
+    "single_summary": "{price} · 解锁 1 张已有图片 · 不增加生成次数"
+  },
+  "password_reset": {
+    "title": "忘记密码？",
+    "reset": "重置密码",
+    "email": "邮箱地址",
+    "password": "新密码（8–128 个字符）",
+    "send": "发送重置链接",
+    "sent": "如果该邮箱已注册，你将收到操作说明。",
+    "success": "密码已更新，请使用新密码登录。",
+    "invalid": "链接无效或已过期，请重新申请。",
+    "retry": "请稍后重试。",
+    "unavailable": "暂时无法找回密码。",
+    "sign_in": "返回登录",
+    "email_body": "请在一小时内使用此链接重置密码，链接只能使用一次。",
+    "google_only": "此账号使用 Google 登录。请使用 Google 登录，我们没有为此账号创建密码。",
+    "ignore": "如果不是你发起的请求，可以忽略这封邮件。"
+  }
+}

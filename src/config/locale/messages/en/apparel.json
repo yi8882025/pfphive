@@ -1,0 +1,885 @@
+{
+  "tool": {
+    "input": {
+      "mannequin": "Mannequin",
+      "hanger": "Hanger",
+      "flatlay": "Flat lay",
+      "worn": "Worn"
+    },
+    "view": {
+      "front": "Front",
+      "angle": "45° angle",
+      "back": "Back"
+    },
+    "background": {
+      "white": "White",
+      "lightgray": "Light gray",
+      "wood": "Light wood",
+      "linen": "Linen"
+    },
+    "padding": {
+      "tight": "Tight",
+      "standard": "Standard",
+      "loose": "Loose"
+    },
+    "legend": {
+      "input": "What does your photo show?",
+      "view": "View",
+      "background": "Background",
+      "ratio": "Aspect ratio",
+      "padding": "Padding"
+    },
+    "errors": {
+      "upload_type": "Please upload a JPG, PNG or WEBP image.",
+      "upload_size": "This file is larger than 15 MB. Please upload a smaller image.",
+      "upload_small": "This image is too small for a sharp result. Please use a photo at least 800 px on its shortest side.",
+      "upload_invalid": "Please upload a JPG, PNG or WEBP image.",
+      "upload_failed": "Upload failed. Please check your connection and try again.",
+      "rate_limited": "You have made a lot of images in the last few minutes. Please wait a little and try again.",
+      "failed": "Something went wrong and no credits were used. Please try again.",
+      "generic": "Something went wrong and no credits were used. Please try again.",
+      "rate_limit_policy": "Generation limit: {limit} images per {minutes} minutes.",
+      "rate_limit_wait": "Try again in about {time}. No credits were used.",
+      "rate_limit_ready": "You can try again now. Availability is checked when you submit.",
+      "wait_duration": "{minutes}m {seconds}s",
+      "generation_unavailable": "Generation is temporarily unavailable. No credits were used. Please try again shortly.",
+      "reservation_expired": "This generation slot expired or was already used. Please start again. No credits were used."
+    },
+    "stage": {
+      "uploading": "Uploading…",
+      "processing": "Processing…",
+      "finishing": "Finishing…"
+    },
+    "drop_title": "Drop a garment photo here or click to upload",
+    "drop_formats": "JPG, PNG or WEBP, up to 15 MB",
+    "drop_rules": "One garment per photo, fully in frame, evenly lit.",
+    "another_photo": "Use another photo",
+    "shadow": "Soft shadow under the garment",
+    "before": "Before",
+    "after": "After",
+    "compare": "Side by side",
+    "result_alt": "Result",
+    "original_alt": "Original",
+    "photo_alt": "Your photo",
+    "download": "Download",
+    "try_again": "Try again",
+    "try_again_note": "Try again makes a new version and uses {cost, plural, one {# credit} other {# credits}}.",
+    "still_working": "Still working. The result appears here when it is ready.",
+    "can_leave": "You can leave this page. Your image will be saved in My images.",
+    "cost_line": "Uses {cost, plural, one {# credit} other {# credits}} per image.",
+    "balance": "You have {credits} credits.",
+    "refund_line": "A failed image gives the credit back.",
+    "get_more": "Get more credits",
+    "insufficient": "You don't have enough credits for this image. <link>Get more credits</link> to continue.",
+    "insufficient_unverified": "Verify your email or sign in with Google to receive trial credits, or <link>buy credits</link> to continue.",
+    "output": "Output: {width} × {height} px · {format}",
+    "paste_hint": "You can also paste an image with Ctrl+V or ⌘V.",
+    "guide_good_title": "Works best",
+    "guide_good": [
+      "One garment, fully in frame",
+      "Straight-on, evenly lit",
+      "Plain background"
+    ],
+    "guide_bad_title": "Avoid",
+    "guide_bad": [
+      "Cropped hems or sleeves",
+      "Busy backgrounds or several garments"
+    ],
+    "trust": {
+      "private": "Private storage: your photos are not publicly displayed",
+      "refund": "Failed images give the credit back",
+      "size": "2048 px downloads in 1:1, 4:5 or 3:4",
+      "once": "Packs from [[pack1Price]] · no subscription"
+    },
+    "steps": {
+      "photo": "Photo",
+      "settings": "Settings",
+      "result": "Result"
+    },
+    "check_note": "Check the result against your photo before you publish: the AI can add or remove a neck label or tag and change small details.",
+    "version": "Version {number}",
+    "fullscreen": "Full screen preview",
+    "zoom_in": "Zoom in",
+    "cost_short": "{cost, plural, one {# credit} other {# credits}}",
+    "versions": "Session versions",
+    "fit_hint": "The whole image fits in the canvas. Zoom in to check garment details.",
+    "pan": "Move image",
+    "exit_fullscreen": "Exit full screen",
+    "zoom_reset": "Reset zoom",
+    "pan_hint": "Zoom in and drag to inspect details. Use the hand tool to move; arrow keys also work.",
+    "composition_hint": "Framing reference only. These settings apply to the next generation and do not edit the current result.",
+    "current_result": "Current result: {width} × {height} px · {format}",
+    "next_settings": "Next generation settings",
+    "fit": "Fit",
+    "zoom_out": "Zoom out",
+    "references": {
+      "title": "Extra photos (optional)",
+      "hint": "More photos of the same garment help the AI get hidden details right. They don't cost extra.",
+      "collar": "Inside of the collar",
+      "collar_hint": "Shows the real neck label, or that there is none",
+      "angle": "Another angle",
+      "angle_hint": "Back or side, for details the main photo hides",
+      "remove": "Remove {name}"
+    },
+    "batch": {
+      "single_title": "Single item",
+      "single_hint": "Process one garment",
+      "batch_title": "Batch processing",
+      "batch_hint": "Process several garments",
+      "hint": "Each photo should show a different garment. Up to 10 photos share one set of settings. For collar or extra-angle photos, use single-item processing.",
+      "pick": "Drop or select up to 10 garment photos",
+      "price": "{count, plural, one {# photo} other {# photos}} × {cost, plural, one {# credit} other {# credits}} = {total, plural, one {# credit} other {# credits}}",
+      "insufficient": "Your balance is too low for this batch.",
+      "too_many": "Select no more than 10 photos.",
+      "start": "Start batch",
+      "download_all": "Download completed images",
+      "waiting": "Waiting",
+      "processing": "Processing",
+      "done": "Completed",
+      "failed": "Failed",
+      "refunded": "Credits refunded.",
+      "not_charged": "No credits charged.",
+      "pending": "Check My images for the final result and refund status.",
+      "single_short": "One photo",
+      "batch_short": "Batch"
+    },
+    "trial_note": "Sign in with email or Google. New accounts can try 1 Standard image ([[trialCredits]] trial credits). Watermarked preview; unlock this already-generated image for [[unlockPrice]] via PayPal. Trial credits are granted after email verification; Google sign-in counts as verified.",
+    "trial_fallback": "Sign in with email or Google. New accounts can try 1 Standard image ([[trialCredits]] trial credits). Watermarked preview; unlock this already-generated image for [[unlockPrice]] via PayPal. Trial credits are granted after email verification; Google sign-in counts as verified.",
+    "processing": {
+      "label": "Processing mode",
+      "standard": "Standard",
+      "charge": "{cost, plural, one {# credit} other {# credits}} per generation",
+      "standard_description": "2K source for finer fabric and print detail. Check each result against your garment.",
+      "output_note": "Download: 2048 px on the short edge."
+    },
+    "view_back_hint": "With only a front photo, the back is inferred by AI. If you have a back photo, upload it.",
+    "change_color": "Change color",
+    "view_large": "View large",
+    "compare_original": "Compare with original",
+    "close": "Close",
+    "put_on_model": "Put on a model",
+    "trial_preview_notice": "Watermarked preview only. Unlock this image for [[unlockPrice]], or buy 10 images for [[pack1Price]].",
+    "unlock_download": "This image · [[unlockPrice]]",
+    "download_pack": "10 images · [[pack1Price]]",
+    "catalog_support": "Questions about batch editing or downloads? Email us",
+    "unlock_details": "Your image is ready. Unlock this original without a watermark; no new generation is needed. A pack also adds more generations and unlocks your trial image.",
+    "draft_restored_notice": "Your photo and settings are restored. Check them, then create your preview.",
+    "draft_unavailable_notice": "This browser could not save the photo for sign-in. If the page reloads, choose it again.",
+    "upload_action": "Choose a photo",
+    "phone_transfer": {
+      "title": "Upload from your phone",
+      "intro": "Scan, select photos, and they arrive here.",
+      "show": "Show QR code",
+      "new_code": "Upload more photos",
+      "loading": "Connecting…",
+      "qr_alt": "Scan to send a photo from your phone",
+      "waiting": "Scan to upload from your phone.",
+      "reconnecting": "Connection interrupted. Reconnecting…",
+      "received": "Photo received. Check it in the editor.",
+      "expired": "This code has expired. Create a new one on the computer.",
+      "error": "Could not connect. Try again in a moment.",
+      "private_note": "Temporary copies are removed after receipt or expiry.",
+      "phone_title": "Send a photo to your computer",
+      "phone_intro": "Select clothing photos from your album. They will appear automatically on your computer.",
+      "phone_received": "Received on your computer. Continue editing there.",
+      "unpaired": "Scan the QR code shown beside the upload area on your computer.",
+      "sent": "Photo sent. Waiting for your computer to receive it…",
+      "selected_alt": "Selected clothing photo",
+      "choose": "Choose photos",
+      "change_photo": "Choose different photos",
+      "formats": "JPG, PNG or WEBP · up to 15 MB each · shortest side at least 800 px. Large photos may be resized for transfer.",
+      "send": "Send to computer",
+      "sending": "Sending… {progress}%",
+      "keep_open": "Keep the editor open on your computer.",
+      "upload_type": "Choose a JPG, PNG or WEBP photo.",
+      "upload_size": "This photo is too large to send. Try a smaller copy.",
+      "upload_small": "Choose a clearer photo with a shortest side of at least 800 pixels.",
+      "upload_invalid": "This photo could not be read. Choose another image.",
+      "send_failed": "Transfer failed. Check your connection and try again.",
+      "retry": "Try upload again",
+      "limit": "Up to {count} photos at once",
+      "batch_progress": "Uploaded {count} of {total} photos",
+      "received_count": "{count} photos received",
+      "phone_received_count": "Your computer received {count} photos. Continue editing there.",
+      "preparing": "Preparing photos…",
+      "too_many": "Select no more than {count} photos.",
+      "batch_full": "Your batch is full.",
+      "single_intro": "Scan to upload one photo.",
+      "single_phone_intro": "Choose one clothing photo. It will appear automatically on your computer.",
+      "single_choose": "Choose one photo",
+      "phone_connected": "Phone connected. Choose photos on your phone.",
+      "phone_uploading": "Uploading from your phone… {progress}%",
+      "receiving": "Receiving photos {count} / {total}",
+      "preparing_count": "Preparing photos {count} / {total}"
+    }
+  },
+  "example": {
+    "input": {
+      "mannequin": "Mannequin",
+      "hanger": "Hanger",
+      "flatlay": "Flat lay",
+      "worn": "Worn"
+    },
+    "output": {
+      "ghost": "Ghost mannequin",
+      "flatlay": "Flat lay"
+    },
+    "illustration_caption": "Illustration: the mannequin is removed and the inner neck is filled in.",
+    "before_alt": "{garment}, {input} photo before",
+    "after_alt": "{output} result of the same {garment}",
+    "cases": {
+      "G1": {
+        "garment": "crew neck T-shirt",
+        "point": "Natural inner neck"
+      },
+      "G2": {
+        "garment": "collared shirt",
+        "point": "Collar and placket keep their shape"
+      },
+      "G3": {
+        "garment": "hoodie",
+        "point": "Inside of the hood"
+      },
+      "G4": {
+        "garment": "dress",
+        "point": "Hanger removed, natural shoulders"
+      },
+      "G5": {
+        "garment": "jacket",
+        "point": "Structured outerwear shape"
+      },
+      "G6": {
+        "garment": "printed T-shirt",
+        "point": "Flat to 3D, print unchanged"
+      },
+      "G7": {
+        "garment": "knit sweater",
+        "point": "Knit texture kept"
+      },
+      "G8": {
+        "garment": "T-shirt (back)",
+        "point": "Back view, no inner neck added"
+      },
+      "G9": {
+        "garment": "denim jacket (45° view)",
+        "point": "45° view from a front photo"
+      },
+      "G10": {
+        "garment": "T-shirt with a collar photo",
+        "point": "Real neck label kept from the collar photo"
+      },
+      "F1": {
+        "garment": "printed T-shirt",
+        "point": "Print and color unchanged"
+      },
+      "F2": {
+        "garment": "dress",
+        "point": "Long garment proportions"
+      },
+      "F3": {
+        "garment": "shirt",
+        "point": "Sleeves laid out naturally"
+      },
+      "F4": {
+        "garment": "jeans",
+        "point": "Pants laid flat"
+      },
+      "F5": {
+        "garment": "hoodie",
+        "point": "Person removed, garment kept"
+      },
+      "F6": {
+        "garment": "printed T-shirt",
+        "point": "Linen surface background"
+      },
+      "F7": {
+        "garment": "striped long-sleeve T-shirt",
+        "point": "Person removed, stripes kept"
+      },
+      "P2G": {
+        "garment": "crew neck T-shirt",
+        "point": "Same photo as the flat lay"
+      },
+      "P2F": {
+        "garment": "crew neck T-shirt",
+        "point": "Same photo as the ghost mannequin"
+      },
+      "P3G": {
+        "garment": "oxford shirt",
+        "point": "Collar, buttons and pocket kept"
+      },
+      "P3D": {
+        "garment": "oxford shirt (collar close-up)",
+        "point": "Close-up: collar and top buttons"
+      },
+      "P3F": {
+        "garment": "oxford shirt",
+        "point": "Long sleeves laid out"
+      },
+      "P5G": {
+        "garment": "chore jacket",
+        "point": "Four buttons and patch pockets kept"
+      },
+      "P5F": {
+        "garment": "chore jacket",
+        "point": "Structured jacket laid flat"
+      },
+      "P1F": {
+        "garment": "polo shirt",
+        "point": "Collar and placket laid flat"
+      },
+      "P6F": {
+        "garment": "knit sweater",
+        "point": "Soft color kept"
+      },
+      "P1G": {
+        "garment": "polo shirt",
+        "point": "Polo collar and placket"
+      },
+      "P4G": {
+        "garment": "midi dress",
+        "point": "Gathered waist kept"
+      },
+      "P4F": {
+        "garment": "midi dress",
+        "point": "Long dress laid flat"
+      },
+      "P6G": {
+        "garment": "knit sweater",
+        "point": "Knit texture, no label added"
+      },
+      "C1G": {
+        "garment": "burgundy V-neck T-shirt",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C1A": {
+        "garment": "burgundy V-neck T-shirt",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C1F": {
+        "garment": "burgundy V-neck T-shirt",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C2G": {
+        "garment": "cobalt blue zip hoodie",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C2A": {
+        "garment": "cobalt blue zip hoodie",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C2F": {
+        "garment": "cobalt blue zip hoodie",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C3G": {
+        "garment": "black denim jacket",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C3A": {
+        "garment": "black denim jacket",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C3F": {
+        "garment": "black denim jacket",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C4G": {
+        "garment": "emerald A-line dress",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C4A": {
+        "garment": "emerald A-line dress",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C4F": {
+        "garment": "emerald A-line dress",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C5G": {
+        "garment": "ecru wide-leg jeans",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C5F": {
+        "garment": "ecru wide-leg jeans",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C6G": {
+        "garment": "brick red rib-knit sweater",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C6A": {
+        "garment": "brick red rib-knit sweater",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C6F": {
+        "garment": "brick red rib-knit sweater",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C7G": {
+        "garment": "deep purple polo",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C7A": {
+        "garment": "deep purple polo",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C7F": {
+        "garment": "deep purple polo",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "C8G": {
+        "garment": "caramel button-down shirt",
+        "point": "Front ghost mannequin from one fixed sample photo"
+      },
+      "C8A": {
+        "garment": "caramel button-down shirt",
+        "point": "45° ghost mannequin from the same front photo"
+      },
+      "C8F": {
+        "garment": "caramel button-down shirt",
+        "point": "White-background flat lay from the same sample photo"
+      },
+      "D1G": {
+        "garment": "Ivory geometric-print T-shirt",
+        "point": "Front ghost mannequin"
+      },
+      "D1F": {
+        "garment": "Ivory geometric-print T-shirt",
+        "point": "Flat lay · White · 1:1"
+      },
+      "D2G": {
+        "garment": "Blue striped shirt",
+        "point": "Front ghost mannequin"
+      },
+      "D2A": {
+        "garment": "Blue striped shirt",
+        "point": "45° view from the same front photo"
+      },
+      "D2F": {
+        "garment": "Blue striped shirt",
+        "point": "Flat lay · Light gray · 4:5"
+      },
+      "D3G": {
+        "garment": "Mustard puffer jacket",
+        "point": "Front ghost mannequin"
+      },
+      "D3B": {
+        "garment": "Mustard puffer jacket",
+        "point": "Back view from the same front photo"
+      },
+      "D3F": {
+        "garment": "Mustard puffer jacket",
+        "point": "Flat lay · Linen · 3:4"
+      },
+      "D4G": {
+        "garment": "Khaki trench coat",
+        "point": "Front ghost mannequin"
+      },
+      "D4A": {
+        "garment": "Khaki trench coat",
+        "point": "45° view from the same front photo"
+      },
+      "D4B": {
+        "garment": "Khaki trench coat",
+        "point": "Back view from the same front photo"
+      },
+      "D4F": {
+        "garment": "Khaki trench coat",
+        "point": "Flat lay · Light wood · 3:4"
+      },
+      "D5G": {
+        "garment": "Sage cable-knit cardigan",
+        "point": "Front ghost mannequin"
+      },
+      "D5A": {
+        "garment": "Sage cable-knit cardigan",
+        "point": "45° view from the same front photo"
+      },
+      "D5F": {
+        "garment": "Sage cable-knit cardigan",
+        "point": "Flat lay · White · 4:5"
+      },
+      "D6G": {
+        "garment": "Terracotta shirt dress",
+        "point": "Front ghost mannequin"
+      },
+      "D6F": {
+        "garment": "Terracotta shirt dress",
+        "point": "Flat lay · Light gray · 3:4"
+      },
+      "D7G": {
+        "garment": "Light-blue denim shorts",
+        "point": "Front ghost mannequin"
+      },
+      "D8G": {
+        "garment": "Burgundy pleated skirt",
+        "point": "Front ghost mannequin"
+      },
+      "D9G": {
+        "garment": "Pale-yellow baby romper",
+        "point": "Front ghost mannequin"
+      },
+      "D10F": {
+        "garment": "Dusty-rose ribbed tank top",
+        "point": "Flat lay · Linen · 4:5"
+      },
+      "D11F": {
+        "garment": "Charcoal joggers",
+        "point": "Flat lay · White · 3:4"
+      },
+      "D12F": {
+        "garment": "Lavender embroidered sweatshirt",
+        "point": "Flat lay · Light wood · 1:1"
+      },
+      "M1": {
+        "garment": "Ivory geometric-print T-shirt",
+        "point": "At web size, print-edge clarity is not noticeably different; neckline and folds differ."
+      },
+      "M2": {
+        "garment": "Blue striped shirt",
+        "point": "Standard has smoother stripe edges but wider spacing; a consistent web-size detail improvement is not apparent."
+      },
+      "M3": {
+        "garment": "Sage cable-knit cardigan",
+        "point": "Standard has stronger stitch contrast; cable placement changes, so it is not necessarily more faithful to the garment."
+      },
+      "M4": {
+        "garment": "Lavender embroidered sweatshirt",
+        "point": "Standard has clearer collar rib, but flatter flower stitching; embroidery clarity is not noticeably improved at web size."
+      },
+      "D14G": {
+        "garment": "Champagne silk tie-neck blouse",
+        "point": "Front ghost mannequin"
+      },
+      "D15G": {
+        "garment": "Oxblood leather biker jacket",
+        "point": "Front ghost mannequin"
+      },
+      "D17G": {
+        "garment": "Ivory floral-jacquard waistcoat",
+        "point": "Front ghost mannequin"
+      },
+      "D13G": {
+        "garment": "Charcoal herringbone blazer",
+        "point": "Front ghost mannequin"
+      },
+      "D16G": {
+        "garment": "Deep teal rib-knit midi dress",
+        "point": "Front ghost mannequin"
+      },
+      "D18G": {
+        "garment": "Olive linen-blend utility jumpsuit",
+        "point": "Front ghost mannequin"
+      },
+      "D19G": {
+        "garment": "Rust half-zip track top",
+        "point": "Front ghost mannequin"
+      },
+      "D20G": {
+        "garment": "Ecru embroidered linen tunic",
+        "point": "Step 2: standard flat lay to ghost mannequin"
+      },
+      "D13F": {
+        "garment": "Charcoal herringbone blazer",
+        "point": "Flat lay · White · 4:5"
+      },
+      "D14F": {
+        "garment": "Champagne silk tie-neck blouse",
+        "point": "Flat lay · Linen · 4:5"
+      },
+      "D15F": {
+        "garment": "Oxblood leather biker jacket",
+        "point": "Flat lay · Light wood · 4:5"
+      },
+      "D16F": {
+        "garment": "Deep teal rib-knit midi dress",
+        "point": "Flat lay · Linen · 3:4"
+      },
+      "D18F": {
+        "garment": "Olive linen-blend utility jumpsuit",
+        "point": "Flat lay · Light wood · 3:4"
+      },
+      "D20F": {
+        "garment": "Ecru embroidered linen tunic",
+        "point": "Flat lay · Light wood · 4:5"
+      },
+      "D14A": {
+        "garment": "Champagne silk tie-neck blouse",
+        "point": "45° view from the same front photo"
+      },
+      "D15A": {
+        "garment": "Oxblood leather biker jacket",
+        "point": "45° view from the same front photo"
+      },
+      "M5": {
+        "garment": "Charcoal herringbone blazer",
+        "point": "Standard has stronger but coarser herringbone contrast; basic is softer. The clarity difference is not obvious at web size; stronger contrast does not mean more faithful fabric."
+      },
+      "M6": {
+        "garment": "Champagne silk tie-neck blouse",
+        "point": "Standard has slightly stronger silk highlights; basic is softer. Bow folds and hem differ, but detail improvement is not obvious at web size."
+      },
+      "M7": {
+        "garment": "Oxblood leather biker jacket",
+        "point": "Leather grain, zipper placement and panel edges look close; folds differ slightly. The clarity difference is not obvious at web size."
+      },
+      "M8": {
+        "garment": "Deep teal rib-knit midi dress",
+        "point": "Rib definition is close. Basic has a slightly wider skirt and different neckline and hem folds; the clarity difference is not obvious at web size."
+      },
+      "M9": {
+        "garment": "Ivory floral-jacquard waistcoat",
+        "point": "Both redraw the jacquard pattern. Basic has slightly stronger floral contrast; standard looks softer. The clarity difference is not obvious at web size; neither verifies the original motif placement."
+      },
+      "M10": {
+        "garment": "Olive linen-blend utility jumpsuit",
+        "point": "Basic is slightly darker and has different belt folds and pocket outlines. Linen and seam clarity are close; the difference is not obvious at web size."
+      },
+      "M11": {
+        "garment": "Rust half-zip track top",
+        "point": "The zipper, piping and ribbing look similarly clear; sleeve folds and collar shape differ slightly. The clarity difference is not obvious at web size."
+      },
+      "M12": {
+        "garment": "Ecru embroidered linen tunic",
+        "point": "Standard has stronger linen texture contrast; basic is softer. Embroidery and side-slit shapes differ, but detail improvement is not obvious at web size. Both retain five leaves and four buttons."
+      }
+    },
+    "notes": {
+      "label_text_removed": "The neck label is kept, but the small text on it is not.",
+      "unseen_side": "The 45° view reconstructs the side that the front photo does not show; those hidden details are generated, not verified.",
+      "zipper_opening_changed": "The flat lay closes the zipper farther up, making the neck opening smaller than in the original photo.",
+      "denim_wash_changed": "The denim grain and wash marks differ from the original photo.",
+      "unseen_side_denim": "The denim grain and wash marks differ. The unseen side in the 45° view is generated, not verified.",
+      "pique_texture_changed": "The polo fabric has a more diagonal weave pattern than the original piqué texture.",
+      "unseen_side_pique": "The polo weave pattern differs. The unseen side in the 45° view is generated, not verified.",
+      "neckline_shallower": "The V-neck is shallower in this flat-lay result than in the original photo.",
+      "d1_ghost": "The ivory is slightly warmer. Print edges and spacing, and sleeve-opening angles, change subtly; the inner neck and fabric folds are reconstructed by AI.",
+      "d1_flatlay": "The ivory is slightly warmer. The print sits a little lower relative to the neck, the neckline spreads wider, and the fabric texture and folds are regenerated.",
+      "d2_ghost": "The blue is brighter, the waist is more fitted and the pocket bottom is rounder. Fine stripes and folds are redrawn; the inner neck is inferred from the front photo.",
+      "d2_flatlay": "The blue is brighter and the pocket bottom is rounder. Fine stripes, the inner neck and folds are regenerated, with the sleeves spread farther out.",
+      "d2_angle": "Generated with the 45° setting; the unseen side and inner neck are inferred by AI. The blue is brighter, the waist narrower and the pocket bottom rounder; fine stripes are redrawn. The turn is approximate.",
+      "d3_ghost": "The yellow is brighter. Quilting spacing, zipper pulls and pocket-zip proportions change slightly; AI reconstructs the inner collar and folds.",
+      "d3_back": "The input shows only the front. The unseen back, quilting and rear collar are inferred by AI and cannot be verified from this photo. The yellow is brighter and folds are redrawn.",
+      "d3_flatlay": "Pocket zips are longer than in the input, and the yellow is more saturated. Quilting spacing, the inner collar and fabric folds are regenerated.",
+      "d4_ghost": "The khaki is lighter and more beige. The belt knot and hanging ends, inner-neck seams and fabric folds are redrawn; seven visible front buttons remain.",
+      "d4_angle": "The unseen side and inner-neck details are inferred by AI. The khaki is lighter; the belt ends and folds change. This is a generated view using the 45° setting, not a verified side photograph.",
+      "d4_back": "The input shows only the front. The unseen back panel, centre seam and rear belt arrangement are inferred by AI and cannot be verified from this photo. The khaki is lighter and folds are regenerated.",
+      "d4_flatlay": "Seven front buttons, pockets, shoulder and cuff tabs remain. Khaki looks lighter; the belt knot, inner neck seams and folds are redrawn, and the sleeves spread wider.",
+      "d5_ghost": "Five cream buttons and the cable-knit style remain. Sage looks slightly brighter; cable and rib positions, the hem and inner back neckline are regenerated.",
+      "d5_angle": "Five cream buttons remain. Sage is slightly brighter, and cable/rib positions and folds are redrawn. The unseen side and inner neckline are inferred by AI; the requested 45° turn is approximate.",
+      "d5_flatlay": "Five cream buttons and the cable-knit style remain. Sage is brighter; cable/rib positions, the neckline and folds are redrawn. Sleeves spread wider and the hem is straighter.",
+      "d6_ghost": "Seven front buttons and two pockets remain. Terracotta is brighter; the belt knot and tails, pocket edges, button spacing, inner neckline and folds are redrawn.",
+      "d6_flatlay": "Seven buttons and two pockets remain. Terracotta is brighter; sleeves and hem spread wider. The belt knot/tails, pocket outlines, button spacing and folds are redrawn.",
+      "d7_ghost": "The waist button, front pockets, coin pocket and rolled cuffs remain. Blue is slightly brighter; denim wash, grain, stitching and cuff folds are redrawn. The inner waist and volume are generated by AI.",
+      "d8_ghost": "The plain waistband and pleated style remain. Burgundy is brighter; pleat spacing, the hem curve and fabric texture are redrawn. The inner waist and volume are generated by AI.",
+      "d9_ghost": "Three crotch snaps and the chest pocket remain. Yellow is brighter; pocket edges, stitching, collar rib and folds are redrawn. The inner neckline and volume are generated by AI.",
+      "d10_flatlay": "The person and shorts are removed. Dusty rose is brighter, the neckline is deeper, and armholes, waist shape, rib spacing and folds are redrawn. The unseen inner back is inferred by AI.",
+      "d11_flatlay": "The person and socks are removed; two pockets, the cream drawstring and elastic cuffs remain. Charcoal looks warmer, legs are straighter, and the drawstring knot/length, fabric grain and folds are redrawn.",
+      "m1_standard": "Ivory is warmer; print outlines, placement and spacing, collar width, sleeve angles and folds are redrawn compared with the input.",
+      "m2_standard": "Five front buttons and the chest pocket remain. Blue is brighter; stripes are more widely spaced and redrawn, the pocket bottom is rounder, and sleeve shape, inner neckline and folds differ from the input.",
+      "m3_standard": "Five cream buttons remain. Sage is slightly brighter; cable/rib details and positions, placket width, shoulders, hem and inner neckline are redrawn compared with the input.",
+      "d12_flatlay": "The person and trousers are removed, and five petals remain. Lavender is brighter; flower/leaf geometry and stitch texture, the inner neckline, sleeve angles and folds are redrawn.",
+      "m4_standard": "Five petals and two leaves remain. Lavender is brighter and cooler; flower/leaf shapes and placement are redrawn and the stitching looks flatter. Collar/inner neckline, sleeve angles and folds also differ from the input.",
+      "d14_ghost": "The silk looks warmer and glossier; the bow loops are rebalanced, folds smoother and shoulders rounder. The six visible front buttons in the input and one button on each cuff remain, with some front buttons behind the bow.",
+      "d15_ghost": "The leather is brighter and redder, with redrawn grain and creases, a slimmer waist and slightly changed hip-zip angles. Four lapel snaps and six zippers remain. The inner collar is inferred by AI.",
+      "d17_ghost": "The ivory is brighter, the floral-jacquard outlines and placement are redrawn, and the waist is more fitted. Four front buttons and both welt pockets remain. The inner fabric unseen on the mannequin is inferred by AI.",
+      "d13_ghost": "The herringbone is redrawn coarser and with stronger contrast; the waist is more fitted and the shoulders rounder. The two front buttons, three buttons on each cuff and three pockets remain. The inner collar is inferred by AI.",
+      "d16_ghost": "The teal is more vivid, the square neckline slightly deeper and the waist more fitted. Rib alignment and hem folds are redrawn. No fasteners or pockets are added; the dimensional form is generated by AI.",
+      "d18_ghost": "The olive is lighter; linen slubs, pocket outlines and belt knot/ends are redrawn, with a slimmer waist and more symmetrical legs. Four front buttons and four patch pockets remain. The text-free sample input is attempt 2.",
+      "d19_ghost": "The rust is brighter and redder, the surface smoother, and the piping and folds rearranged. The collar is stiffer and waist more fitted. The single half zip remains; no hood or pockets are added. The inner collar is inferred by AI.",
+      "d20_ghost": "A two-step result: this ghost mannequin uses the selected standard flat lay as its input. Compared with that flat lay, shoulders are rounder, the waist narrower and side slits longer; linen grain and embroidery stitches are redrawn again. Five leaves and four buttons remain, along with the first step’s colour and texture changes.",
+      "d13_flatlay": "The weave has stronger contrast, the shoulders and waist are more symmetrical, and the hem lies flatter. Both front buttons, three buttons on each cuff, the chest welt and both hip pockets remain. The inner neck is inferred by AI.",
+      "d14_flatlay": "On linen, the silk looks warmer and glossier; the bow, sleeve folds and curved hem are rearranged into a flatter, more symmetrical outline. The six front buttons and one button on each cuff remain, with the upper buttons partly covered by the bow.",
+      "d15_flatlay": "On wood, the leather is brighter and redder with recreated grain and folds; the waist is slimmer and the hip zips slightly longer. Four lapel snaps and six zippers remain, with the sleeves spread into a flatter outline.",
+      "d16_flatlay": "The teal is more vivid, the neckline and waist more symmetrical and fitted. Neck binding, rib alignment and hem waves are redrawn on the linen surface; no fasteners or pockets are added.",
+      "d18_flatlay": "On wood, the olive is lighter and the fabric slubs, seams, pocket outlines and belt knot/ends are redrawn. The waist and legs are more symmetrical. Four front buttons and four patch pockets remain; the text-free sample input is attempt 2.",
+      "d20_flatlay": "The person is removed, but the ivory is warmer, linen slubs coarser and the embroidered sprig larger with redrawn leaf angles and stitches. All five leaves and four front buttons remain. Sleeves and hem are rearranged and side slits lengthened; the hidden inner collar is inferred by AI.",
+      "d14_angle": "The silk is warmer and glossier; the bow, folds and curved hem are rearranged. Visible buttons remain. The side not shown in the front photo and the inner collar are inferred by AI; side seams cannot be verified from this input.",
+      "d15_angle": "The chest zip remains visible, but the leather is brighter, its grain and creases redrawn, and the waist more fitted. The side and inner collar unseen in the single front photo are inferred by AI; the side seams are unverified.",
+      "m5_basic": "The blazer is slightly darker and softer; the weave and lapel folds are redrawn and the waist is more fitted. Two front buttons, three per cuff and three pockets remain. The inner collar is inferred by AI.",
+      "m6_basic": "The silk is warmer and glossier than the input; the bow is smaller and rebalanced, with folds and hem rearranged. The six front buttons and one per cuff remain, partly covered by the bow.",
+      "m7_basic": "The leather is brighter and redder, with grain and creases redrawn and a narrower waist. Four lapel snaps and six zippers remain; the inner collar is inferred by AI. Attempt 1 failed due to service capacity and produced no image; attempt 2 is shown.",
+      "m8_basic": "The teal is more vivid, the neckline slightly deeper and the waist more fitted; ribs and hem folds are redrawn. No fasteners or pockets are added. The volume and inner neckline are inferred by AI.",
+      "m9_basic": "The ivory is brighter, floral motifs and their placement are redrawn, and the waist is more fitted. Four buttons and two welt pockets remain. The patterned inner fabric is inferred by AI.",
+      "m10_basic": "The olive is lighter; linen slubs, seams and pocket outlines are redrawn. The belt knot and ends are rearranged and the waist and legs more symmetrical. Four buttons and four patch pockets remain. The fixed input is attempt 2.",
+      "m11_basic": "The rust is brighter and redder, with a smoother surface, redrawn piping and folds, a stiffer collar and more fitted waist. The single half zipper remains; no hood or pockets are added. The inner collar is inferred by AI.",
+      "m12_basic": "The ivory is warmer and the linen weave redrawn. The sprig, leaf angles and stitches are reshaped, while five leaves and four buttons remain. Sleeves and hem are rearranged and side slits lengthened. The hidden inner neckline is inferred from the worn photo."
+    },
+    "attempt": "Attempt {n} of up to 3",
+    "same_photo": "Results from the same photo",
+    "same_photo_caption": "One photo, two results. Drag to compare.",
+    "flatlay_hint": "Select Flat lay above to see the flat lay result from this same photo.",
+    "mode": {
+      "basic": "Historical Basic example · 1K; new generations use Standard [[standardResolution]] only",
+      "standard": "Standard mode · 2K"
+    },
+    "stage_original": "Original photo",
+    "hero_caption": "One photo, two results.",
+    "choose_stage": "Choose what to show",
+    "autoplay_pause": "Pause the slideshow",
+    "autoplay_play": "Play the slideshow"
+  },
+  "packs": {
+    "checkout_failed": "Checkout could not start. Please try again.",
+    "billing_type": "Payment schedule",
+    "one_time": "One-time packs",
+    "monthly": "Monthly plans",
+    "monthly_terms": "Renews monthly. Cancel in Billing; your paid period continues. Unused monthly credits expire at period end and do not roll over.",
+    "monthly_unavailable": "Monthly checkout is not available yet.",
+    "subscribe": "Subscribe",
+    "credits_per_month": "credits per month",
+    "month_unit": "/month",
+    "choose_image": "Choose an image",
+    "per_generation": "About {price} per Standard generation",
+    "generation_note": "Each new version uses a generation. Failed generations return their credits automatically."
+  },
+  "my_images": {
+    "title": "My images",
+    "intro": "Only you can see these. Images are deleted automatically 30 days after creation. Purchase a pack to unlock watermark-free downloads.",
+    "empty_title": "No images yet",
+    "failed": "Failed. The credit was returned.",
+    "processing": "Processing…",
+    "download": "Download",
+    "tool": {
+      "apparel-ghost": "Ghost mannequin",
+      "apparel-flatlay": "Flat lay",
+      "apparel-recolor": "Color change",
+      "apparel-onmodel": "On model"
+    },
+    "image_alt": "{tool} image",
+    "empty_text": "Create your first <ghost>ghost mannequin</ghost> or <flat>flat lay</flat> image.",
+    "filter_all": "All",
+    "delete": "Delete",
+    "delete_confirm": "Delete this image and its original photo? This can't be undone.",
+    "delete_failed": "Couldn't delete the image. Please try again.",
+    "change_color": "Change color",
+    "put_on_model": "Put on a model"
+  },
+  "recolor": {
+    "source_title": "1. Your garment photo",
+    "source_hint": "A white or light, plain background works best: colors are calibrated only on those.",
+    "source_from_result": "From your result",
+    "ghost_first": "Photo on a busy background? <link>Make a ghost mannequin image first</link>, then change its color.",
+    "colors_title": "2. Choose up to {max} colors",
+    "selected": "{count} of {max} selected",
+    "swatch_label": "Swatch photo (most accurate)",
+    "swatch_hint": "A close-up of the fabric or a color card, taken in daylight.",
+    "swatch_add": "Upload a swatch",
+    "swatch_item": "Swatch {number}",
+    "custom_label": "Hex code",
+    "custom_picker": "Color picker",
+    "custom_add": "Add color",
+    "presets_label": "Common colors",
+    "remove": "Remove {color}",
+    "keep_print": "Keep prints, logos, buttons and zips in their original colors",
+    "generate": "Create {count, plural, one {# color} other {# colors}} · {cost, plural, one {# credit} other {# credits}}",
+    "note": "AI color change: the result depends on the light in your photo and on your screen. Compare each image with the real product before you list it.",
+    "not_calibrated": "Color calibration was not applied (busy background or a multi-color garment). Check this color carefully.",
+    "bg_title": "This photo does not have a plain, light background",
+    "bg_body": "Colors can only be calibrated on a white or light background. Make a ghost mannequin image first and change its color, or continue without calibration.",
+    "bg_ghost": "Make a ghost mannequin image first",
+    "bg_continue": "Continue without calibration",
+    "results_title": "Results",
+    "result_alt": "The garment in {color}",
+    "failed": "This color failed. The credit was returned.",
+    "my_images": "All results are also saved in <link>My images</link>.",
+    "errors": {
+      "no_source": "Upload a garment photo first.",
+      "no_colors": "Choose at least one color.",
+      "custom_invalid": "Enter a hex code such as #B5885A.",
+      "sign_in": "Sign in to change colors. Trial credits are granted after email verification; Google sign-in counts as verified."
+    },
+    "presets": {
+      "black": "Black",
+      "white": "White",
+      "navy": "Navy",
+      "camel": "Camel",
+      "burgundy": "Burgundy",
+      "forest": "Forest green",
+      "sage": "Sage green",
+      "dusty_rose": "Dusty rose",
+      "light_gray": "Light gray",
+      "charcoal": "Charcoal",
+      "cream": "Cream",
+      "sky": "Sky blue"
+    },
+    "generate_empty": "Choose a color first",
+    "progress": "{done} of {total} done"
+  },
+  "onmodel": {
+    "source_title": "1. Your garment",
+    "source_hint": "A ghost mannequin or flat lay result works best. Mannequin, hanger and on-model photos also work: the person in the photo is replaced.",
+    "source_from_result": "From your result",
+    "garment": {
+      "legend": "What is it?",
+      "auto": "Auto-detect",
+      "top": "Top",
+      "outerwear": "Jacket or coat",
+      "bottom": "Trousers or skirt",
+      "dress": "Dress or one-piece",
+      "set": "Set (top + bottom)",
+      "note": "For a whole set, keep Auto-detect or choose Set; to show only one piece of it, choose that piece. Underwear, swimwear and sleepwear are not supported."
+    },
+    "models_title": "2. Choose up to {max} models",
+    "selected": "{count} of {max} selected",
+    "filter": {
+      "gender": "Gender",
+      "age": "Age",
+      "body": "Body",
+      "all": "All"
+    },
+    "gender": {
+      "female": "Women",
+      "male": "Men"
+    },
+    "age": {
+      "35": "30–40s",
+      "55": "50+",
+      "kid": "Kids",
+      "20s": "20s"
+    },
+    "body": {
+      "standard": "Standard",
+      "plus": "Plus size"
+    },
+    "who": {
+      "woman": "Woman",
+      "man": "Man",
+      "girl": "Girl",
+      "boy": "Boy"
+    },
+    "years": "{years} years",
+    "framing": {
+      "legend": "Framing",
+      "full": "Full body",
+      "knee": "Head to knee",
+      "note": "Framing only sets how much of the model is in the picture. Which pieces the model wears comes from What is it?"
+    },
+    "pose": {
+      "legend": "Pose",
+      "front": "Front",
+      "angle": "Turned",
+      "walk": "Walking"
+    },
+    "background": {
+      "legend": "Background",
+      "lightgray": "Light gray",
+      "white": "White"
+    },
+    "generate": "Create {count, plural, one {# photo} other {# photos}} · {cost, plural, one {# credit} other {# credits}}",
+    "generate_empty": "Choose a model first",
+    "progress": "{done} of {total} done",
+    "note": "AI-generated models, not real people. The fit shown is an illustration: check the garment details and describe real sizes and fit in your listing.",
+    "results_title": "Results",
+    "result_alt": "{model} wearing the garment",
+    "failed": "This photo failed. The credit was returned.",
+    "my_images": "All results are also saved in <link>My images</link>.",
+    "errors": {
+      "no_source": "Upload a garment photo first.",
+      "no_models": "Choose at least one model.",
+      "sign_in": "Sign in to create on-model photos. Trial credits are granted after email verification; Google sign-in counts as verified."
+    },
+    "kid_note": "Children's models are for regular children's clothing only, shown in modest, neutral catalog poses."
+  }
+}

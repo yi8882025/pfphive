@@ -1,0 +1,334 @@
+{
+  "prices_updated": "Prices last updated: {date}",
+  "metadata": {
+    "title": "AI Clothing Photo Pricing – One-Time Credit Packs",
+    "description": "No subscription: pay per image generation for AI clothing product photos. One-time packs from $2.99 for 10 Standard generations; clear budgets for 200 photos."
+  },
+  "h1": "Pricing for ghost mannequin, flat lay and AI model photos",
+  "subtitle": "Start with [[pack1Images]] Standard generations for [[pack1Price]]. One-time packs for a few listings or your next collection, with no automatic renewal.",
+  "page": {
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "items": [
+          {
+            "title": "Single image",
+            "description": "Unlock this existing image without a watermark. No new generations included.",
+            "interval": "one-time",
+            "amount": 50,
+            "currency": "USD",
+            "price": "[[unlockPrice]]",
+            "is_featured": false,
+            "features": [
+              "Unlock this existing image without a watermark. No new generations included."
+            ],
+            "button": {
+              "title": "Unlock 1 image"
+            },
+            "product_id": "single-image",
+            "product_name": "Unlock 1 existing Standard image (no generation credits)",
+            "credits": 0,
+            "valid_days": 0,
+            "group": "image-unlock",
+            "payment_providers": ["paypal"]
+          },
+          {
+            "title": "Starter",
+            "description": "For trying it on a few products.",
+            "interval": "one-time",
+            "amount": 299,
+            "currency": "USD",
+            "price": "[[pack1Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack1Images]] Standard generations",
+              "Valid for [[pack1Days]] days",
+              "Ghost mannequin and flat lay"
+            ],
+            "button": {
+              "title": "Buy [[pack1Images]] generations"
+            },
+            "product_id": "credits-20",
+            "product_name": "[[pack1Images]] Standard images ([[pack1Credits]] credits)",
+            "credits": 20,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Store",
+            "description": "For a new collection or a small store.",
+            "interval": "one-time",
+            "amount": 699,
+            "currency": "USD",
+            "price": "[[pack2Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack2Images]] Standard generations",
+              "Valid for [[pack2Days]] days",
+              "Ghost mannequin and flat lay"
+            ],
+            "button": {
+              "title": "Buy [[pack2Images]] generations"
+            },
+            "product_id": "credits-60",
+            "product_name": "[[pack2Images]] Standard images ([[pack2Credits]] credits)",
+            "credits": 80,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Catalog",
+            "description": "For larger catalogs and regular drops.",
+            "interval": "one-time",
+            "amount": 1499,
+            "currency": "USD",
+            "price": "[[pack3Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack3Images]] Standard generations",
+              "Valid for [[pack3Days]] days",
+              "Ghost mannequin and flat lay"
+            ],
+            "button": {
+              "title": "Buy [[pack3Images]] generations"
+            },
+            "product_id": "credits-150",
+            "product_name": "[[pack3Images]] Standard images ([[pack3Credits]] credits)",
+            "credits": 300,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Studio",
+            "description": "For regular collection launches and growing catalogs.",
+            "interval": "one-time",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "",
+            "is_featured": true,
+            "features": [
+              "[[pack4Images]] Standard generations",
+              "Valid for [[pack4Days]] days",
+              "Ghost mannequin and flat lay"
+            ],
+            "button": {
+              "title": "Buy [[pack4Images]] generations"
+            },
+            "product_id": "credits-900",
+            "product_name": "[[pack4Images]] Standard images ([[pack4Credits]] credits)",
+            "credits": 900,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "Recommended for volume"
+          },
+          {
+            "title": "Business",
+            "description": "For high-volume stores and full catalog updates.",
+            "interval": "one-time",
+            "amount": 9999,
+            "currency": "USD",
+            "price": "[[pack5Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack5Images]] Standard generations",
+              "Valid for [[pack5Days]] days",
+              "Ghost mannequin and flat lay"
+            ],
+            "button": {
+              "title": "Buy [[pack5Images]] generations"
+            },
+            "product_id": "credits-2400",
+            "product_name": "[[pack5Images]] Standard images ([[pack5Credits]] credits)",
+            "credits": 2400,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "Lowest price per generation"
+          },
+          {
+            "title": "Starter",
+            "description": "For a small monthly product drop.",
+            "interval": "month",
+            "amount": 999,
+            "currency": "USD",
+            "price": "$9.99",
+            "unit": "/month",
+            "is_featured": false,
+            "features": [
+              "Up to 60 Basic images OR 30 Standard generations",
+              "Ghost mannequin and flat lay",
+              "Credits expire at the end of each paid period",
+              "Basic: 1 credit · Standard: [[standardCredits]] credits"
+            ],
+            "button": {
+              "title": "Subscribe"
+            },
+            "product_id": "starter-monthly",
+            "product_name": "Starter Monthly",
+            "plan_name": "Starter",
+            "credits": 60,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          },
+          {
+            "title": "Store",
+            "description": "For stores with regular new arrivals.",
+            "interval": "month",
+            "amount": 1999,
+            "currency": "USD",
+            "price": "$19.99",
+            "unit": "/month",
+            "is_featured": true,
+            "features": [
+              "Up to 160 Basic images OR 80 Standard generations",
+              "Ghost mannequin and flat lay",
+              "Credits expire at the end of each paid period",
+              "Basic: 1 credit · Standard: [[standardCredits]] credits"
+            ],
+            "button": {
+              "title": "Subscribe"
+            },
+            "product_id": "store-monthly",
+            "product_name": "Store Monthly",
+            "plan_name": "Store",
+            "credits": 160,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"],
+            "label": "Recommended"
+          },
+          {
+            "title": "Catalog",
+            "description": "For an active product catalog.",
+            "interval": "month",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "/month",
+            "is_featured": false,
+            "features": [
+              "Up to 400 Basic images OR 200 Standard generations",
+              "Ghost mannequin and flat lay",
+              "Credits expire at the end of each paid period",
+              "Basic: 1 credit · Standard: [[standardCredits]] credits"
+            ],
+            "button": {
+              "title": "Subscribe"
+            },
+            "product_id": "catalog-monthly",
+            "product_name": "Catalog Monthly",
+            "plan_name": "Catalog",
+            "credits": 400,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          }
+        ]
+      }
+    }
+  },
+  "credits": {
+    "title": "Billing footnote",
+    "paragraphs": [
+      "Your account tracks credits: one Standard generation uses [[standardCredits]] credits. A new version uses another [[standardCredits]] credits; a failed generation returns the full charge. Pack balances expire [[pack1Days]] days after each purchase. New trial accounts use trial credits before purchased credits; existing account rules are unchanged."
+    ]
+  },
+  "trial": {
+    "title": "Try your own garment",
+    "paragraphs": [
+      "Sign in with email or Google. After email verification (Google sign-in counts), new accounts can try 1 Standard generation with a watermarked preview. Unlock that existing image for [[unlockPrice]] via PayPal; this adds no new generations.",
+      "Buy a pack to add generations and unlock your existing trial image, with watermark-free previews and downloads at a 2048 px short edge."
+    ],
+    "trial_fallback": "Sign in with email or Google. After email verification (Google sign-in counts), new accounts can try 1 Standard generation with a watermarked preview. Unlock that existing image for [[unlockPrice]] via PayPal; this adds no new generations."
+  },
+  "refunds": {
+    "title": "Failed Images and Refunds",
+    "paragraphs": [
+      "If an image fails or can't be processed, the generation goes back to your balance automatically. You don't need to ask.",
+      "If an image finished but isn't usable, for example the print changed or part of the mannequin is still visible, contact us with the image and we'll look at it. We don't refund generations used on images you downloaded and kept."
+    ]
+  },
+  "payment": {
+    "title": "Payment",
+    "paragraphs": [
+      "Choose from the available payment methods at checkout. Each pack is a one-time purchase with no automatic renewal.",
+      "Prices are in US dollars, before applicable taxes. Any applicable tax and the final total are shown at checkout. Generations are added after payment is confirmed."
+    ]
+  },
+  "faq": {
+    "title": "Pricing FAQ",
+    "items": [
+      {
+        "question": "What can I try before buying?",
+        "answer": "Sign in with email or Google. New accounts can generate 1 Standard trial image and inspect its watermarked preview before deciding to buy."
+      },
+      {
+        "question": "Why does my trial preview have a watermark?",
+        "answer": "The trial lets you inspect the generated result. A single-image purchase unlocks that image without a watermark; a pack unlocks your trial image and adds more generations."
+      },
+      {
+        "question": "Can I download my original trial image after paying?",
+        "answer": "Yes. After payment is confirmed, open the same image in My images and download the original without a watermark. You do not need to generate it again."
+      },
+      {
+        "question": "What is the difference between one image and a pack?",
+        "answer": "A single-image purchase unlocks one existing image and adds no new generations. Packs provide 10, 40, 150, 450 or 1,200 Standard generations and unlock your existing trial image."
+      },
+      {
+        "question": "Do these purchases renew automatically?",
+        "answer": "No. The single-image unlock and packs shown here are one-time purchases. They do not start a subscription or renew automatically."
+      },
+      {
+        "question": "When do purchased generations expire?",
+        "answer": "Each pack is valid for [[pack1Days]] days after purchase. Buying another pack adds to the balance but does not extend the expiry of earlier purchases. Check trial expiry in your account."
+      },
+      {
+        "question": "Does making another version use another generation?",
+        "answer": "Yes. A completed result that you choose to redo uses another generation. A generation marked as failed is returned to your balance automatically."
+      },
+      {
+        "question": "How many photos can I process in one batch?",
+        "answer": "Up to 10 photos with shared settings. For 200 photos, split the work into 20 batches before any additional versions. Use single-item processing for supplementary reference photos."
+      },
+      {
+        "question": "What should I buy for 200 clothing photos?",
+        "answer": "We recommend one Catalog pack (150 generations), one Store pack (40) and one Starter pack (10), purchased separately on the same account: 200 Standard generations for {budget200Price} in total before tax. Allow 20 batches of 10 and budget separately for new versions."
+      },
+      {
+        "question": "Where are my payments and receipts?",
+        "answer": "Open Payments in your account to see purchases and any available invoice links. If confirmation is delayed, check the payment result again before placing another order."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Compare generation packs",
+    "pack": "Pack",
+    "standard": "Standard generations",
+    "modes": "Modes",
+    "validity": "Validity",
+    "scenario": "Best for",
+    "expiry": "{days} days",
+    "both": "Standard",
+    "starter": "Everyday product shots",
+    "store": "New collections",
+    "catalog": "Larger catalogs"
+  },
+  "value": {
+    "saving": "Save about {percent}% per generation vs. the [[pack3Price]] pack",
+    "same": "Every pack uses the same Standard quality. Larger packs lower the price per generation."
+  },
+  "budget": {
+    "title": "Budget for your clothing photos",
+    "photos": "Photos to generate once",
+    "purchase": "Recommended purchase",
+    "total": "Total (USD, before tax)",
+    "included": "Generations included",
+    "note": "These budgets cover one Standard generation per photo. Extra versions count again; generations do not guarantee approved listing photos. Buy each pack separately on the same account; balances add together and each purchase keeps its own expiry."
+  },
+  "generation_note": "Each new version uses a generation. Failed generations are returned to your balance automatically."
+}

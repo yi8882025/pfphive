@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "title": "Fotos de ropa para Instagram: flat lays para tu tienda",
+    "description": "Crea fotos de ropa para Instagram y tu tienda online: flat lays en lino, madera o blanco, en formato 4:5 para el feed, con el mismo estilo en todas tus prendas."
+  },
+  "anchor": "Fotos de ropa para Instagram",
+  "breadcrumb": "Instagram",
+  "h1": "Fotos de ropa para Instagram",
+  "subtitle": "En Instagram tu perfil es tu escaparate. Sube una foto de la prenda en percha o en maniquí y obtén un flat lay sobre lino, madera clara o fondo liso, en 4:5 para que ocupe más pantalla en el feed.",
+  "generate_label": "Crear foto para Instagram",
+  "sections": [
+    {
+      "title": "Un feed que parece una tienda",
+      "paragraphs": [
+        "Las tiendas de ropa que venden por Instagram tienen algo en común: la cuadrícula de su perfil se ve ordenada. Las mismas luces, el mismo fondo y la prenda siempre al mismo tamaño hacen que una cuenta pequeña parezca una marca.",
+        "Conseguirlo con fotos hechas en casa es difícil: cada día la luz cambia y cada prenda se coloca distinta. Con esta herramienta eliges el estilo una vez y todas tus prendas salen iguales."
+      ]
+    },
+    {
+      "title": "Ajustes recomendados",
+      "items": [
+        {
+          "title": "Formato 4:5",
+          "body": "El formato vertical ocupa más espacio en el móvil que el cuadrado. Se descarga a 2048 × 2560."
+        },
+        {
+          "title": "Lino o madera clara",
+          "body": "Dan un aire natural que funciona bien en moda sostenible, lino, algodón y ropa infantil. Para un estilo minimalista, blanco o gris claro."
+        },
+        {
+          "title": "Sombra suave",
+          "body": "Una sombra ligera bajo la prenda hace que el flat lay parezca una foto real sobre la superficie."
+        }
+      ]
+    },
+    {
+      "title": "Del feed a la venta",
+      "steps": [
+        {
+          "title": "Publicación",
+          "body": "El flat lay como primera imagen del carrusel, seguido de detalles del tejido y, si la tienes, una foto con la prenda puesta."
+        },
+        {
+          "title": "Catálogo",
+          "body": "Usa las mismas imágenes en el catálogo de Instagram Shopping o en tu tienda online, para que todo sea coherente."
+        },
+        {
+          "title": "Stories y anuncios",
+          "body": "Para stories y anuncios, el fondo gris claro combina bien con colores de marca; en blanco, la prenda se integra en cualquier plantilla clara."
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Puedo usar las imágenes en anuncios de Instagram?",
+        "answer": "Sí, siempre que tengas los derechos de la foto original. Comprueba antes que el resultado coincide con la prenda."
+      },
+      {
+        "question": "¿Qué pasa con las partes que no se ven en mi foto?",
+        "answer": "Las dibuja la IA, como la parte de atrás de las mangas. Revisa el resultado antes de publicarlo."
+      },
+      {
+        "question": "¿Puedo hacer varias prendas con el mismo estilo?",
+        "answer": "Sí. La herramienta recuerda el fondo, la proporción, el margen y la sombra que elegiste."
+      },
+      {
+        "question": "¿Hay que pagar una suscripción?",
+        "answer": "No. Compras créditos una vez, cada imagen usa 1 y las imágenes fallidas no cuestan nada."
+      }
+    ]
+  },
+  "related_title": "Más formas de usarlo"
+}

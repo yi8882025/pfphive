@@ -1,0 +1,28 @@
+{
+  "title": "APIMart 余额",
+  "admin": "管理后台",
+  "users": "管理用户",
+  "description": "打开页面时实时查询 APIMart 账户余额。点击刷新获取最新金额。",
+  "refresh": "刷新",
+  "loading": "正在查询余额…",
+  "low": "余额低于 $5。请充值 APIMart，保障图片生成可用。",
+  "usd": "美元余额",
+  "cny": "约人民币（美元 × 7.1）",
+  "credits": "APIMart 积分",
+  "used": "已用金额（美元）",
+  "basic": "基础估算（每张 ${cost}）",
+  "standard": "标准估算（每张 ${cost}）",
+  "images": "约 {count, number} 张",
+  "estimate_note": "按美元余额和每张成本估算。标准仅用于成本对比，不代表已开放处理模式；实际计费可能不同。",
+  "checked": "查询时间：{time}",
+  "errors": {
+    "missing_key": "后台 AI 设置未填写 APIMart API Key。",
+    "authentication": "APIMart 拒绝了 API Key，请检查后台 AI 设置。",
+    "rate_limit": "APIMart 请求频率受限，请稍后刷新。",
+    "provider": "APIMart 无法查询账户余额。",
+    "invalid_response": "APIMart 返回的余额字段缺失或无效。",
+    "network": "余额请求超时或无法连接服务器。",
+    "settings": "无法读取已保存的 APIMart 设置。",
+    "not_found": "需要管理员权限。"
+  }
+}

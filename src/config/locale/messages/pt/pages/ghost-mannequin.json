@@ -1,0 +1,241 @@
+{
+  "metadata": {
+    "title": "Efeito manequim invisível online: ghost mannequin com IA",
+    "description": "Crie o efeito manequim invisível em fotos de roupas, com volume e gola por dentro. Confira o formato e os detalhes do tecido antes de publicar."
+  },
+  "breadcrumb": "Manequim invisível",
+  "h1": "Gerador de manequim invisível com IA",
+  "subtitle": "Envie uma foto da roupa para criar o efeito manequim invisível: peça com volume, gola visível por dentro e sem manequim ou cabide aparecendo. Escolha fundo branco ou cinza-claro e compare o resultado com a peça real.",
+  "generate_label": "Criar foto com manequim invisível",
+  "sign_in": "Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado.",
+  "limit_note": "A parte interna da gola é desenhada pela IA, então compare o resultado com o produto antes de publicar.",
+  "examples": {
+    "title": "Exemplos de manequim invisível",
+    "items": [
+      {
+        "title": "A partir de uma foto no manequim",
+        "body": "O manequim sai da foto e a IA preenche a parte interna de trás da gola, para que uma camiseta, camisa ou moletom pareçam vestidos por um corpo invisível. Confira bem a gola: ela é desenhada pela IA.",
+        "ids": ["D13G"]
+      },
+      {
+        "title": "A partir de uma foto no cabide",
+        "body": "Vestidos e jaquetas fotografados no cabide perdem o gancho e ganham ombros arredondados e naturais no lugar das pontas do cabide.",
+        "ids": ["D14G"]
+      },
+      {
+        "title": "A partir de um flat lay",
+        "body": "Este exemplo usa duas etapas: a foto vestida gera primeiro um flat lay padrão e esse resultado sem retoques serve de entrada para o manequim invisível. Não é uma conversão direta da foto vestida; a IA infere volume e áreas ocultas.",
+        "ids": ["D20G"]
+      },
+      {
+        "title": "Fotos extras e ângulos",
+        "body": "Adicione uma foto nítida da parte interna da gola como referência para a etiqueta e as costuras (detalhe G10). A mesma foto frontal também pode gerar uma vista aproximada de 45° ou das costas; a IA infere as áreas que não aparecem.",
+        "ids": ["G10", "D4A"]
+      }
+    ]
+  },
+  "best": {
+    "title": "Quais fotos funcionam melhor",
+    "intro": "Uma peça por foto, inteira no enquadramento e com luz uniforme. Uma foto nítida com pelo menos 800 px no lado menor dá um resultado nítido.",
+    "items": [
+      {
+        "title": "Fotos no manequim",
+        "body": "Fotografe de frente, com a peça inteira visível e nada na frente. Evite sombras fortes, barra cortada e manequins estampados ou muito escuros."
+      },
+      {
+        "title": "Fotos no cabide",
+        "body": "Pendure a peça numa parede ou porta lisa e fotografe de frente. Evite cabides de pregador que marcam o tecido e fotos com a peça torta."
+      },
+      {
+        "title": "Fotos em flat lay",
+        "body": "Estenda a peça lisa e simétrica e fotografe bem de cima. Evite mangas dobradas, amassados e peças empilhadas."
+      }
+    ]
+  },
+  "effect": {
+    "title": "O que é o efeito manequim invisível",
+    "paragraphs": [
+      "Uma imagem com manequim invisível (ghost mannequin) mostra a peça com o formato que ela tem quando vestida, mas sem modelo nem manequim à vista. O cliente vê o caimento dos ombros, a profundidade do decote e como o tecido cai, e pela abertura aparece a parte interna da gola.",
+      "Fotógrafos conseguem o efeito fotografando a peça no manequim, fotografando a parte interna da gola separadamente e juntando as duas na edição. Este gerador faz isso a partir de uma foto: remove o que segura a peça e desenha a parte interna da gola.",
+      "O resultado é uma imagem de produto plana (um JPG), não um modelo 3D. O formato é uma aparência realista, não uma medida de como a peça veste."
+    ]
+  },
+  "how": {
+    "title": "Como fazer uma foto com manequim invisível",
+    "steps": [
+      {
+        "title": "Envie sua foto",
+        "description": "Escolha uma foto de uma única peça no manequim, no cabide ou estendida. JPG, PNG ou WEBP, até 15 MB."
+      },
+      {
+        "title": "Opcional: envie a gola ou outro ângulo",
+        "description": "Envie até duas referências da mesma peça: a parte interna da gola e outro ângulo. Elas não gastam créditos extras. Para usar fotos de referência, escolha o processamento individual."
+      },
+      {
+        "title": "Escolha as configurações",
+        "description": "Diga o que a foto mostra e qual lado da peça é, e escolha fundo, proporção e margem."
+      },
+      {
+        "title": "Baixe",
+        "description": "Compare o antes e o depois com o controle deslizante, confira os detalhes e baixe uma imagem de 2048 px."
+      }
+    ]
+  },
+  "limits": {
+    "title": "O que a IA muda e o que ela mantém",
+    "paragraphs": [
+      "A IA remove o manequim ou o cabide e preenche a abertura da gola e a parte interna de trás, para que a peça pareça vestida por um corpo invisível. Ela é instruída a manter a cor, a estampa, a logo e o formato da sua foto.",
+      "Ela não consegue recriar o que a sua foto não mostra. A parte interna da gola é desenhada pela IA e pode não ser igual à da sua peça; em fotos no manequim às vezes aparece uma etiqueta na gola com texto inventado. Em fotos flat lay, o formato 3D também é gerado pela IA. Compare sempre o resultado com o produto antes de publicar.",
+      "O Padrão gera a partir de uma imagem de 2K e exporta um JPG com 2048 px no lado menor. Os exemplos antigos do Básico usavam 1K; ampliar não recupera detalhes ausentes. Comece com uma foto nítida e bem iluminada.",
+      "Se a geração for marcada como falha, a cobrança é devolvida automaticamente. Uma imagem concluída com estampa ou formato alterado é outro caso: confira antes de baixar. Tente uma foto mais nítida ou uma referência do interior da gola e fale com o suporte se precisar. Criar outra versão consome mais uma geração."
+    ]
+  },
+  "check": {
+    "title": "Confira antes de publicar",
+    "intro": "Coloque o resultado ao lado da peça ou da foto original e confira estes seis pontos.",
+    "items": [
+      {
+        "title": "Cor",
+        "body": "Compare o tom na mesma luz. Azul-marinho, preto e tons pastel mudam com mais facilidade."
+      },
+      {
+        "title": "Estampa e texto",
+        "body": "Logos, letras e estampas repetidas devem ser iguais às da peça. Texto pequeno é o que mais muda."
+      },
+      {
+        "title": "Parte interna da gola",
+        "body": "As letras pequenas da etiqueta podem não ser preservadas. Confira a etiqueta real e inclua uma foto de perto no anúncio quando essa informação for importante."
+      },
+      {
+        "title": "Mangas e barra",
+        "body": "Confira o comprimento e o formato das mangas, punhos e barra com a peça real."
+      },
+      {
+        "title": "Botões e zíperes",
+        "body": "Conte os botões e confira se zíperes, bolsos e costuras estão no lugar certo."
+      },
+      {
+        "title": "Contorno",
+        "body": "Percorra o contorno procurando restos do manequim, do cabide ou do fundo."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Preços",
+    "body": "Standard usa [[standardCredits]] créditos por imagem. Cada nova versão usa mais [[standardCredits]] créditos. Gerações com falha devolvem toda a cobrança automaticamente. Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste).",
+    "link": "Ver preços"
+  },
+  "faq": {
+    "title": "Perguntas frequentes sobre manequim invisível",
+    "items": [
+      {
+        "question": "O que é uma foto com manequim invisível?",
+        "answer": "É uma foto de produto em que a roupa parece vestida por um corpo invisível: dá para ver o formato 3D e a parte interna da gola, mas sem manequim nem modelo. Também é chamada de manequim fantasma ou ghost mannequin."
+      },
+      {
+        "question": "Qual a diferença para só remover o fundo?",
+        "answer": "Remover o fundo recorta a peça, mas deixa o pescoço do manequim ou um buraco onde ele estava. Esta ferramenta tira o próprio manequim e preenche a gola com a parte interna de trás, que é o que mais demora na edição."
+      },
+      {
+        "question": "Posso usar uma foto da roupa vestida em uma pessoa?",
+        "answer": "A ferramenta de manequim invisível foi feita para fotos no manequim, no cabide e em flat lay. Fotos de roupa em pessoas dão resultados menos confiáveis aqui, por isso não recomendamos."
+      },
+      {
+        "question": "A cor ou a estampa vão mudar?",
+        "answer": "A IA é instruída a manter a cor, a estampa, a logo, o texto e as costuras exatamente como estão, mas ainda pode mudar detalhes pequenos, e na parte interna da gola pode acrescentar uma etiqueta que a sua peça não tem. Confira sempre o resultado antes de publicar."
+      },
+      {
+        "question": "Dá para fazer a foto de costas?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      },
+      {
+        "question": "Posso usar uma foto da peça vestida em uma pessoa?",
+        "answer": "Sim. Escolha Vestida como tipo de foto: a pessoa é removida e a roupa mantém o formato de quando vestida, inclusive as duas peças de um conjunto, e adesivos ou artes promocionais colocados sobre a foto ficam de fora. O interior da gola é desenhado pela IA, então compare o resultado com a peça. Use fotos que você tem direito de usar, como as suas ou as de um fornecedor com autorização."
+      },
+      {
+        "question": "A etiqueta é preservada? As referências gastam mais créditos?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      },
+      {
+        "question": "Dá para gerar uma vista de 45°?",
+        "answer": "Sim, na ferramenta de manequim invisível. Selecione 45°. Outra foto ajuda, mas a IA desenha o lado que não aparece nas referências; compare com a peça real."
+      },
+      {
+        "question": "Por que não tem fundo transparente?",
+        "answer": "A ferramenta de manequim invisível entrega JPG com fundo branco ou cinza-claro. Fundo transparente não está disponível; escolha o que combina com seu anúncio."
+      },
+      {
+        "question": "O que posso experimentar antes de comprar?",
+        "answer": "Entre com e-mail ou Google. As novas contas podem gerar 1 imagem Standard de teste e ver a prévia com marca d’água antes de decidir comprar."
+      },
+      {
+        "question": "Por que a prévia de teste tem marca d’água?",
+        "answer": "O teste permite avaliar o resultado. A compra de uma imagem desbloqueia essa imagem sem marca d’água; um pacote desbloqueia a imagem de teste e acrescenta gerações."
+      },
+      {
+        "question": "Posso baixar a imagem de teste original depois de pagar?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      },
+      {
+        "question": "Qual é a diferença entre uma imagem e um pacote?",
+        "answer": "A compra individual desbloqueia uma imagem existente sem novas gerações. Os pacotes oferecem 10, 40, 150, 450 ou 1.200 gerações Standard e desbloqueiam sua imagem de teste."
+      },
+      {
+        "question": "Estas compras renovam automaticamente?",
+        "answer": "Não. O desbloqueio individual e os pacotes aqui apresentados são compras únicas. Não iniciam uma subscrição nem renovam automaticamente."
+      },
+      {
+        "question": "O que acontece se uma geração falhar?",
+        "answer": "Os créditos das gerações falhadas são devolvidos automaticamente. Se uma imagem concluída alterar detalhes importantes da peça, compare com o original antes de publicar e contacte o suporte."
+      },
+      {
+        "question": "Qual o tamanho das imagens?",
+        "answer": "O lado menor tem 2048 px: 1:1 sai em 2048 × 2048, 4:5 em 2048 × 2560 e 3:4 em 2048 × 2731. Todas as imagens saem em JPG."
+      },
+      {
+        "question": "Quem pode ver minhas fotos?",
+        "answer": "Só você. Seus envios e resultados ficam guardados de forma privada, as prévias usam links que expiram em poucos minutos e os downloads conferem se você entrou na conta que criou a imagem."
+      },
+      {
+        "question": "Como os créditos são cobrados em lote?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      }
+    ]
+  },
+  "cross": {
+    "title": "Prefere um flat lay?",
+    "before": "Se quiser mostrar a peça estendida e vista de cima, use o nosso ",
+    "anchor": "gerador de flat lay",
+    "after": " com a mesma foto e os mesmos créditos.",
+    "url": "/flat-lay"
+  },
+  "supplementary": {
+    "title": "Fotos de referência e ângulo de 45°",
+    "paragraphs": [
+      "Para preservar a etiqueta da peça, fotografe a parte interna da gola com nitidez e envie no campo opcional. A etiqueta visível na foto principal também serve de referência. As letras pequenas podem se perder.",
+      "Outra foto da mesma peça ajuda a mostrar costuras, tecido e caimento. Use iluminação parecida: ela serve de referência, não gera uma segunda peça.",
+      "No manequim invisível, escolha 45° para uma vista inclinada. O lado que não aparece nas fotos é desenhado pela IA e precisa ser conferido com a roupa."
+    ]
+  },
+  "start_tasks": {
+    "title": "Comece pela sua tarefa"
+  },
+  "batch_note": "Cada lote aceita até 10 fotos. Os créditos são cobrados por imagem, e os de cada imagem que falhar são devolvidos. Para enviar referências, use o processamento individual.",
+  "best_for": "O efeito ghost mannequin dá volume aos ombros, às mangas e ao corpo da peça sem mostrar o suporte. Comece com fotos nítidas de camisas, malhas, jaquetas ou vestidos inteiros. Renda, transparências, letras pequenas e partes escondidas exigem atenção: a IA pode redesenhar esses detalhes."
+}

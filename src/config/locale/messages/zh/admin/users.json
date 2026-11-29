@@ -1,0 +1,211 @@
+{
+  "fields": {
+    "id": "ID",
+    "name": "名称",
+    "avatar": "头像",
+    "email": "邮箱",
+    "email_verified": "邮箱已验证",
+    "remaining_credits": "剩余积分",
+    "created_at": "创建时间",
+    "actions": "操作",
+    "roles": "角色",
+    "ip": "IP",
+    "locale": "语言",
+    "utm_source": "UTM Source"
+  },
+  "list": {
+    "title": "用户",
+    "crumbs": {
+      "admin": "管理后台",
+      "users": "用户"
+    },
+    "buttons": {
+      "add": "添加用户",
+      "edit": "编辑用户",
+      "view": "查看用户",
+      "delete": "删除用户",
+      "edit_roles": "编辑角色",
+      "grant_credits": "授予积分"
+    },
+    "search": {
+      "email": {
+        "title": "邮箱",
+        "placeholder": "邮箱"
+      }
+    }
+  },
+  "edit": {
+    "title": "编辑用户",
+    "crumbs": {
+      "admin": "管理后台",
+      "users": "用户",
+      "edit": "编辑用户"
+    },
+    "buttons": {
+      "submit": "更新"
+    }
+  },
+  "edit_roles": {
+    "title": "编辑角色",
+    "crumbs": {
+      "admin": "管理后台",
+      "users": "用户",
+      "edit_roles": "编辑角色"
+    },
+    "buttons": {
+      "submit": "更新"
+    }
+  },
+  "grant_credits": {
+    "title": "授予积分",
+    "crumbs": {
+      "admin": "管理后台",
+      "users": "用户",
+      "grant_credits": "授予积分"
+    },
+    "buttons": {
+      "submit": "授予"
+    },
+    "fields": {
+      "credits": "积分数量",
+      "valid_days": "积分有效天数",
+      "valid_days_tip": "0 表示永久有效",
+      "description": "积分授予描述",
+      "description_placeholder": "管理员授予积分"
+    }
+  },
+  "detail": {
+    "title": "用户详情",
+    "profile": "用户资料",
+    "summary": "汇总",
+    "copy_id": "复制用户 ID",
+    "copied": "已复制用户 ID",
+    "all_sources": "全部来源",
+    "none": "（无）",
+    "filter": "筛选",
+    "yes": "已验证",
+    "no": "未验证",
+    "orders": "订单数",
+    "generations": "生成次数",
+    "success": "成功",
+    "failed": "失败",
+    "paid_total": "累计付费金额",
+    "paid_note": "累计付费金额只统计当前已支付订单，已退款金额按币种单独显示。",
+    "timeline": "活动时间线",
+    "unknown": "未知",
+    "privacy": "仅展示文字记录。所有时间按北京时间（UTC+8）显示。",
+    "verified_unknown": "邮箱已验证，历史数据未记录验证时间。",
+    "newest": "最新在前",
+    "oldest": "最早在前",
+    "reference": "记录编号",
+    "amount": "金额",
+    "status": "状态",
+    "credits": "积分",
+    "charged": "扣除积分",
+    "returned": "退回积分",
+    "estimated": "此处显示记录最后更新时间，历史数据未记录准确退款时间。",
+    "empty": "没有更多活动。",
+    "pagination": "活动分页",
+    "first": "返回第一页",
+    "more": "加载后续 20 条",
+    "events": {
+      "signup": "注册",
+      "credit_grant": "发放积分",
+      "credit_consume": "消耗积分",
+      "credit_return": "退回积分",
+      "order_created": "创建订单",
+      "order_paid": "支付订单",
+      "order_refunded": "订单退款",
+      "task": "生成任务",
+      "visit": "访问",
+      "catalog_support_exposure": "已看到商品图客服实验入口",
+      "email_verified": "验证邮箱",
+      "login": "登录",
+      "upload": "上传",
+      "generate_start": "开始生成",
+      "generate_success": "生成成功",
+      "generate_failed": "生成失败",
+      "download": "下载",
+      "delete": "删除",
+      "paywall_hit": "碰到付费点",
+      "pricing_view": "查看定价",
+      "plan_selected": "选套餐",
+      "checkout_start": "发起结账",
+      "checkout_cancel": "取消结账",
+      "payment_success": "付款成功",
+      "payment_failed": "付款失败",
+      "credits_granted": "发放积分",
+      "refund": "退款",
+      "rate_limited": "触发限流",
+      "risk_flagged": "风控记录",
+      "purchase_entry_viewed": "查看购买入口",
+      "purchase_entry_clicked": "点击购买入口",
+      "restricted_standard_clicked": "选择受限Standard",
+      "insufficient_credits_viewed": "显示积分不足",
+      "checkout_started": "进入结账",
+      "payment_succeeded": "付款成功"
+    },
+    "statuses": {
+      "created": "已创建",
+      "pending": "待支付",
+      "paid": "已支付",
+      "failed": "失败",
+      "refunded": "已退款",
+      "canceled": "已取消"
+    },
+    "refunded_total": "已退款金额",
+    "landing": "进站页面",
+    "first_generation": "首次生成时间",
+    "first_payment": "首次付款时间",
+    "first_marker": "首次",
+    "open_record": "查看记录",
+    "values": {
+      "method": {
+        "google": "Google",
+        "github": "GitHub",
+        "email": "邮箱"
+      },
+      "scene": {
+        "trial": "试用",
+        "purchase": "购买",
+        "admin": "后台发放"
+      },
+      "scope": {
+        "single": "单张",
+        "bundle": "打包"
+      },
+      "mode": {
+        "basic": "基础",
+        "standard": "标准"
+      },
+      "background": {
+        "white": "白色",
+        "lightgray": "浅灰色",
+        "wood": "木纹",
+        "linen": "亚麻"
+      },
+      "padding": {
+        "tight": "紧凑留白",
+        "standard": "标准留白",
+        "loose": "宽松留白"
+      },
+      "inputType": {
+        "mannequin": "模特架",
+        "hanger": "衣架",
+        "flatlay": "平铺",
+        "worn": "穿着照片"
+      },
+      "reason": {
+        "provider_error": "生成服务错误",
+        "timeout": "超时",
+        "invalid_image": "图片格式或尺寸不符",
+        "moderation": "内容审核拒绝",
+        "postprocess": "后处理失败",
+        "other": "其他或未知",
+        "insufficient_credits": "积分不足",
+        "repeated_generation_failures": "短时间内多次生成失败",
+        "multiple_signups_same_ip": "同 IP 多账号注册"
+      }
+    }
+  }
+}

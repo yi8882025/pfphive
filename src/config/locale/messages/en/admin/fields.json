@@ -1,0 +1,14 @@
+{
+  "fields": {
+    "apimart_balance_alert_threshold": {
+      "title": "Balance alert threshold (USD)",
+      "placeholder": "5",
+      "tip": "Daily at about 09:00 Beijing time. Alerts when the balance is below this amount; default $5."
+    },
+    "apimart_balance_alert_email": {
+      "title": "Balance alert recipient",
+      "placeholder": "owner@example.com",
+      "tip": "Leave empty to disable alerts. Low balances and failed queries share one alert attempt per Beijing day. Configure Resend first."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: Content dates
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      # Use PR head history, not GitHub's synthetic merge timestamp.
+      - if: github.event_name == 'pull_request'
+        run: git checkout "$PR_HEAD_SHA"
+        env:
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      - run: node --test tests/sitemap-lastmod.test.mjs
+      - run: node scripts/sitemap-lastmod.mjs --check

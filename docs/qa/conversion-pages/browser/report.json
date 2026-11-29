@@ -1,0 +1,230 @@
+{
+  "transport": "controlled, no real login/payment/generation",
+  "report": [
+    {
+      "name": "desktop",
+      "route": "/",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "route": "/ghost-mannequin",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "route": "/flat-lay",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "route": "/clothing-photo-editor",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "route": "/pricing",
+      "overflow": false,
+      "detailCompare": false,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "route": "/",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "route": "/ghost-mannequin",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "route": "/flat-lay",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "route": "/clothing-photo-editor",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "route": "/pricing",
+      "overflow": false,
+      "detailCompare": false,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "small",
+      "route": "/",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "small",
+      "route": "/ghost-mannequin",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "small",
+      "route": "/flat-lay",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "small",
+      "route": "/clothing-photo-editor",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "small",
+      "route": "/pricing",
+      "overflow": false,
+      "detailCompare": false,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "tablet",
+      "route": "/",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "tablet",
+      "route": "/ghost-mannequin",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "tablet",
+      "route": "/flat-lay",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "tablet",
+      "route": "/clothing-photo-editor",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "tablet",
+      "route": "/pricing",
+      "overflow": false,
+      "detailCompare": false,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "route": "/",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "route": "/ghost-mannequin",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "route": "/flat-lay",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "route": "/clothing-photo-editor",
+      "overflow": false,
+      "detailCompare": true,
+      "uploadPreserved": true,
+      "newOrders": 0,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "route": "/pricing",
+      "overflow": false,
+      "detailCompare": false,
+      "uploadPreserved": false,
+      "newOrders": 0,
+      "errors": []
+    }
+  ]
+}

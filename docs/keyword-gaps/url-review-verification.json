@@ -1,0 +1,77 @@
+[
+  {
+    "path": "/remove-hanger-from-photo",
+    "status": 200,
+    "h1": 1,
+    "canonical": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+    "alternates": {
+      "en": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+      "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-hanger",
+      "es": "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa",
+      "pt-BR": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+      "ja": "https://www.ghostmannequintool.com/ja/remove-hanger",
+      "x-default": "https://www.ghostmannequintool.com/remove-hanger-from-photo"
+    },
+    "allAlternateTargetsStatus": 200
+  },
+  {
+    "path": "/zh/remove-hanger",
+    "status": 200,
+    "h1": 1,
+    "canonical": "https://www.ghostmannequintool.com/zh/remove-hanger",
+    "alternates": {
+      "en": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+      "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-hanger",
+      "es": "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa",
+      "pt-BR": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+      "ja": "https://www.ghostmannequintool.com/ja/remove-hanger",
+      "x-default": "https://www.ghostmannequintool.com/remove-hanger-from-photo"
+    },
+    "allAlternateTargetsStatus": 200
+  },
+  {
+    "path": "/es/quitar-percha-foto-ropa",
+    "status": 200,
+    "h1": 1,
+    "canonical": "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa",
+    "alternates": {
+      "en": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+      "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-hanger",
+      "es": "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa",
+      "pt-BR": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+      "ja": "https://www.ghostmannequintool.com/ja/remove-hanger",
+      "x-default": "https://www.ghostmannequintool.com/remove-hanger-from-photo"
+    },
+    "allAlternateTargetsStatus": 200
+  },
+  {
+    "path": "/pt/remover-cabide-foto-roupa",
+    "status": 200,
+    "h1": 1,
+    "canonical": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+    "alternates": {
+      "en": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+      "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-hanger",
+      "es": "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa",
+      "pt-BR": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+      "ja": "https://www.ghostmannequintool.com/ja/remove-hanger",
+      "x-default": "https://www.ghostmannequintool.com/remove-hanger-from-photo"
+    },
+    "allAlternateTargetsStatus": 200
+  },
+  {
+    "path": "/ja/remove-hanger",
+    "status": 200,
+    "h1": 1,
+    "canonical": "https://www.ghostmannequintool.com/ja/remove-hanger",
+    "alternates": {
+      "en": "https://www.ghostmannequintool.com/remove-hanger-from-photo",
+      "zh-Hans": "https://www.ghostmannequintool.com/zh/remove-hanger",
+      "es": "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa",
+      "pt-BR": "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa",
+      "ja": "https://www.ghostmannequintool.com/ja/remove-hanger",
+      "x-default": "https://www.ghostmannequintool.com/remove-hanger-from-photo"
+    },
+    "allAlternateTargetsStatus": 200
+  }
+]

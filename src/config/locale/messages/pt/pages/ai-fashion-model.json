@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "title": "Gerador de modelos de moda com IA: roupa em modelos virtuais",
+    "description": "Vista suas roupas em modelos criados com IA: escolha mulher, homem, plus size ou criança, a pose e o enquadramento, e receba fotos com modelo a partir de uma imagem."
+  },
+  "breadcrumb": "Modelo com IA",
+  "h1": "Gerador de modelos de moda com IA: vista sua roupa em modelos virtuais",
+  "subtitle": "Vista suas roupas em modelos sem ensaio fotográfico. Transforme uma imagem de manequim invisível, flat lay ou manequim em fotos de produto com modelo, com até quatro modelos virtuais da nossa biblioteca de mulheres, homens, plus size e crianças criados com IA, e escolha a pose, o enquadramento e o fundo.",
+  "examples": {
+    "title": "Exemplos de fotos com modelo",
+    "intro": "Cada par mostra a imagem da peça e a mesma peça em um modelo da biblioteca, feita com a ferramenta real.",
+    "before": "Peça",
+    "after": "Com modelo",
+    "items": {
+      "O1": {
+        "title": "Blusa de seda, mulher na faixa dos 20",
+        "note": "O laço, os botões da frente e os punhos foram mantidos. O brilho acetinado ficou mais suave que na imagem da peça.",
+        "alt": "Blusa de seda com laço cor champanhe em uma modelo de IA na faixa dos 20 anos"
+      },
+      "O2": {
+        "title": "Camisa oxford, homem na faixa dos 30, até o joelho",
+        "note": "A gola abotoada e o bolso no peito foram mantidos; a etiqueta da gola fica escondida quando vestida.",
+        "alt": "Camisa oxford marfim em um modelo de IA na faixa dos 30 anos, enquadrado até o joelho"
+      },
+      "O3": {
+        "title": "Camiseta estampada, menina de 7 anos",
+        "note": "A estampa manteve as cores e ficou menor para o tamanho infantil. O caimento é ilustrativo.",
+        "alt": "Camiseta estampada em uma modelo infantil de IA de 7 anos"
+      },
+      "O4": {
+        "title": "Vestido de tricô canelado, plus size, andando",
+        "note": "O canelado, o decote quadrado e o comprimento midi foram mantidos; o caimento acompanha a pose andando.",
+        "alt": "Vestido midi de tricô canelado verde-petróleo em uma modelo plus size de IA andando"
+      }
+    }
+  },
+  "how": {
+    "title": "Como vestir roupas em um modelo com IA",
+    "steps": [
+      {
+        "title": "Comece pela imagem da peça",
+        "description": "Use um resultado de manequim invisível, flat lay ou troca de cor (Vestir em um modelo abaixo do resultado) ou envie uma foto em manequim ou cabide. O tipo de peça é detectado automaticamente, inclusive conjuntos de duas peças, ou você pode escolher."
+      },
+      {
+        "title": "Escolha modelos e ajustes",
+        "description": "Filtre por gênero, idade e corpo, escolha até quatro modelos e depois o enquadramento, a pose, o fundo e a proporção."
+      },
+      {
+        "title": "Confira e baixe",
+        "description": "Compare cada foto com a imagem da peça e baixe imagens de 2048 px para seus anúncios."
+      }
+    ]
+  },
+  "best": {
+    "title": "Quando as fotos com modelo funcionam melhor",
+    "intro": "A ferramenta mantém a peça da sua imagem e a mostra em um modelo da biblioteca. Estas imagens dão os resultados mais confiáveis.",
+    "items": [
+      {
+        "title": "Uma imagem limpa da peça",
+        "body": "Resultados de manequim invisível e flat lay mostram a peça inteira com clareza, então a IA precisa adivinhar o mínimo."
+      },
+      {
+        "title": "O tipo de peça certo",
+        "body": "Partes de cima e jaquetas combinam com a calça lisa do modelo, partes de baixo com uma camiseta branca lisa, e vestidos substituem as duas."
+      },
+      {
+        "title": "Os mesmos modelos na coleção toda",
+        "body": "A foto de cada modelo da biblioteca é usada como referência em toda imagem, então rosto e corpo se mantêm e uma coleção inteira pode usar um ou dois modelos."
+      }
+    ]
+  },
+  "limits": {
+    "title": "O que a IA muda e o que mantém",
+    "paragraphs": [
+      "A IA recebe a instrução de manter cor, tecido, estampa, gola, botões, bolsos e comprimentos da peça, além do rosto, corpo e idade do modelo. O caimento da peça no corpo é desenhado pela IA, porque a sua imagem não mostra isso.",
+      "O caimento é ilustrativo, não uma medida: a peça pode parecer mais longa, mais curta ou mais solta do que em uma pessoa real daquele tamanho. Estampas finas, textos pequenos e tecidos transparentes podem mudar. Informe medidas e caimento reais no anúncio e mantenha fotos reais de detalhe.",
+      "Os modelos vêm só da nossa biblioteca: a pessoa da foto da peça, se houver, nunca é usada. Roupa íntima, moda praia e pijamas não são aceitos. Os modelos infantis são usados para roupa infantil comum, com poses neutras de catálogo."
+    ]
+  },
+  "check": {
+    "title": "Confira cada foto antes de anunciar",
+    "intro": "Fotos com modelo criam expectativas sobre o caimento. Antes de usar uma, compare com a peça.",
+    "items": [
+      {
+        "title": "Detalhes",
+        "body": "Conte botões e bolsos e compare gola, estampa, logo e barra com a imagem da peça."
+      },
+      {
+        "title": "Comprimento e caimento",
+        "body": "Veja se os comprimentos de manga e barra são plausíveis e informe o tamanho do modelo e as medidas reais no anúncio, se tiver."
+      },
+      {
+        "title": "Transparência",
+        "body": "São modelos gerados por IA. Siga as regras do seu marketplace sobre imagens geradas e não apresente como fotos reais de clientes."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Preços",
+    "body": "Standard usa 2 créditos por imagem. Cada nova versão usa mais 2 créditos. Gerações com falha devolvem toda a cobrança automaticamente. Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard (2 créditos de teste).",
+    "link": "Ver preços"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Os modelos são pessoas reais?",
+        "answer": "Não. Todos os modelos da biblioteca são gerados por IA. A foto do modelo é usada como referência a cada vez, então rosto e corpo se mantêm em todas as suas fotos."
+      },
+      {
+        "question": "O que é um modelo virtual?",
+        "answer": "Uma pessoa gerada por IA para mostrar roupas em fotos de produto. Os nossos vêm de uma biblioteca fixa, então cada modelo aparece igual em todo o seu catálogo."
+      },
+      {
+        "question": "Um modelo de IA sai mais barato que um ensaio fotográfico?",
+        "answer": "Standard usa 2 créditos por imagem. Cada nova versão usa mais 2 créditos. Gerações com falha devolvem toda a cobrança automaticamente."
+      },
+      {
+        "question": "Isso é um ensaio fotográfico com IA para minhas roupas?",
+        "answer": "Para fotos de produto, sim: você recebe imagens em estilo estúdio de modelos gerados por IA vestindo sua peça, sem organizar um ensaio. Não edita fotos de pessoas reais; as únicas pessoas que aparecem são os modelos da biblioteca."
+      },
+      {
+        "question": "Posso vestir a roupa em um modelo a partir de uma foto flat lay?",
+        "answer": "Sim. Imagens flat lay, de manequim invisível, de manequim e de cabide funcionam. Flat lay e resultados de manequim invisível mostram a peça com mais clareza, então a IA precisa adivinhar o mínimo."
+      },
+      {
+        "question": "Posso enviar meu próprio modelo ou a foto de uma pessoa?",
+        "answer": "Você não pode escolher uma pessoa das suas fotos como modelo: os modelos vêm só da nossa biblioteca. A foto da peça pode mostrar alguém vestindo a roupa, por exemplo uma foto de fornecedor; só a roupa é usada e a pessoa é substituída pelo modelo da biblioteca que você escolher."
+      },
+      {
+        "question": "Quais modelos posso escolher?",
+        "answer": "Mulheres e homens na faixa dos 20, dos 30 aos 49 e com mais de 50, mulheres e homens plus size, e meninas e meninos de cerca de 4, 7 e 11 anos."
+      },
+      {
+        "question": "Quais peças funcionam?",
+        "answer": "Partes de cima, jaquetas e casacos, calças e saias, vestidos e macacões, e conjuntos de cima e baixo: o modelo veste as duas peças. Roupa íntima, moda praia e pijamas não são aceitos."
+      },
+      {
+        "question": "A foto mostra o caimento real?",
+        "answer": "Não. A IA desenha um caimento plausível, não o caimento medido da peça. Use as fotos para mostrar estilo e cor, e informe tamanhos e medidas reais no anúncio."
+      },
+      {
+        "question": "Qual o tamanho dos downloads?",
+        "answer": "2048 px no lado menor, em 3:4, 4:5 ou 1:1, em JPG."
+      }
+    ]
+  },
+  "cross": {
+    "title": "Comece com uma imagem de manequim invisível",
+    "before": "Fotos com modelo ficam melhores a partir de uma imagem limpa da peça. Crie uma com o ",
+    "anchor": "gerador de manequim invisível",
+    "after": " e depois vista em um modelo.",
+    "url": "/ghost-mannequin"
+  },
+  "virtual": {
+    "title": "O que é um modelo virtual?",
+    "paragraphs": [
+      "Um modelo virtual é uma pessoa gerada por IA para mostrar roupas, no lugar de um modelo contratado para um ensaio. Os modelos da nossa biblioteca têm rosto e corpo fixos, então o mesmo modelo virtual pode vestir todas as peças de uma coleção.",
+      "Comparado a um ensaio com modelo, não há agendamento, estúdio, styling nem retoque, e você mostra a mesma peça em várias idades e tamanhos em minutos. O que se perde é o caimento real: um ensaio mostra como a peça fica de verdade no corpo, enquanto um modelo de IA mostra um caimento plausível.",
+      "Muitas lojas usam os dois: fotos com modelos reais para as peças principais e campanhas, e roupa em modelos virtuais para mostrar todos os produtos e cores de forma padronizada."
+    ]
+  },
+  "best_for": "Para mostrar uma peça em um modelo, envie uma foto da roupa e escolha até quatro modelos predefinidos por tarefa. Esse fluxo permite explorar apresentações sem fotografar uma pessoa. Não aceita fotos de pessoas como entrada. Confira o caimento, as proporções e a estampa com a peça real antes de publicar."
+}

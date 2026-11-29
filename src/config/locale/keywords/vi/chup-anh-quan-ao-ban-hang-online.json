@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "title": "Chụp ảnh quần áo bán hàng online bằng điện thoại + AI",
+    "description": "Chụp quần áo treo móc hoặc trên ma-nơ-canh bằng điện thoại, AI biến thành ảnh flatlay đẹp, đồng bộ để đăng Shopee, TikTok Shop và Facebook."
+  },
+  "anchor": "Chụp ảnh quần áo bán hàng online",
+  "breadcrumb": "Ảnh bán hàng online",
+  "h1": "Chụp ảnh quần áo bán hàng online",
+  "subtitle": "Không cần studio hay thợ chụp. Treo sản phẩm lên móc, chụp bằng điện thoại, rồi tải lên để nhận ảnh flatlay chụp từ trên xuống, cùng nền và bố cục cho cả gian hàng.",
+  "generate_label": "Tạo ảnh bán hàng",
+  "sections": [
+    {
+      "title": "Vì sao ảnh flatlay hợp với shop quần áo online",
+      "paragraphs": [
+        "Trên Shopee, TikTok Shop hay fanpage, khách lướt qua hàng chục ảnh sản phẩm liền nhau. Ảnh flatlay cho thấy ngay dáng áo, độ dài và họa tiết, và cả gian hàng trông chuyên nghiệp khi mọi ảnh cùng một kiểu.",
+        "Cái khó là chụp: cần sàn rộng, ánh sáng đều và phải đứng lên ghế cho từng sản phẩm. Với công cụ này, bạn bắt đầu từ ảnh treo móc hoặc trên ma-nơ-canh, loại ảnh dễ chụp nhất."
+      ]
+    },
+    {
+      "title": "Chụp ảnh gốc bằng điện thoại",
+      "steps": [
+        {
+          "title": "Treo sản phẩm lên móc",
+          "body": "Treo trước cánh cửa hoặc bức tường trơn màu sáng, cài hết cúc và kéo khóa, để áo buông thẳng không bị xoắn."
+        },
+        {
+          "title": "Tận dụng ánh sáng tự nhiên",
+          "body": "Đứng gần cửa sổ, tránh nắng chiếu trực tiếp và đèn vàng. Tắt flash để không bị bóng gắt."
+        },
+        {
+          "title": "Chụp thẳng, lọt hết sản phẩm",
+          "body": "Cầm điện thoại ngang tầm ngực, chụp chính diện, lấy trọn từ cổ đến gấu và cả hai tay áo."
+        }
+      ]
+    },
+    {
+      "title": "Chọn thiết lập cho từng kênh",
+      "items": [
+        {
+          "title": "Shopee, Lazada",
+          "body": "Tỷ lệ 1:1, nền trắng hoặc xám nhạt cho ảnh bìa. Dùng cùng một thiết lập cho mọi sản phẩm để gian hàng đồng bộ."
+        },
+        {
+          "title": "TikTok Shop",
+          "body": "Ảnh vuông 1:1 cho ảnh chính, nền sáng và sạch. Có thể thêm ảnh ma-nơ-canh vô hình làm ảnh phụ để khách thấy dáng mặc."
+        },
+        {
+          "title": "Facebook, Instagram",
+          "body": "Tỷ lệ 4:5 chiếm nhiều diện tích hơn trên bảng tin điện thoại. Nền gỗ sáng hoặc vải lanh tạo cảm giác gần gũi."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra trước khi đăng",
+      "paragraphs": [
+        "AI được yêu cầu giữ nguyên màu, họa tiết và logo trong ảnh của bạn, nhưng phải vẽ những phần ảnh gốc không thấy, như mặt sau tay áo và độ rủ của vải. Hãy so kết quả với sản phẩm thật trước khi đăng, và nên đăng kèm ảnh chụp thật phần chất liệu, nhãn mác để khách yên tâm."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Chụp bằng điện thoại có đủ nét không?",
+        "answer": "Đủ. Điện thoại hiện nay chụp dư 800 px cạnh ngắn. Chỉ cần ảnh rõ nét, không rung và đủ sáng."
+      },
+      {
+        "question": "Ảnh người mặc có dùng được không?",
+        "answer": "Được. Chọn Mặc trên người, người trong ảnh sẽ được xóa và chỉ giữ lại sản phẩm. Ảnh chính diện, thấy toàn bộ sản phẩm cho kết quả tốt nhất."
+      },
+      {
+        "question": "Quần jean, váy có làm được không?",
+        "answer": "Được. Áo thun, sơ mi, váy, chân váy, quần jean, hoodie và áo khoác đều làm được. Túi, giày và phụ kiện không phải thế mạnh của công cụ."
+      },
+      {
+        "question": "Mỗi ảnh tốn bao nhiêu?",
+        "answer": "Chế độ Tiêu chuẩn dùng 2 tín dụng mỗi lần tạo. Tác vụ thất bại được hoàn tín dụng; mỗi phiên bản mới dùng thêm 2 tín dụng. Các gói được thanh toán một lần."
+      }
+    ]
+  },
+  "related_title": "Cách dùng khác"
+}

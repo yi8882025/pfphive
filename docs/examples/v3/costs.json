@@ -1,0 +1,237 @@
+{
+  "totalUsd": 0.308,
+  "providerCalls": [
+    {
+      "id": "V1",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V1",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "hanger",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V2",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V2",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "hanger",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V3",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V3",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "flatlay",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V4",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V4",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "flatlay",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V5",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V5",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "mannequin",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V6",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V6",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "mannequin",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V7",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V7",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "hanger",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    },
+    {
+      "id": "V8",
+      "step": "input",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "1K",
+      "costUsd": 0.0085,
+      "settings": {
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "V8",
+      "step": "ghost",
+      "attempt": 1,
+      "model": "gpt-image-2.5-ext",
+      "version": "sunburst",
+      "resolution": "2K",
+      "costUsd": 0.03,
+      "settings": {
+        "inputType": "flatlay",
+        "view": "front",
+        "background": "white",
+        "aspectRatio": "1:1",
+        "padding": "standard",
+        "shadow": false
+      }
+    }
+  ]
+}

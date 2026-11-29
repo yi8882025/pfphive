@@ -1,0 +1,29 @@
+[
+  {
+    "sessionId": "cs_test_a1DzEactZoRObDnSv6KNZNfanDPixBOvOHGbkqmhROeJJfkDKI0YPVkuRq",
+    "livemode": false,
+    "uiMode": "elements",
+    "amount": 299,
+    "currency": "usd",
+    "clientSecretReturned": true,
+    "status": "open"
+  },
+  {
+    "sessionId": "cs_test_a1udc73Pppfa5zinx8wLW3qJ285kq3YNRwy7ksFbN3UO02m1VlskLp1zrm",
+    "livemode": false,
+    "uiMode": "elements",
+    "amount": 699,
+    "currency": "usd",
+    "clientSecretReturned": true,
+    "status": "open"
+  },
+  {
+    "sessionId": "cs_test_a1NTIqiaSGojUUSMetXCIUlV7jWdR4XkjBv9ubaUqbEQiMMMvUTjf69vIX",
+    "livemode": false,
+    "uiMode": "elements",
+    "amount": 1499,
+    "currency": "usd",
+    "clientSecretReturned": true,
+    "status": "open"
+  }
+]

@@ -1,0 +1,233 @@
+{
+  "checkedAt": "2026-10-05T18:06:14.289Z",
+  "database": "waffo-payment-sandbox-20261005-9eaa2665",
+  "deliveries": [
+    {
+      "id": "b1cdf786-af22-43ea-829c-2462cc360acb",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.canceling",
+      "eventId": "ORD_3Gt1PL3ukaYkEgGJPrTj2O-2026-10-05T18:05:37.409Z",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:05:39.247Z"
+    },
+    {
+      "id": "420e5935-368c-480d-8e1b-d91968d4e859",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.renewed",
+      "eventId": "ORD_3Gt1PL3ukaYkEgGJPrTj2O-renewed-2026-11-05",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:03:36.841Z"
+    },
+    {
+      "id": "362b355d-780a-4e6a-b4c9-997d692e32bd",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.payment_succeeded",
+      "eventId": "PAY_7RUddT81HF3p4b1L4nx2by",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:03:36.454Z"
+    },
+    {
+      "id": "c566d1de-d074-42d1-8dd3-360d1bd5958a",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.activated",
+      "eventId": "ORD_3Gt1PL3ukaYkEgGJPrTj2O",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:02:10.307Z"
+    },
+    {
+      "id": "713f98cc-a75a-47a8-a572-c187d0368e06",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.payment_succeeded",
+      "eventId": "PAY_0S1IWxw2PkbF9RfqOU27sp",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:02:09.228Z"
+    },
+    {
+      "id": "c38f4bed-cdd3-413f-9727-554c2c1ef225",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "refund.succeeded",
+      "eventId": "REF_1j8PzBHWssj0lVTPPHruRu",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:00:03.993Z"
+    },
+    {
+      "id": "051b92cd-bf95-42fb-bff9-f5f4dcacbf61",
+      "storeWebhookId": "aec4a252-bddf-4f1c-89bc-13816b828de0",
+      "eventType": "refund.succeeded",
+      "eventId": "REF_1j8PzBHWssj0lVTPPHruRu",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T18:00:03.984Z"
+    },
+    {
+      "id": "472a2fca-3c91-45d4-8902-c90ee2c052ca",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.payment_succeeded",
+      "eventId": "PAY_5lxjYSzuCkFFJFC05CgzOC",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:58:57.055Z"
+    },
+    {
+      "id": "da632eb7-daa0-4d38-9d6a-feee9e8a1045",
+      "storeWebhookId": "aec4a252-bddf-4f1c-89bc-13816b828de0",
+      "eventType": "order.completed",
+      "eventId": "PAY_0KAF3wOr1gZAxuuAYz2haT",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:40:57.024Z"
+    },
+    {
+      "id": "146159fc-ecb5-43cd-a961-550bf3b582c2",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "order.completed",
+      "eventId": "PAY_0KAF3wOr1gZAxuuAYz2haT",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:40:57.016Z"
+    },
+    {
+      "id": "a519d4e3-f57e-4c88-a804-c0864cac83b8",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.renewed",
+      "eventId": "ORD_57NoV3ygQ8xsjp7yaP6La3-renewed-2026-11-05",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:35:23.715Z"
+    },
+    {
+      "id": "2e5b1014-864e-4057-9440-25901f21feb7",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.payment_succeeded",
+      "eventId": "PAY_5shjFPfAQJXINd323h5cp6",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:35:22.195Z"
+    },
+    {
+      "id": "b96a8b98-289f-42b5-a79c-d8b38e59d07d",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "refund.succeeded",
+      "eventId": "REF_32oFhJsPWjNYbJRwpPdDWo",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:31:38.684Z"
+    },
+    {
+      "id": "63d726cf-9b11-40e7-8834-624c7466664a",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.activated",
+      "eventId": "ORD_57NoV3ygQ8xsjp7yaP6La3",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:28:24.072Z"
+    },
+    {
+      "id": "0658480f-259e-4be1-acc2-9fa8ff433dde",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "subscription.payment_succeeded",
+      "eventId": "PAY_3Df86Gqz3SI0fWMJCbDsGb",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:28:23.333Z"
+    },
+    {
+      "id": "88f919c1-20b4-44b3-abff-b7a81cb51164",
+      "storeWebhookId": "f7debd45-43f1-47a6-8539-eafba7d9ce18",
+      "eventType": "order.completed",
+      "eventId": "PAY_2mNNBKxrAZfv3BP86Qr9R5",
+      "status": "success",
+      "httpStatus": 200,
+      "attemptCount": 1,
+      "createdAt": "2026-10-05T17:26:24.769Z"
+    }
+  ],
+  "orders": [
+    {
+      "order_no": "wr-469cef2b204791cb85d92744d46fd598b1df1a20738992b1bcba8542d9ec91c1",
+      "status": "paid",
+      "product_id": "starter-monthly",
+      "amount": 999,
+      "transaction_id": "PAY_7RUddT81HF3p4b1L4nx2by"
+    },
+    {
+      "order_no": "87403112359290152",
+      "status": "paid",
+      "product_id": "starter-monthly",
+      "amount": 999,
+      "transaction_id": "PAY_0S1IWxw2PkbF9RfqOU27sp"
+    }
+  ],
+  "credits": [
+    {
+      "order_no": "87403112359290152",
+      "credits": 60,
+      "remaining_credits": 60,
+      "status": "active",
+      "expires_at": 1793901727000
+    },
+    {
+      "order_no": "wr-469cef2b204791cb85d92744d46fd598b1df1a20738992b1bcba8542d9ec91c1",
+      "credits": 60,
+      "remaining_credits": 60,
+      "status": "active",
+      "expires_at": 1793901812000
+    }
+  ],
+  "events": [
+    {
+      "order_no": "87403112359290152",
+      "event_id": "PAY_0S1IWxw2PkbF9RfqOU27sp",
+      "outcome": "{\"version\":1,\"orderId\":\"ORD_3Gt1PL3ukaYkEgGJPrTj2O\",\"periodNumber\":1,\"eventType\":\"subscription.payment_succeeded\",\"eventAt\":\"2026-10-05T18:02:09.195Z\",\"kind\":\"payment\",\"paymentId\":\"PAY_0S1IWxw2PkbF9RfqOU27sp\"}"
+    },
+    {
+      "order_no": "87403112359290152",
+      "event_id": "ORD_3Gt1PL3ukaYkEgGJPrTj2O",
+      "outcome": "{\"version\":1,\"orderId\":\"ORD_3Gt1PL3ukaYkEgGJPrTj2O\",\"periodNumber\":1,\"eventType\":\"subscription.activated\",\"eventAt\":\"2026-10-05T18:02:10.268Z\",\"kind\":\"period\",\"start\":\"2026-10-05\",\"end\":\"2026-11-05\",\"exactStart\":\"2026-10-05T18:02:07.000Z\",\"exactEnd\":\"2026-11-05T18:02:07.000Z\"}"
+    },
+    {
+      "order_no": "87403112359290152",
+      "event_id": "PAY_7RUddT81HF3p4b1L4nx2by",
+      "outcome": "{\"version\":1,\"orderId\":\"ORD_3Gt1PL3ukaYkEgGJPrTj2O\",\"periodNumber\":2,\"eventType\":\"subscription.payment_succeeded\",\"eventAt\":\"2026-10-05T18:03:36.413Z\",\"kind\":\"payment\",\"paymentId\":\"PAY_7RUddT81HF3p4b1L4nx2by\"}"
+    },
+    {
+      "order_no": "87403112359290152",
+      "event_id": "ORD_3Gt1PL3ukaYkEgGJPrTj2O-renewed-2026-11-05",
+      "outcome": "{\"version\":1,\"orderId\":\"ORD_3Gt1PL3ukaYkEgGJPrTj2O\",\"periodNumber\":2,\"eventType\":\"subscription.renewed\",\"eventAt\":\"2026-10-05T18:03:36.800Z\",\"kind\":\"period\",\"start\":\"2026-11-05\",\"end\":\"2026-11-05\",\"exactStart\":\"2026-11-05T18:02:07.000Z\",\"exactEnd\":\"2026-11-05T18:03:32.000Z\"}"
+    },
+    {
+      "order_no": "87403112359290152",
+      "event_id": "ORD_3Gt1PL3ukaYkEgGJPrTj2O-2026-10-05T18:05:37.409Z",
+      "outcome": "processed:subscription.canceling"
+    }
+  ],
+  "subscriptions": [
+    {
+      "subscription_no": "waffo-94a1033ede11661f731069da5b386256eadb3f0ac47540de08f53ff5fa3219e2",
+      "status": "pending_cancel",
+      "current_period_start": 1793901727000,
+      "current_period_end": 1793901812000
+    }
+  ]
+}

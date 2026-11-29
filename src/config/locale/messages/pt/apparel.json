@@ -1,0 +1,882 @@
+{
+  "tool": {
+    "input": {
+      "mannequin": "Manequim",
+      "hanger": "Cabide",
+      "flatlay": "Flat lay",
+      "worn": "Vestida"
+    },
+    "view": {
+      "front": "Frente",
+      "angle": "45°",
+      "back": "Costas"
+    },
+    "background": {
+      "white": "Branco",
+      "lightgray": "Cinza-claro",
+      "wood": "Madeira clara",
+      "linen": "Linho"
+    },
+    "padding": {
+      "tight": "Justo",
+      "standard": "Padrão",
+      "loose": "Folgado"
+    },
+    "legend": {
+      "input": "O que sua foto mostra?",
+      "view": "Vista",
+      "background": "Fundo",
+      "ratio": "Proporção",
+      "padding": "Margem"
+    },
+    "errors": {
+      "upload_type": "Envie uma imagem JPG, PNG ou WEBP.",
+      "upload_size": "O arquivo tem mais de 15 MB. Envie uma imagem menor.",
+      "upload_small": "A imagem é pequena demais para um resultado nítido. Use uma foto com pelo menos 800 px no lado menor.",
+      "upload_invalid": "Envie uma imagem JPG, PNG ou WEBP.",
+      "upload_failed": "Falha no envio. Verifique sua conexão e tente de novo.",
+      "rate_limited": "Você criou muitas imagens nos últimos minutos. Aguarde um pouco e tente de novo.",
+      "failed": "Algo deu errado e nenhum crédito foi usado. Tente de novo.",
+      "generic": "Algo deu errado e nenhum crédito foi usado. Tente de novo.",
+      "rate_limit_policy": "Limite: {limit} imagens a cada {minutes} minutos.",
+      "rate_limit_wait": "Tente novamente em cerca de {time}. Nenhum crédito foi usado.",
+      "rate_limit_ready": "Você já pode tentar novamente. A disponibilidade será verificada ao enviar.",
+      "wait_duration": "{minutes} min {seconds} s",
+      "generation_unavailable": "O serviço de geração está temporariamente indisponível. Nenhum crédito foi usado. Tente novamente em instantes.",
+      "reservation_expired": "Esta reserva expirou ou já foi usada. Inicie novamente. Nenhum crédito foi usado."
+    },
+    "stage": {
+      "uploading": "Enviando…",
+      "processing": "Processando…",
+      "finishing": "Finalizando…"
+    },
+    "drop_title": "Arraste aqui a foto da peça ou clique para enviar",
+    "drop_formats": "JPG, PNG ou WEBP, até 15 MB",
+    "drop_rules": "Uma peça por foto, inteira no enquadramento e com luz uniforme.",
+    "another_photo": "Usar outra foto",
+    "shadow": "Sombra suave sob a peça",
+    "before": "Antes",
+    "after": "Depois",
+    "compare": "Lado a lado",
+    "result_alt": "Resultado",
+    "original_alt": "Original",
+    "photo_alt": "Sua foto",
+    "download": "Baixar",
+    "try_again": "Gerar outra",
+    "try_again_note": "Gerar outra cria uma nova versão e usa {cost, plural, one {# crédito} other {# créditos}}.",
+    "still_working": "Ainda processando. O resultado aparece aqui quando estiver pronto.",
+    "can_leave": "Você pode sair desta página. Sua imagem fica salva em Minhas imagens.",
+    "cost_line": "Usa {cost, plural, one {# crédito} other {# créditos}} por imagem.",
+    "balance": "Você tem {credits} créditos.",
+    "refund_line": "Se a imagem falhar, o crédito volta.",
+    "get_more": "Comprar mais créditos",
+    "insufficient": "Você não tem créditos suficientes para esta imagem. <link>Compre mais créditos</link> para continuar.",
+    "insufficient_unverified": "Verifique seu e-mail ou entre com Google para receber créditos de teste, ou <link>compre créditos</link> para continuar.",
+    "output": "Saída: {width} × {height} px · {format}",
+    "paste_hint": "Você também pode colar uma imagem com Ctrl+V ou ⌘V.",
+    "guide_good_title": "Funciona melhor",
+    "guide_good": [
+      "Uma peça, inteira na foto",
+      "De frente, com luz uniforme",
+      "Fundo liso"
+    ],
+    "guide_bad_title": "Evite",
+    "guide_bad": ["Barra ou mangas cortadas", "Fundo poluído ou várias peças"],
+    "trust": {
+      "private": "Armazenamento privado: suas fotos não são exibidas publicamente",
+      "refund": "Imagem que falha devolve o crédito",
+      "size": "Download em 2048 px, em 1:1, 4:5 ou 3:4",
+      "once": "Pacotes a partir de [[pack1Price]] · sem assinatura"
+    },
+    "steps": {
+      "photo": "Foto",
+      "settings": "Ajustes",
+      "result": "Resultado"
+    },
+    "check_note": "Confira o resultado com a sua foto antes de publicar: a IA pode adicionar ou remover uma etiqueta da gola e mudar pequenos detalhes.",
+    "version": "Versão {number}",
+    "fullscreen": "Visualizar em tela cheia",
+    "zoom_in": "Ampliar",
+    "cost_short": "{cost, plural, one {# crédito} other {# créditos}}",
+    "versions": "Versões desta sessão",
+    "fit_hint": "A imagem inteira cabe na tela. Amplie para conferir os detalhes.",
+    "pan": "Mover imagem",
+    "exit_fullscreen": "Sair da tela cheia",
+    "zoom_reset": "Redefinir zoom",
+    "pan_hint": "Amplie e arraste para ver detalhes. Use a mão ou as teclas de seta para mover.",
+    "composition_hint": "Referência de enquadramento. Estas configurações valem para a próxima geração, não para o resultado atual.",
+    "current_result": "Resultado atual: {width} × {height} px · {format}",
+    "next_settings": "Configurações da próxima geração",
+    "fit": "Ajustar",
+    "zoom_out": "Reduzir",
+    "references": {
+      "title": "Fotos extras (opcional)",
+      "hint": "Mais fotos da mesma peça ajudam a IA a acertar os detalhes que não aparecem. Não custam créditos a mais.",
+      "collar": "Parte interna da gola",
+      "collar_hint": "Mostra a etiqueta real da gola, ou que ela não tem",
+      "angle": "Outro ângulo",
+      "angle_hint": "Costas ou lateral, para detalhes que a foto principal esconde",
+      "remove": "Remover {name}"
+    },
+    "batch": {
+      "single_title": "Peça única",
+      "single_hint": "Processe uma peça",
+      "batch_title": "Processamento em lote",
+      "batch_hint": "Processe várias peças",
+      "hint": "Cada foto deve mostrar uma peça diferente. Até 10 fotos com as mesmas configurações. Para adicionar fotos da gola ou de outros ângulos, use o modo de peça única.",
+      "pick": "Arraste ou selecione até 10 fotos de roupas",
+      "price": "{count, plural, one {# foto} other {# fotos}} × {cost, plural, one {# crédito} other {# créditos}} = {total, plural, one {# crédito} other {# créditos}}",
+      "insufficient": "Seu saldo não é suficiente para este lote.",
+      "too_many": "Selecione no máximo 10 fotos.",
+      "start": "Processar lote",
+      "download_all": "Baixar imagens concluídas",
+      "waiting": "Na fila",
+      "processing": "Processando",
+      "done": "Concluída",
+      "failed": "Falha",
+      "refunded": "Créditos devolvidos.",
+      "not_charged": "Nenhum crédito cobrado.",
+      "pending": "Confira Minhas imagens para ver o resultado final e o reembolso.",
+      "single_short": "Uma peça",
+      "batch_short": "Em lote"
+    },
+    "trial_note": "Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Prévia com marca d’água; desbloqueie uma imagem por [[unlockPrice]] via PayPal. Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado.",
+    "trial_fallback": "Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Prévia com marca d’água; desbloqueie uma imagem por [[unlockPrice]] via PayPal. Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado.",
+    "processing": {
+      "label": "Modo de processamento",
+      "standard": "Padrão",
+      "charge": "{cost, plural, one {# crédito} other {# créditos}} por imagem",
+      "standard_description": "Fonte 2K para detalhes mais finos de tecidos e estampas. Confira cada resultado com a peça.",
+      "output_note": "Download: 2048 px no lado menor."
+    },
+    "view_back_hint": "Com apenas uma foto de frente, a IA infere as costas. Se você tiver uma foto das costas da peça, envie-a.",
+    "change_color": "Trocar cor",
+    "view_large": "Ver ampliada",
+    "compare_original": "Comparar com o original",
+    "close": "Fechar",
+    "put_on_model": "Vestir em um modelo",
+    "trial_preview_notice": "Apenas prévia com marca d’água. Desbloqueie esta imagem por [[unlockPrice]] ou compre 10 imagens por [[pack1Price]].",
+    "unlock_download": "Esta imagem · [[unlockPrice]]",
+    "download_pack": "10 imagens · [[pack1Price]]",
+    "catalog_support": "Dúvidas sobre lotes ou downloads? Envie um e-mail",
+    "unlock_details": "A imagem está pronta. Desbloqueie o original sem marca de água, sem gerar novamente. Um pacote também acrescenta gerações e desbloqueia a imagem de teste.",
+    "draft_restored_notice": "Sua foto e os ajustes foram recuperados. Confira e gere a prévia.",
+    "draft_unavailable_notice": "Este navegador não conseguiu guardar a foto durante o login. Se a página recarregar, selecione-a novamente.",
+    "upload_action": "Escolher uma foto",
+    "phone_transfer": {
+      "title": "Fotos direto do celular",
+      "intro": "Leia, escolha as fotos e receba aqui.",
+      "show": "Mostrar código QR",
+      "new_code": "Enviar mais fotos",
+      "loading": "Conectando…",
+      "qr_alt": "Leia para enviar uma foto do celular",
+      "waiting": "Leia para enviar do celular.",
+      "reconnecting": "Conexão interrompida. Reconectando…",
+      "received": "Foto recebida. Confira no editor.",
+      "expired": "O código expirou. Crie outro no computador.",
+      "error": "Não foi possível conectar. Tente novamente em instantes.",
+      "private_note": "As cópias temporárias são apagadas após o recebimento ou a expiração.",
+      "phone_title": "Envie uma foto ao computador",
+      "phone_intro": "Selecione fotos de roupas no álbum. Elas aparecerão automaticamente no computador.",
+      "phone_received": "O computador recebeu a foto. Continue editando nele.",
+      "unpaired": "Leia o código QR ao lado da área de envio no computador.",
+      "sent": "Foto enviada. Aguardando o computador receber…",
+      "selected_alt": "Foto de roupa selecionada",
+      "choose": "Escolher fotos",
+      "change_photo": "Escolher outras fotos",
+      "formats": "JPG, PNG ou WEBP · até 15 MB por foto · lado menor de pelo menos 800 px. Fotos grandes podem ser reduzidas.",
+      "send": "Enviar ao computador",
+      "sending": "Enviando… {progress}%",
+      "keep_open": "Mantenha o editor aberto no computador.",
+      "upload_type": "Escolha uma foto JPG, PNG ou WEBP.",
+      "upload_size": "A foto é grande demais. Tente uma cópia menor.",
+      "upload_small": "Escolha uma foto com pelo menos 800 pixels no lado menor.",
+      "upload_invalid": "Não foi possível ler a foto. Escolha outra imagem.",
+      "send_failed": "Falha na transferência. Confira a conexão e tente novamente.",
+      "retry": "Tentar envio de novo",
+      "limit": "Até {count} fotos por vez",
+      "batch_progress": "Enviadas {count} de {total} fotos",
+      "received_count": "{count} fotos recebidas",
+      "phone_received_count": "O computador recebeu {count} fotos. Continue editando nele.",
+      "preparing": "Preparando fotos…",
+      "too_many": "Selecione no máximo {count} fotos.",
+      "batch_full": "O lote está completo.",
+      "single_intro": "Leia para enviar uma foto.",
+      "single_phone_intro": "Escolha uma foto da roupa. Ela aparecerá automaticamente no computador.",
+      "single_choose": "Escolher uma foto",
+      "phone_connected": "Celular conectado. Escolha as fotos no celular.",
+      "phone_uploading": "Enviando do celular… {progress}%",
+      "receiving": "Recebendo fotos {count} / {total}",
+      "preparing_count": "Preparando fotos {count} / {total}"
+    }
+  },
+  "example": {
+    "input": {
+      "mannequin": "Manequim",
+      "hanger": "Cabide",
+      "flatlay": "Flat lay",
+      "worn": "Vestida"
+    },
+    "output": {
+      "ghost": "Manequim invisível",
+      "flatlay": "Flat lay"
+    },
+    "illustration_caption": "Ilustração: o manequim é removido e a parte interna da gola é preenchida.",
+    "before_alt": "{garment}, foto no {input}, antes",
+    "after_alt": "Resultado {output} da mesma peça: {garment}",
+    "cases": {
+      "G1": {
+        "garment": "camiseta gola careca",
+        "point": "Parte interna da gola natural"
+      },
+      "G2": {
+        "garment": "camisa social",
+        "point": "Gola e vista mantêm a forma"
+      },
+      "G3": {
+        "garment": "moletom com capuz",
+        "point": "Parte interna do capuz"
+      },
+      "G4": {
+        "garment": "vestido",
+        "point": "Sem cabide, ombros naturais"
+      },
+      "G5": {
+        "garment": "jaqueta",
+        "point": "Formato estruturado"
+      },
+      "G6": {
+        "garment": "camiseta estampada",
+        "point": "Do plano ao 3D, estampa intacta"
+      },
+      "G7": {
+        "garment": "suéter de tricô",
+        "point": "Textura do tricô mantida"
+      },
+      "G8": {
+        "garment": "camiseta (costas)",
+        "point": "Vista de costas, sem gola interna"
+      },
+      "G9": {
+        "garment": "jaqueta jeans (vista a 45°)",
+        "point": "Vista a 45° a partir de uma foto de frente"
+      },
+      "G10": {
+        "garment": "camiseta com foto da gola",
+        "point": "Etiqueta real da gola, copiada da foto"
+      },
+      "F1": {
+        "garment": "camiseta estampada",
+        "point": "Estampa e cor intactas"
+      },
+      "F2": {
+        "garment": "vestido",
+        "point": "Proporção de peça longa"
+      },
+      "F3": {
+        "garment": "camisa",
+        "point": "Mangas arrumadas com naturalidade"
+      },
+      "F4": {
+        "garment": "calça jeans",
+        "point": "Calça estendida"
+      },
+      "F5": {
+        "garment": "moletom com capuz",
+        "point": "Pessoa removida, só a peça"
+      },
+      "F6": {
+        "garment": "camiseta estampada",
+        "point": "Fundo de linho"
+      },
+      "F7": {
+        "garment": "camiseta listrada de manga longa",
+        "point": "Pessoa removida, listras mantidas"
+      },
+      "P2G": {
+        "garment": "camiseta gola careca",
+        "point": "Mesma foto do flat lay"
+      },
+      "P2F": {
+        "garment": "camiseta gola careca",
+        "point": "Mesma foto do manequim invisível"
+      },
+      "P3G": {
+        "garment": "camisa oxford",
+        "point": "Gola, botões e bolso mantidos"
+      },
+      "P3D": {
+        "garment": "camisa oxford (detalhe da gola)",
+        "point": "Detalhe: gola e botões de cima"
+      },
+      "P3F": {
+        "garment": "camisa oxford",
+        "point": "Mangas longas bem arrumadas"
+      },
+      "P5G": {
+        "garment": "jaqueta de trabalho",
+        "point": "Quatro botões e bolsos chapados mantidos"
+      },
+      "P5F": {
+        "garment": "jaqueta de trabalho",
+        "point": "Jaqueta estruturada estendida"
+      },
+      "P1F": {
+        "garment": "camisa polo",
+        "point": "Gola e carcela bem estendidas"
+      },
+      "P6F": {
+        "garment": "suéter de tricô",
+        "point": "Cor suave mantida"
+      },
+      "P1G": {
+        "garment": "camisa polo",
+        "point": "Gola e carcela da polo"
+      },
+      "P4G": {
+        "garment": "vestido midi",
+        "point": "Cintura franzida mantida"
+      },
+      "P4F": {
+        "garment": "vestido midi",
+        "point": "Vestido longo esticado"
+      },
+      "P6G": {
+        "garment": "suéter de tricô",
+        "point": "Textura do tricô, sem etiqueta inventada"
+      },
+      "C1G": {
+        "garment": "camiseta vinho com gola V",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C1A": {
+        "garment": "camiseta vinho com gola V",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C1F": {
+        "garment": "camiseta vinho com gola V",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C2G": {
+        "garment": "moletom azul cobalto com zíper",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C2A": {
+        "garment": "moletom azul cobalto com zíper",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C2F": {
+        "garment": "moletom azul cobalto com zíper",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C3G": {
+        "garment": "jaqueta jeans preta",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C3A": {
+        "garment": "jaqueta jeans preta",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C3F": {
+        "garment": "jaqueta jeans preta",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C4G": {
+        "garment": "vestido verde esmeralda de corte evasê",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C4A": {
+        "garment": "vestido verde esmeralda de corte evasê",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C4F": {
+        "garment": "vestido verde esmeralda de corte evasê",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C5G": {
+        "garment": "jeans cru de pernas largas",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C5F": {
+        "garment": "jeans cru de pernas largas",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C6G": {
+        "garment": "suéter canelado vermelho tijolo",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C6A": {
+        "garment": "suéter canelado vermelho tijolo",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C6F": {
+        "garment": "suéter canelado vermelho tijolo",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C7G": {
+        "garment": "polo roxa escura",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C7A": {
+        "garment": "polo roxa escura",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C7F": {
+        "garment": "polo roxa escura",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "C8G": {
+        "garment": "camisa caramelo com botões",
+        "point": "Manequim invisível de frente a partir de uma foto fixa"
+      },
+      "C8A": {
+        "garment": "camisa caramelo com botões",
+        "point": "Manequim invisível a 45° a partir da mesma foto frontal"
+      },
+      "C8F": {
+        "garment": "camisa caramelo com botões",
+        "point": "Flat lay com fundo branco da mesma peça"
+      },
+      "D1G": {
+        "garment": "Camiseta marfim com estampa geométrica",
+        "point": "Manequim invisível de frente"
+      },
+      "D1F": {
+        "garment": "Camiseta marfim com estampa geométrica",
+        "point": "Resultado em flat lay · Branco · 1:1"
+      },
+      "D2G": {
+        "garment": "Camisa listrada azul e branca",
+        "point": "Manequim invisível de frente"
+      },
+      "D2A": {
+        "garment": "Camisa listrada azul e branca",
+        "point": "Vista de 45° a partir da mesma foto frontal"
+      },
+      "D2F": {
+        "garment": "Camisa listrada azul e branca",
+        "point": "Resultado em flat lay · Cinza-claro · 4:5"
+      },
+      "D3G": {
+        "garment": "Jaqueta acolchoada mostarda",
+        "point": "Manequim invisível de frente"
+      },
+      "D3B": {
+        "garment": "Jaqueta acolchoada mostarda",
+        "point": "Vista de costas a partir da mesma foto frontal"
+      },
+      "D3F": {
+        "garment": "Jaqueta acolchoada mostarda",
+        "point": "Resultado em flat lay · Linho · 3:4"
+      },
+      "D4G": {
+        "garment": "Trench coat cáqui",
+        "point": "Manequim invisível de frente"
+      },
+      "D4A": {
+        "garment": "Trench coat cáqui",
+        "point": "Vista de 45° a partir da mesma foto frontal"
+      },
+      "D4B": {
+        "garment": "Trench coat cáqui",
+        "point": "Vista de costas a partir da mesma foto frontal"
+      },
+      "D4F": {
+        "garment": "Trench coat cáqui",
+        "point": "Resultado em flat lay · Madeira clara · 3:4"
+      },
+      "D5G": {
+        "garment": "Cardigã verde-sálvia com tranças",
+        "point": "Manequim invisível de frente"
+      },
+      "D5A": {
+        "garment": "Cardigã verde-sálvia com tranças",
+        "point": "Vista de 45° a partir da mesma foto frontal"
+      },
+      "D5F": {
+        "garment": "Cardigã verde-sálvia com tranças",
+        "point": "Resultado em flat lay · Branco · 4:5"
+      },
+      "D6G": {
+        "garment": "Vestido chemise terracota",
+        "point": "Manequim invisível de frente"
+      },
+      "D6F": {
+        "garment": "Vestido chemise terracota",
+        "point": "Resultado em flat lay · Cinza-claro · 3:4"
+      },
+      "D7G": {
+        "garment": "Shorts jeans azul-claro",
+        "point": "Manequim invisível de frente"
+      },
+      "D8G": {
+        "garment": "Saia plissada vinho",
+        "point": "Manequim invisível de frente"
+      },
+      "D9G": {
+        "garment": "Macacão de bebê amarelo-claro",
+        "point": "Manequim invisível de frente"
+      },
+      "D10F": {
+        "garment": "Regata canelada rosa antigo",
+        "point": "Resultado em flat lay · Linho · 4:5"
+      },
+      "D11F": {
+        "garment": "Calça jogger cinza-carvão",
+        "point": "Resultado em flat lay · Branco · 3:4"
+      },
+      "D12F": {
+        "garment": "Moletom lavanda bordado",
+        "point": "Resultado em flat lay · Madeira clara · 1:1"
+      },
+      "M1": {
+        "garment": "Camiseta marfim com estampa geométrica",
+        "point": "No tamanho da página, a nitidez da estampa não muda claramente; gola e dobras diferem."
+      },
+      "M2": {
+        "garment": "Camisa listrada azul e branca",
+        "point": "O padrão tem bordas das listras mais suaves, mas maior espaçamento; não há melhoria consistente de detalhe no tamanho da página."
+      },
+      "M3": {
+        "garment": "Cardigã verde-sálvia com tranças",
+        "point": "O padrão tem maior contraste dos pontos; as tranças mudam de posição, sem garantir maior fidelidade à peça."
+      },
+      "M4": {
+        "garment": "Moletom lavanda bordado",
+        "point": "O padrão define melhor o canelado da gola, mas os pontos da flor ficam mais planos; o bordado não melhora claramente no tamanho da página."
+      },
+      "D14G": {
+        "garment": "Blusa de seda champanhe com laço",
+        "point": "Manequim invisível de frente"
+      },
+      "D15G": {
+        "garment": "Jaqueta biker de couro vinho",
+        "point": "Manequim invisível de frente"
+      },
+      "D17G": {
+        "garment": "Colete marfim de jacquard floral",
+        "point": "Manequim invisível de frente"
+      },
+      "D13G": {
+        "garment": "Blazer cinza-carvão em espinha de peixe",
+        "point": "Manequim invisível de frente"
+      },
+      "D16G": {
+        "garment": "Vestido midi de tricô canelado verde-petróleo",
+        "point": "Manequim invisível de frente"
+      },
+      "D18G": {
+        "garment": "Macacão utilitário verde-oliva em mistura de linho",
+        "point": "Manequim invisível de frente"
+      },
+      "D19G": {
+        "garment": "Blusa esportiva ferrugem com meio zíper",
+        "point": "Manequim invisível de frente"
+      },
+      "D20G": {
+        "garment": "Túnica de linho cru com bordado de folhas",
+        "point": "Etapa 2: flat lay padrão para manequim invisível"
+      },
+      "D13F": {
+        "garment": "Blazer cinza-carvão em espinha de peixe",
+        "point": "Flat lay · Branco · 4:5"
+      },
+      "D14F": {
+        "garment": "Blusa de seda champanhe com laço",
+        "point": "Flat lay · Linho · 4:5"
+      },
+      "D15F": {
+        "garment": "Jaqueta biker de couro vinho",
+        "point": "Flat lay · Madeira clara · 4:5"
+      },
+      "D16F": {
+        "garment": "Vestido midi de tricô canelado verde-petróleo",
+        "point": "Flat lay · Linho · 3:4"
+      },
+      "D18F": {
+        "garment": "Macacão utilitário verde-oliva em mistura de linho",
+        "point": "Flat lay · Madeira clara · 3:4"
+      },
+      "D20F": {
+        "garment": "Túnica de linho cru com bordado de folhas",
+        "point": "Flat lay · Madeira clara · 4:5"
+      },
+      "D14A": {
+        "garment": "Blusa de seda champanhe com laço",
+        "point": "Vista de 45° a partir da mesma foto frontal"
+      },
+      "D15A": {
+        "garment": "Jaqueta biker de couro vinho",
+        "point": "Vista de 45° a partir da mesma foto frontal"
+      },
+      "M5": {
+        "garment": "Blazer cinza-carvão em espinha de peixe",
+        "point": "O padrão tem espinha de peixe mais contrastada, porém mais grossa; o básico é mais suave. A diferença de nitidez não é evidente no tamanho da página; mais contraste não significa maior fidelidade ao tecido."
+      },
+      "M6": {
+        "garment": "Blusa de seda champanhe com laço",
+        "point": "O padrão tem brilhos de seda um pouco mais fortes; o básico é mais suave. Dobras do laço e barra diferem, mas a melhoria do detalhe não é evidente no tamanho da página."
+      },
+      "M7": {
+        "garment": "Jaqueta biker de couro vinho",
+        "point": "Grão do couro, posição dos zíperes e bordas dos painéis são semelhantes; as dobras diferem um pouco. A diferença de nitidez não é evidente no tamanho da página."
+      },
+      "M8": {
+        "garment": "Vestido midi de tricô canelado verde-petróleo",
+        "point": "A definição dos canelados é semelhante. O básico tem saia um pouco mais larga e dobras diferentes no decote e barra; a diferença de nitidez não é evidente no tamanho da página."
+      },
+      "M9": {
+        "garment": "Colete marfim de jacquard floral",
+        "point": "Ambos redesenham o jacquard. O básico tem contraste floral um pouco maior; o padrão é mais suave. A diferença de nitidez não é evidente no tamanho da página; nenhum confirma a posição original dos motivos."
+      },
+      "M10": {
+        "garment": "Macacão utilitário verde-oliva em mistura de linho",
+        "point": "O básico é um pouco mais escuro e tem dobras do cinto e contornos dos bolsos diferentes. A nitidez do linho e das costuras é semelhante; a diferença não é evidente no tamanho da página."
+      },
+      "M11": {
+        "garment": "Blusa esportiva ferrugem com meio zíper",
+        "point": "Zíper, vivos e canelados têm nitidez semelhante; dobras das mangas e formato da gola diferem um pouco. A diferença de nitidez não é evidente no tamanho da página."
+      },
+      "M12": {
+        "garment": "Túnica de linho cru com bordado de folhas",
+        "point": "O padrão tem textura de linho mais contrastada; o básico é mais suave. Bordado e fendas laterais diferem, mas a melhoria do detalhe não é evidente no tamanho da página. Ambos mantêm cinco folhas e quatro botões."
+      }
+    },
+    "notes": {
+      "label_text_removed": "A etiqueta da gola foi mantida, mas o texto pequeno dela não.",
+      "unseen_side": "A vista a 45° reconstrói a lateral que a foto frontal não mostra; esses detalhes ocultos são gerados e não foram verificados.",
+      "zipper_opening_changed": "No flat lay, o zíper está mais fechado e a abertura da gola é menor que na foto original.",
+      "denim_wash_changed": "A textura do jeans e as marcas da lavagem diferem da foto original.",
+      "unseen_side_denim": "A textura e a lavagem do jeans diferem. A lateral oculta da vista a 45° é gerada e não foi verificada.",
+      "pique_texture_changed": "O tecido da polo apresenta uma trama mais diagonal que a textura piquê original.",
+      "unseen_side_pique": "A trama da polo difere. A lateral oculta da vista a 45° é gerada e não foi verificada.",
+      "neckline_shallower": "O decote em V deste resultado flat lay é mais raso do que na foto original.",
+      "d1_ghost": "O tom marfim fica um pouco mais quente. As bordas e o espaçamento da estampa e os ângulos das mangas mudam levemente; a IA reconstrói a parte interna da gola e as dobras.",
+      "d1_flatlay": "O tom marfim fica um pouco mais quente. A estampa fica um pouco mais baixa em relação à gola, a abertura fica mais larga e a textura e as dobras são recriadas.",
+      "d2_ghost": "O azul fica mais vivo, a cintura mais ajustada e o fundo do bolso mais arredondado. As listras finas e as dobras são redesenhadas; o interior da gola é inferido a partir da foto frontal.",
+      "d2_flatlay": "O azul fica mais vivo e o fundo do bolso mais arredondado. As listras finas, o interior da gola e as dobras são recriados, com as mangas mais abertas.",
+      "d2_angle": "Gerado com a configuração de 45°; a IA infere o lado oculto e o interior da gola. O azul fica mais vivo, a cintura mais estreita e o fundo do bolso mais arredondado; as listras são redesenhadas. O giro é aproximado.",
+      "d3_ghost": "O amarelo fica mais vivo. O espaçamento do matelassê, os puxadores e as proporções dos zíperes dos bolsos mudam levemente; a IA reconstrói o interior da gola e as dobras.",
+      "d3_back": "A foto mostra apenas a frente. A IA infere as costas ocultas, o matelassê e a gola traseira, que não podem ser confirmados por esta foto. O amarelo fica mais vivo e as dobras são redesenhadas.",
+      "d3_flatlay": "Os zíperes dos bolsos ficam mais longos que na foto original e o amarelo mais saturado. O espaçamento do matelassê, o interior da gola e as dobras são recriados.",
+      "d4_ghost": "O cáqui fica mais claro e bege. O nó e as pontas do cinto, as costuras internas da gola e as dobras são redesenhados; os sete botões frontais visíveis permanecem.",
+      "d4_angle": "A IA infere o lado oculto e os detalhes internos da gola. O cáqui fica mais claro; as pontas do cinto e as dobras mudam. É uma vista gerada com a configuração de 45°, não uma foto lateral confirmada.",
+      "d4_back": "A foto mostra apenas a frente. A IA infere o painel traseiro oculto, a costura central e a disposição do cinto nas costas, que não podem ser confirmados por esta foto. O cáqui fica mais claro e as dobras são recriadas.",
+      "d4_flatlay": "Mantém os sete botões frontais, bolsos e abas dos ombros e punhos. O cáqui ficou mais claro; o nó do cinto, as costuras internas da gola e as dobras foram recriados, com as mangas mais abertas.",
+      "d5_ghost": "Mantém os cinco botões creme e o estilo de tranças. O verde-sálvia ficou um pouco mais claro; a posição das tranças e do canelado, a barra e o interior da gola foram recriados.",
+      "d5_angle": "Mantém cinco botões creme. O verde-sálvia está um pouco mais claro, com tranças, canelado e dobras recriados. A lateral não visível e o interior da gola são inferidos pela IA; o giro de 45° é aproximado.",
+      "d5_flatlay": "Mantém cinco botões creme e o estilo de tranças. O verde-sálvia ficou mais claro; tranças, canelado, gola e dobras foram recriados. As mangas se abrem mais e a barra fica mais reta.",
+      "d6_ghost": "Mantém sete botões frontais e dois bolsos. O terracota ficou mais claro; nó e pontas do cinto, bordas dos bolsos, espaçamento dos botões, interior da gola e dobras foram recriados.",
+      "d6_flatlay": "Mantém sete botões e dois bolsos. O terracota está mais claro, com mangas e barra mais abertas. Nó e pontas do cinto, contornos dos bolsos, espaçamento dos botões e dobras foram recriados.",
+      "d7_ghost": "Mantém botão da cintura, bolsos frontais, bolso de moedas e barras dobradas. O azul está um pouco mais claro; lavagem, textura, costuras e dobras foram recriadas. O interior da cintura e o volume são gerados pela IA.",
+      "d8_ghost": "Mantém o cós liso e o estilo plissado. O vinho está mais claro; espaçamento das pregas, curva da barra e textura foram recriados. O interior do cós e o volume são gerados pela IA.",
+      "d9_ghost": "Mantém três botões de pressão na entreperna e o bolso do peito. O amarelo ficou mais claro; bordas do bolso, costuras, canelado da gola e dobras foram recriados. O interior da gola e o volume são gerados pela IA.",
+      "d10_flatlay": "A pessoa e os shorts foram removidos. O rosa ficou mais claro e o decote mais profundo; cavas, cintura, espaçamento do canelado e dobras foram recriados. O interior das costas não visível é inferido pela IA.",
+      "d11_flatlay": "A pessoa e as meias foram removidas; mantém dois bolsos, cordão creme e punhos elásticos. O cinza ficou mais quente e as pernas mais retas; nó e comprimento do cordão, textura e dobras foram recriados.",
+      "m1_standard": "O marfim ficou mais quente; contornos, posição e espaçamento da estampa, largura da gola, ângulo das mangas e dobras foram recriados em relação à entrada.",
+      "m2_standard": "Mantém cinco botões frontais e o bolso do peito. O azul ficou mais claro; listras foram recriadas com maior espaçamento, o fundo do bolso é mais arredondado e mangas, interior da gola e dobras diferem da entrada.",
+      "m3_standard": "Mantém cinco botões creme. O verde-sálvia está um pouco mais claro; detalhes e posição das tranças e do canelado, largura da vista, ombros, barra e interior da gola foram recriados.",
+      "d12_flatlay": "A pessoa e a calça foram removidas, mantendo cinco pétalas. O lavanda ficou mais claro; geometria da flor e folhas, textura dos pontos, interior da gola, ângulo das mangas e dobras foram recriados.",
+      "m4_standard": "Mantém cinco pétalas e duas folhas. O lavanda está mais claro e frio; flor e folhas mudam de forma e posição, com pontos mais planos. Gola e seu interior, ângulo das mangas e dobras também diferem da entrada.",
+      "d14_ghost": "A seda ficou mais quente e brilhante; o laço foi reequilibrado, as dobras suavizadas e os ombros arredondados. Os seis botões frontais visíveis na entrada e um em cada punho permanecem; alguns ficam atrás do laço.",
+      "d15_ghost": "O couro ficou mais claro e avermelhado, com textura e vincos redesenhados, cintura mais estreita e leve mudança no ângulo dos zíperes inferiores. Os quatro botões de pressão da lapela e seis zíperes permanecem. A IA infere o interior da gola.",
+      "d17_ghost": "O marfim ficou mais claro, os contornos e a posição do jacquard floral foram redesenhados e a cintura ficou mais ajustada. Os quatro botões frontais e os dois bolsos embutidos permanecem. A IA infere o tecido interno oculto pelo manequim.",
+      "d13_ghost": "A espinha de peixe foi redesenhada mais grossa e contrastada; a cintura ficou mais ajustada e os ombros mais arredondados. Os dois botões frontais, três em cada punho e três bolsos permanecem. A IA infere o interior da gola.",
+      "d16_ghost": "O verde-petróleo ficou mais vivo, o decote quadrado um pouco mais profundo e a cintura mais ajustada. O alinhamento das caneluras e as dobras da barra foram redesenhados. Não foram adicionados fechos ou bolsos; a IA gera o volume.",
+      "d18_ghost": "O verde-oliva ficou mais claro; as irregularidades do linho, os bolsos e o nó e pontas do cinto foram redesenhados, com cintura mais estreita e pernas mais simétricas. Permanecem quatro botões e quatro bolsos aplicados. A entrada sem texto é a tentativa 2 da amostra.",
+      "d19_ghost": "O tom ferrugem ficou mais vivo e avermelhado, a superfície mais lisa e o vivo e as dobras reorganizados. A gola ficou mais firme e a cintura mais ajustada. O meio zíper permanece, sem adicionar capuz ou bolsos. A IA infere o interior da gola.",
+      "d20_ghost": "Resultado em duas etapas: este manequim invisível usa a foto plana padrão escolhida como entrada. Em relação a ela, os ombros são mais arredondados, a cintura mais estreita e as fendas mais longas; trama e pontos foram redesenhados. Permanecem cinco folhas, quatro botões e as mudanças de cor e textura da primeira etapa.",
+      "d13_flatlay": "A trama tem mais contraste; ombros e cintura ficam mais simétricos e a barra mais plana. Permanecem os dois botões frontais, três em cada punho, o bolso embutido no peito e os dois bolsos inferiores. A IA infere o interior da gola.",
+      "d14_flatlay": "Sobre o linho, a seda ficou mais quente e brilhante; laço, dobras das mangas e barra curva foram reorganizados num contorno mais plano e simétrico. Permanecem seis botões frontais e um em cada punho; o laço cobre parcialmente os superiores.",
+      "d15_flatlay": "Sobre madeira, o couro ficou mais claro e avermelhado, com textura e dobras recriadas; a cintura é mais estreita e os zíperes inferiores um pouco mais longos. Permanecem quatro botões de pressão e seis zíperes, com as mangas abertas num contorno mais plano.",
+      "d16_flatlay": "O verde-petróleo ficou mais vivo; decote e cintura ficaram mais simétricos e ajustados. Sobre o linho, o acabamento do decote, o alinhamento das caneluras e as ondulações da barra foram redesenhados, sem adicionar fechos ou bolsos.",
+      "d18_flatlay": "Sobre madeira, o verde-oliva ficou mais claro e as irregularidades da trama, costuras, bolsos e nó e pontas do cinto foram redesenhados. Cintura e pernas ficam mais simétricas. Permanecem quatro botões e quatro bolsos; a entrada sem texto é a tentativa 2 da amostra.",
+      "d20_flatlay": "A pessoa foi removida, mas o cru ficou mais quente, as irregularidades do linho mais grossas e o ramo bordado maior, com ângulos e pontos redesenhados. As cinco folhas e quatro botões permanecem. Mangas e barra foram reorganizadas e as fendas laterais alongadas; a IA infere o interior oculto da gola.",
+      "d14_angle": "A seda ficou mais quente e brilhante; laço, dobras e barra curva foram reorganizados. Os botões visíveis permanecem. A IA infere o lado ausente da foto frontal e o interior da gola; esta entrada não permite verificar as costuras laterais.",
+      "d15_angle": "O zíper do peito continua visível, mas o couro ficou mais claro, a textura e os vincos foram redesenhados e a cintura ficou mais ajustada. A IA infere a lateral e o interior da gola ausentes na única foto frontal; as costuras laterais não foram verificadas.",
+      "m5_basic": "O blazer ficou um pouco mais escuro e suave; a trama e as dobras das lapelas foram redesenhadas e a cintura ajustada. Permanecem dois botões frontais, três em cada punho e três bolsos. A IA infere o interior da gola.",
+      "m6_basic": "A seda ficou mais quente e brilhante que a entrada; o laço menor foi reequilibrado e as dobras e a barra reorganizadas. Permanecem seis botões frontais e um por punho, parcialmente cobertos pelo laço.",
+      "m7_basic": "O couro ficou mais claro e avermelhado, com grão e vincos redesenhados e cintura mais estreita. Permanecem quatro botões de pressão e seis zíperes; a IA infere o interior da gola. A tentativa 1 falhou por falta de capacidade do serviço, sem imagem; mostramos a 2.",
+      "m8_basic": "O verde-petróleo ficou mais vivo, o decote um pouco mais profundo e a cintura ajustada; canelados e dobras da barra foram redesenhados. Não foram adicionados fechos ou bolsos. A IA infere o volume e o interior do decote.",
+      "m9_basic": "O marfim ficou mais claro; motivos florais e sua posição foram redesenhados e a cintura ajustada. Permanecem quatro botões e dois bolsos embutidos. A IA infere o tecido estampado do interior.",
+      "m10_basic": "O verde-oliva ficou mais claro; os fios irregulares do linho, costuras e contornos dos bolsos foram redesenhados. Nó e pontas do cinto foram reorganizados, com cintura e pernas mais simétricas. Permanecem quatro botões e quatro bolsos aplicados. A entrada fixa é a tentativa 2.",
+      "m11_basic": "O ferrugem ficou mais claro e avermelhado, com superfície mais lisa, vivos e dobras redesenhados, gola mais firme e cintura ajustada. O meio zíper permanece; não foram adicionados capuz ou bolsos. A IA infere o interior da gola.",
+      "m12_basic": "O marfim ficou mais quente e a trama do linho foi redesenhada. Ramo, ângulos das folhas e pontos foram alterados, mantendo cinco folhas e quatro botões. Mangas e barra foram reorganizadas e as fendas laterais alongadas. A IA infere o interior oculto da gola a partir da foto vestida."
+    },
+    "attempt": "Tentativa {n} de no máximo 3",
+    "same_photo": "Resultados da mesma foto",
+    "same_photo_caption": "Uma foto, dois resultados. Arraste para comparar.",
+    "flatlay_hint": "Selecione «Flat lay» acima para ver o resultado desta mesma foto.",
+    "mode": {
+      "basic": "Exemplo histórico Básico · 1K; novas gerações usam apenas Standard [[standardResolution]]",
+      "standard": "Modo padrão · 2K"
+    },
+    "stage_original": "Foto original",
+    "hero_caption": "Uma foto, dois resultados.",
+    "choose_stage": "Escolha o que ver",
+    "autoplay_pause": "Pausar a apresentação",
+    "autoplay_play": "Reproduzir a apresentação"
+  },
+  "packs": {
+    "checkout_failed": "Não foi possível iniciar o pagamento. Tente de novo.",
+    "billing_type": "Forma de pagamento",
+    "one_time": "Pacotes avulsos",
+    "monthly": "Planos mensais",
+    "monthly_terms": "Renovação mensal. Cancele em Faturamento; o período pago continua válido. Créditos mensais expiram no fim do período e não acumulam.",
+    "monthly_unavailable": "A compra mensal ainda não está disponível.",
+    "subscribe": "Assinar",
+    "credits_per_month": "créditos por mês",
+    "month_unit": "/mês",
+    "choose_image": "Escolher uma imagem",
+    "per_generation": "Cerca de {price} por geração Standard",
+    "generation_note": "Cada nova versão utiliza uma geração. As falhas devolvem automaticamente os créditos."
+  },
+  "my_images": {
+    "title": "Minhas imagens",
+    "intro": "Somente você pode ver estas imagens. Elas são excluídas automaticamente após 30 dias. Compre um pacote para baixar sem marca d’água.",
+    "empty_title": "Nenhuma imagem ainda",
+    "failed": "Falhou. O crédito foi devolvido.",
+    "processing": "Processando…",
+    "download": "Baixar",
+    "tool": {
+      "apparel-ghost": "Manequim invisível",
+      "apparel-flatlay": "Flat lay",
+      "apparel-recolor": "Troca de cor",
+      "apparel-onmodel": "Em modelo"
+    },
+    "image_alt": "Imagem de {tool}",
+    "empty_text": "Crie sua primeira imagem com <ghost>manequim invisível</ghost> ou em <flat>flat lay</flat>.",
+    "filter_all": "Todas",
+    "delete": "Excluir",
+    "delete_confirm": "Excluir esta imagem e a foto original? Não dá para desfazer.",
+    "delete_failed": "Não foi possível excluir a imagem. Tente de novo.",
+    "change_color": "Trocar cor",
+    "put_on_model": "Vestir em um modelo"
+  },
+  "recolor": {
+    "source_title": "1. Foto da peça",
+    "source_hint": "Funciona melhor com fundo branco ou claro e liso: só nessas fotos a cor é calibrada.",
+    "source_from_result": "Do seu resultado",
+    "ghost_first": "Foto com fundo poluído? <link>Crie primeiro uma imagem de manequim invisível</link> e depois troque a cor.",
+    "colors_title": "2. Escolha até {max} cores",
+    "selected": "{count} de {max} escolhidas",
+    "swatch_label": "Foto de amostra (a mais precisa)",
+    "swatch_hint": "Um close do tecido ou de uma cartela de cores, com luz do dia.",
+    "swatch_add": "Enviar uma amostra",
+    "swatch_item": "Amostra {number}",
+    "custom_label": "Código hex",
+    "custom_picker": "Seletor de cor",
+    "custom_add": "Adicionar cor",
+    "presets_label": "Cores comuns",
+    "remove": "Remover {color}",
+    "keep_print": "Manter estampas, logos, botões e zíperes na cor original",
+    "generate": "Criar {count, plural, one {# cor} other {# cores}} · {cost, plural, one {# crédito} other {# créditos}}",
+    "note": "Troca de cor com IA: o resultado depende da luz da sua foto e da sua tela. Compare cada imagem com o produto real antes de anunciar.",
+    "not_calibrated": "A calibração de cor não foi aplicada (fundo poluído ou peça com várias cores). Confira esta cor com atenção.",
+    "bg_title": "Esta foto não tem fundo claro e liso",
+    "bg_body": "A cor só pode ser calibrada em fundo branco ou claro. Crie primeiro uma imagem de manequim invisível e troque a cor dela, ou continue sem calibração.",
+    "bg_ghost": "Criar antes um manequim invisível",
+    "bg_continue": "Continuar sem calibração",
+    "results_title": "Resultados",
+    "result_alt": "A peça em {color}",
+    "failed": "Esta cor falhou. O crédito foi devolvido.",
+    "my_images": "Todos os resultados também ficam em <link>Minhas imagens</link>.",
+    "errors": {
+      "no_source": "Envie primeiro uma foto da peça.",
+      "no_colors": "Escolha pelo menos uma cor.",
+      "custom_invalid": "Digite um código hex, por exemplo #B5885A.",
+      "sign_in": "Entre na sua conta para trocar cores. Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado."
+    },
+    "presets": {
+      "black": "Preto",
+      "white": "Branco",
+      "navy": "Azul-marinho",
+      "camel": "Caramelo",
+      "burgundy": "Vinho",
+      "forest": "Verde-floresta",
+      "sage": "Verde-sálvia",
+      "dusty_rose": "Rosa antigo",
+      "light_gray": "Cinza-claro",
+      "charcoal": "Grafite",
+      "cream": "Creme",
+      "sky": "Azul-céu"
+    },
+    "generate_empty": "Escolha uma cor primeiro",
+    "progress": "{done} de {total} prontas"
+  },
+  "onmodel": {
+    "source_title": "1. Sua peça",
+    "source_hint": "Funciona melhor com um resultado de manequim invisível ou flat lay. Fotos em manequim, cabide ou vestidas em uma pessoa também servem: a pessoa da foto é substituída.",
+    "source_from_result": "Do seu resultado",
+    "garment": {
+      "legend": "Que peça é?",
+      "auto": "Detecção automática",
+      "top": "Parte de cima",
+      "outerwear": "Jaqueta ou casaco",
+      "bottom": "Calça ou saia",
+      "dress": "Vestido ou macacão",
+      "set": "Conjunto (cima + baixo)",
+      "note": "Para um conjunto completo, deixe a detecção automática ou escolha Conjunto; para mostrar só uma peça, escolha essa peça. Roupa íntima, moda praia e pijamas não são aceitos."
+    },
+    "models_title": "2. Escolha até {max} modelos",
+    "selected": "{count} de {max} escolhidos",
+    "filter": {
+      "gender": "Gênero",
+      "age": "Idade",
+      "body": "Corpo",
+      "all": "Todos"
+    },
+    "gender": {
+      "female": "Mulheres",
+      "male": "Homens"
+    },
+    "age": {
+      "35": "30-49",
+      "55": "50+",
+      "kid": "Crianças",
+      "20s": "20-29"
+    },
+    "body": {
+      "standard": "Padrão",
+      "plus": "Plus size"
+    },
+    "who": {
+      "woman": "Mulher",
+      "man": "Homem",
+      "girl": "Menina",
+      "boy": "Menino"
+    },
+    "years": "{years} anos",
+    "framing": {
+      "legend": "Enquadramento",
+      "full": "Corpo inteiro",
+      "knee": "Até o joelho",
+      "note": "O enquadramento só define quanto do modelo aparece. As peças que ele veste vêm de Que peça é?"
+    },
+    "pose": {
+      "legend": "Pose",
+      "front": "De frente",
+      "angle": "De lado",
+      "walk": "Andando"
+    },
+    "background": {
+      "legend": "Fundo",
+      "lightgray": "Cinza-claro",
+      "white": "Branco"
+    },
+    "generate": "Criar {count, plural, one {# foto} other {# fotos}} · {cost, plural, one {# crédito} other {# créditos}}",
+    "generate_empty": "Escolha um modelo primeiro",
+    "progress": "{done} de {total} prontas",
+    "note": "Modelos gerados por IA, não pessoas reais. O caimento mostrado é ilustrativo: confira os detalhes da peça e informe medidas e caimento reais no anúncio.",
+    "results_title": "Resultados",
+    "result_alt": "{model} vestindo a peça",
+    "failed": "Esta foto falhou. O crédito foi devolvido.",
+    "my_images": "Todos os resultados também ficam em <link>Minhas imagens</link>.",
+    "errors": {
+      "no_source": "Envie primeiro uma foto da peça.",
+      "no_models": "Escolha pelo menos um modelo.",
+      "sign_in": "Entre na sua conta para criar fotos com modelo. Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado."
+    },
+    "kid_note": "Os modelos infantis são só para roupa infantil comum, com poses de catálogo neutras e discretas."
+  }
+}

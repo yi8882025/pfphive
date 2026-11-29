@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-08",
+  "build": "pnpm --config.verify-deps-before-run=false build",
+  "results": [
+    {
+      "locale": "en",
+      "path": "/acceptable-use-policy",
+      "status": 200,
+      "canonical": "https://www.ghostmannequintool.com/acceptable-use-policy",
+      "hreflang": 7,
+      "prohibitedItems": 6,
+      "footerVisible": true,
+      "termsLinkClicked": true,
+      "noindex": false,
+      "desktopAndMobileOverflow": false,
+      "finalStatus": {
+        "aup": 200,
+        "terms": 200,
+        "contact": 200
+      },
+      "contactEmail": "hello@ghostmannequintool.com",
+      "xRobotsNoindex": false
+    },
+    {
+      "locale": "es",
+      "path": "/es/acceptable-use-policy",
+      "status": 200,
+      "canonical": "https://www.ghostmannequintool.com/es/acceptable-use-policy",
+      "hreflang": 7,
+      "prohibitedItems": 6,
+      "footerVisible": true,
+      "termsLinkClicked": true,
+      "noindex": false,
+      "desktopAndMobileOverflow": false,
+      "finalStatus": {
+        "aup": 200,
+        "terms": 200,
+        "contact": 200
+      },
+      "contactEmail": "hello@ghostmannequintool.com",
+      "xRobotsNoindex": false
+    },
+    {
+      "locale": "ja",
+      "path": "/ja/acceptable-use-policy",
+      "status": 200,
+      "canonical": "https://www.ghostmannequintool.com/ja/acceptable-use-policy",
+      "hreflang": 7,
+      "prohibitedItems": 6,
+      "footerVisible": true,
+      "termsLinkClicked": true,
+      "noindex": false,
+      "desktopAndMobileOverflow": false,
+      "finalStatus": {
+        "aup": 200,
+        "terms": 200,
+        "contact": 200
+      },
+      "contactEmail": "hello@ghostmannequintool.com",
+      "xRobotsNoindex": false
+    },
+    {
+      "locale": "pt",
+      "path": "/pt/acceptable-use-policy",
+      "status": 200,
+      "canonical": "https://www.ghostmannequintool.com/pt/acceptable-use-policy",
+      "hreflang": 7,
+      "prohibitedItems": 6,
+      "footerVisible": true,
+      "termsLinkClicked": true,
+      "noindex": false,
+      "desktopAndMobileOverflow": false,
+      "finalStatus": {
+        "aup": 200,
+        "terms": 200,
+        "contact": 200
+      },
+      "contactEmail": "hello@ghostmannequintool.com",
+      "xRobotsNoindex": false
+    },
+    {
+      "locale": "vi",
+      "path": "/vi/acceptable-use-policy",
+      "status": 200,
+      "canonical": "https://www.ghostmannequintool.com/vi/acceptable-use-policy",
+      "hreflang": 7,
+      "prohibitedItems": 6,
+      "footerVisible": true,
+      "termsLinkClicked": true,
+      "noindex": false,
+      "desktopAndMobileOverflow": false,
+      "finalStatus": {
+        "aup": 200,
+        "terms": 200,
+        "contact": 200
+      },
+      "contactEmail": "hello@ghostmannequintool.com",
+      "xRobotsNoindex": false
+    },
+    {
+      "locale": "zh",
+      "path": "/zh/acceptable-use-policy",
+      "status": 200,
+      "canonical": "https://www.ghostmannequintool.com/zh/acceptable-use-policy",
+      "hreflang": 7,
+      "prohibitedItems": 6,
+      "footerVisible": true,
+      "termsLinkClicked": true,
+      "noindex": false,
+      "desktopAndMobileOverflow": false,
+      "finalStatus": {
+        "aup": 200,
+        "terms": 200,
+        "contact": 200
+      },
+      "contactEmail": "hello@ghostmannequintool.com",
+      "xRobotsNoindex": false
+    }
+  ],
+  "sitemapLocales": 6,
+  "pageErrors": []
+}

@@ -1,0 +1,53 @@
+{
+  "transport": "controlled; no real login/payment/storage",
+  "report": [
+    {
+      "name": "desktop",
+      "paid": false,
+      "preview": true,
+      "downloadPermission": true,
+      "starterPurchase": true,
+      "errors": []
+    },
+    {
+      "name": "desktop",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "starterPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "paid": false,
+      "preview": true,
+      "downloadPermission": true,
+      "starterPurchase": true,
+      "errors": []
+    },
+    {
+      "name": "android",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "starterPurchase": false,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "paid": false,
+      "preview": true,
+      "downloadPermission": true,
+      "starterPurchase": true,
+      "errors": []
+    },
+    {
+      "name": "ios",
+      "paid": true,
+      "preview": true,
+      "downloadPermission": true,
+      "starterPurchase": false,
+      "errors": []
+    }
+  ]
+}

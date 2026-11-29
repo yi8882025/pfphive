@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "title": "Xóa móc treo ảnh quần áo: ma-nơ-canh vô hình hoặc trải phẳng",
+    "description": "Biến ảnh quần áo trên móc treo thành ảnh ma-nơ-canh vô hình hoặc ảnh trải phẳng bằng AI. Kiểm tra cổ áo, họa tiết và dáng đồ trước khi đăng bán."
+  },
+  "anchor": "Xóa móc treo khỏi ảnh quần áo",
+  "breadcrumb": "Xóa móc treo",
+  "h1": "Xóa móc treo, tạo ảnh ma-nơ-canh vô hình hoặc ảnh quần áo trải phẳng",
+  "subtitle": "Tận dụng ảnh chụp quần áo trên móc treo để làm ảnh sản phẩm. Công cụ trên trang này tạo dáng ma-nơ-canh vô hình; nếu muốn ảnh nhìn từ trên xuống, hãy chuyển sang công cụ tạo ảnh trải phẳng. Tải ảnh chụp trọn món đồ và kiểm tra cổ áo, họa tiết, dáng đồ sau khi tạo.",
+  "generate_label": "Xóa móc treo",
+  "sections": [
+    {
+      "title": "Tận dụng ảnh quần áo đã chụp",
+      "paragraphs": [
+        "Chụp trên móc treo giúp shop chuẩn bị ảnh sản phẩm nhanh, nhưng móc, góc nhọn ở vai và bóng trên tường dễ gây rối mắt. Bạn có thể dùng chính ảnh đó để tạo dáng ma-nơ-canh vô hình trên trang này, hoặc chuyển sang công cụ ảnh trải phẳng để trình bày món đồ như được đặt trên mặt phẳng.",
+        "Kết quả không chỉ xóa một vật thể: AI tạo thêm dáng mặc và thể tích cho trang phục. Ảnh không chứng minh kích thước hay độ vừa vặn khi mặc thật. Hãy cung cấp số đo và ảnh thật khi cần."
+      ]
+    },
+    {
+      "title": "Xử lý hàng loạt ảnh quần áo trên móc treo",
+      "paragraphs": [
+        "Đã chụp một bộ ảnh áo sơ mi, váy hoặc áo khoác trên móc treo? Bạn có thể xử lý tối đa 10 ảnh mỗi loạt với cùng một bộ thiết lập."
+      ],
+      "steps": [
+        {
+          "title": "Thử một nhóm nhỏ trước",
+          "body": "Chọn vài sản phẩm đại diện với màu sắc, chất liệu và kiểu cổ khác nhau. So sánh kết quả với ảnh gốc và trang phục thật trước khi xử lý phần còn lại."
+        },
+        {
+          "title": "Thiết lập loạt ảnh",
+          "body": "Đăng nhập và chọn Xử lý hàng loạt. Tải lên tối đa 10 ảnh, mỗi ảnh chụp một sản phẩm. Chọn Móc treo, rồi đặt góc nhìn, nền, tỷ lệ khung hình và khoảng trống cho cả loạt. Dùng lại thiết lập cho các loạt sau và kiểm tra từng ảnh vì kết quả AI vẫn có thể khác nhau."
+        },
+        {
+          "title": "Kiểm tra trước khi tải xuống",
+          "body": "Đối chiếu cổ, vai, tay áo, màu, họa tiết và các chi tiết cài với trang phục gốc. Tải từng ảnh hoặc tải cùng lúc bằng Tải ảnh đã hoàn tất. Kiểm tra mỗi kết quả thuộc sản phẩm nào trước khi đưa lên cửa hàng."
+        },
+        {
+          "title": "Tiếp tục với loạt kế tiếp",
+          "body": "Với 200 ảnh, chia thành 20 loạt, mỗi loạt 10 ảnh; các lần tạo thêm được tính riêng. Sản phẩm cần ảnh tham chiếu bên trong cổ áo hoặc góc khác phải dùng Xử lý từng món."
+        }
+      ],
+      "columns": 2
+    },
+    {
+      "title": "Cách tính tín dụng khi xử lý hàng loạt",
+      "paragraphs": [
+        "Đăng nhập bằng email hoặc Google. Tài khoản mới nhận [[trialCredits]] tín dụng dùng thử để tạo [[trialImages]] ảnh Standard và xem bản có dấu chìm. Trả [[unlockPrice]] để mở khóa chính ảnh đã tạo đó, hoặc mua gói tín dụng trả một lần để tạo thêm và mở khóa ảnh dùng thử. Khoản [[unlockPrice]] không thêm tín dụng tạo ảnh; cả hai lựa chọn đều không phải gói tự gia hạn.",
+        "Chế độ Tiêu chuẩn dùng [[standardCredits]] tín dụng cho mỗi ảnh được tạo. Tổng tín dụng của lô được hiển thị trước khi bắt đầu.",
+        "Tạo mỗi ảnh một lần cho 200 ảnh dùng 400 tín dụng. Mỗi phiên bản bổ sung dùng thêm [[standardCredits]] tín dụng. Tác vụ thất bại được hoàn tín dụng; muốn đổi ảnh đã hoàn tất thì cần tạo phiên bản mới.",
+        "Ảnh tham chiếu không dùng thêm tín dụng. Hãy thêm chúng trong Xử lý từng món."
+      ],
+      "items": [
+        {
+          "title": "Lô 10 ảnh",
+          "body": "20 tín dụng cho 10 lần tạo ở chế độ Tiêu chuẩn."
+        },
+        {
+          "title": "Danh mục 200 ảnh",
+          "body": "400 tín dụng cho 20 lô, mỗi lô 10 ảnh và mỗi ảnh tạo một lần."
+        }
+      ],
+      "links": [
+        {
+          "title": "Xem gói tín dụng trả một lần",
+          "href": "/pricing"
+        }
+      ],
+      "columns": 2,
+      "id": "task-cost"
+    },
+    {
+      "title": "Chụp rõ cổ áo và toàn bộ sản phẩm",
+      "paragraphs": [
+        "Cài nút, kéo khóa, để tay áo tách khỏi thân và chụp chính diện dưới ánh sáng dịu. Chụp trọn từ cổ đến gấu, dùng móc vừa với vai áo và giữ nền đơn giản.",
+        "Nếu cần giữ nhãn cổ thật, dùng Xử lý từng món để thêm ảnh bên trong cổ áo. Có thể thêm một ảnh khác góc của cùng sản phẩm. Ảnh tham chiếu không dùng thêm tín dụng; chữ nhỏ vẫn có thể thay đổi."
+      ]
+    },
+    {
+      "title": "Kiểm tra trước khi đăng bán",
+      "paragraphs": [
+        "Công cụ tạo ảnh trên nền trắng hoặc xám nhạt, không có nền trong suốt. Chọn cùng tỷ lệ và khoảng trống cho bộ ảnh. Với góc 45°, AI vẽ bù phần không xuất hiện trong ảnh gốc; cần đối chiếu đường may và kết cấu với áo thật.",
+        "Phóng to cổ, nhãn, nút, khóa kéo và họa tiết. Kiểm tra móc đã được xóa và không xuất hiện chi tiết lạ. Nếp gấp sâu và vết hằn có thể vẫn còn. Nếu muốn trình bày sản phẩm nhìn từ trên xuống, công cụ trải phẳng cũng nhận ảnh trên móc treo."
+      ]
+    },
+    {
+      "title": "Chuẩn bị ảnh cho Shopee, TikTok Shop và cửa hàng online",
+      "paragraphs": [
+        "Dùng ảnh quần áo trên móc treo, chọn Móc treo, Mặt trước và nền Trắng. Giữ cùng tỷ lệ và khoảng trống cho bộ ảnh. Bạn tải kết quả xuống, kiểm tra rồi tự đăng lên cửa hàng; công cụ không tự đăng sản phẩm lên sàn.",
+        "Đối chiếu cổ, vai, khóa kéo, túi, nút và chất liệu với hàng thật. AI có thể thay đổi chi tiết hoặc vẽ bù phần bị che. Giữ ảnh thật của nhãn, số đo, tình trạng và khuyết điểm, đồng thời kiểm tra quy định hiện hành của nơi đăng bán."
+      ],
+      "links": [
+        {
+          "title": "Ảnh cho TikTok Shop",
+          "href": "/anh-san-pham-tiktok-shop"
+        },
+        {
+          "title": "Ảnh quần áo bán hàng online",
+          "href": "/chup-anh-quan-ao-ban-hang-online"
+        }
+      ]
+    },
+    {
+      "title": "Ảnh có khối hay ảnh trải phẳng?",
+      "paragraphs": [
+        "Công cụ trên trang này xóa móc treo và tạo dáng ma-nơ-canh vô hình có khối. Nếu cần ảnh trải phẳng nhìn từ trên xuống, mở công cụ trải phẳng đã chọn sẵn Móc treo. Cả hai dùng chung tài khoản và số dư tín dụng. AI vẽ lại sản phẩm, không giữ nguyên từng điểm ảnh như chỉnh sửa thủ công cục bộ."
+      ],
+      "links": [
+        {
+          "title": "Tạo ảnh trải phẳng",
+          "href": "/flat-lay?inputType=hanger#garment-upload"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi về xóa móc treo",
+    "items": [
+      {
+        "question": "Dùng ảnh móc treo bằng gỗ, nhựa hoặc kim loại được không?",
+        "answer": "Được. Điều quan trọng hơn là trang phục rõ nét, lọt hết khung hình và không bị vật khác che."
+      },
+      {
+        "question": "Công cụ có xóa nếp nhăn không?",
+        "answer": "Một số nếp nhẹ có thể được làm đều, nhưng đây không phải công cụ là quần áo. Nếp gấp sâu vẫn có thể còn; nên làm phẳng trang phục trước khi chụp."
+      },
+      {
+        "question": "Quần hoặc váy treo bằng kẹp thì sao?",
+        "answer": "Có thể dùng ảnh treo bằng kẹp, nhưng vết hằn ở cạp có thể còn. Ảnh trải phẳng có thể phù hợp hơn nếu bạn muốn nhìn sản phẩm từ trên xuống."
+      },
+      {
+        "question": "Có thể xóa móc treo trong 200 ảnh quần áo không?",
+        "answer": "Có, bằng cách chia thành các loạt tối đa 10 ảnh. Với 200 ảnh, cần 20 loạt trước các lần tạo thêm. Mỗi loạt dùng chung thiết lập. Hãy kiểm tra một nhóm nhỏ trước."
+      },
+      {
+        "question": "Xóa nền có đủ để xóa móc treo không?",
+        "answer": "Không phải lúc nào cũng đủ. Móc treo có thể còn trong cổ áo hoặc chồng lên trang phục sau khi xóa nền. Công cụ này xóa móc treo và tạo dáng ma-nơ-canh vô hình, bao gồm vẽ bù phần cổ bị che."
+      },
+      {
+        "question": "Cổ áo, logo và chất liệu có giữ nguyên hoàn toàn không?",
+        "answer": "AI có thể thay đổi chữ nhỏ, màu, họa tiết, đường may và dáng áo. So sánh mỗi kết quả với sản phẩm thật. Ảnh rõ hơn hoặc ảnh tham chiếu có thể giúp ích nhưng không bảo đảm khớp hoàn toàn."
+      },
+      {
+        "question": "Có thể thêm ảnh nhãn cổ áo thật không?",
+        "answer": "Có. Dùng Xử lý từng món để thêm ảnh bên trong cổ áo và tùy chọn một góc khác của cùng sản phẩm. Các ảnh tham chiếu không dùng thêm tín dụng. Chữ nhỏ vẫn có thể thay đổi nên cần kiểm tra kết quả."
+      },
+      {
+        "question": "Có thể chỉ xóa móc treo mà không đổi dáng áo không?",
+        "answer": "Công cụ tạo ảnh ma-nơ-canh vô hình nên có thể làm tròn vai và thay đổi dáng áo. Nếu cần giữ chính xác đường nét ban đầu, hãy chỉnh sửa thủ công cục bộ."
+      },
+      {
+        "question": "Nếu tác vụ tạo ảnh thất bại thì sao?",
+        "answer": "Tín dụng của tác vụ được xác nhận thất bại sẽ được hoàn lại. Nếu ảnh đã hoàn tất nhưng bạn muốn phiên bản khác, tạo lại vẫn dùng tín dụng. Khi trạng thái chưa xác định, hãy xem Ảnh của tôi để kiểm tra kết quả và hoàn tín dụng trước khi gửi lại."
+      },
+      {
+        "question": "Có thể dùng ảnh cho Shopee, TikTok Shop hoặc shop online không?",
+        "answer": "Hãy so ảnh với sản phẩm thật và kiểm tra quy định hiện hành của kênh đăng bán. Giữ ảnh thật của nhãn, số đo, tình trạng và khuyết điểm bên cạnh ảnh đã chỉnh. Công cụ không bảo đảm tin đăng được duyệt."
+      }
+    ]
+  },
+  "related_title": "Các cách khác để chuẩn bị ảnh sản phẩm",
+  "task_navigation": {
+    "label": "Chuẩn bị ảnh sản phẩm",
+    "links": [
+      {
+        "title": "Xem trước và sau",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Dùng thử và chi phí",
+        "href": "#task-cost"
+      },
+      {
+        "title": "Tạo ảnh trải phẳng",
+        "href": "/flat-lay?inputType=hanger#garment-upload"
+      }
+    ]
+  }
+}

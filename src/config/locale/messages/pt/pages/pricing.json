@@ -1,0 +1,334 @@
+{
+  "prices_updated": "Última atualização dos preços: {date}",
+  "metadata": {
+    "title": "Preços de fotos de roupas com IA – Sem assinatura",
+    "description": "Fotos de produtos de roupas com IA, sem assinatura e com pagamento por geração. Pacotes a partir de $2.99 por 10 gerações Standard e orçamento para 200 fotos."
+  },
+  "h1": "Preços para manequim invisível, flat lay e modelos de IA",
+  "subtitle": "Comece com [[pack1Images]] gerações Standard por [[pack1Price]]. Pacotes de pagamento único para alguns anúncios ou sua próxima coleção, sem renovação automática.",
+  "page": {
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "items": [
+          {
+            "title": "Uma imagem",
+            "description": "Desbloqueie esta imagem existente sem marca d’água. Não inclui novas gerações.",
+            "interval": "one-time",
+            "amount": 50,
+            "currency": "USD",
+            "price": "[[unlockPrice]]",
+            "is_featured": false,
+            "features": [
+              "Desbloqueie esta imagem existente sem marca d’água. Não inclui novas gerações."
+            ],
+            "button": {
+              "title": "Desbloquear 1 imagem"
+            },
+            "product_id": "single-image",
+            "product_name": "Unlock 1 existing Standard image (no generation credits)",
+            "credits": 0,
+            "valid_days": 0,
+            "group": "image-unlock",
+            "payment_providers": ["paypal"]
+          },
+          {
+            "title": "Inicial",
+            "description": "Para testar com alguns produtos.",
+            "interval": "one-time",
+            "amount": 299,
+            "currency": "USD",
+            "price": "[[pack1Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack1Images]] gerações Standard",
+              "Válido por [[pack1Days]] dias",
+              "Manequim invisível e flat lay"
+            ],
+            "button": {
+              "title": "Comprar [[pack1Images]] gerações"
+            },
+            "product_id": "credits-20",
+            "product_name": "[[pack1Images]] imagens Standard ([[pack1Credits]] créditos)",
+            "credits": 20,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Loja",
+            "description": "Para uma coleção nova ou uma loja pequena.",
+            "interval": "one-time",
+            "amount": 699,
+            "currency": "USD",
+            "price": "[[pack2Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack2Images]] gerações Standard",
+              "Válido por [[pack2Days]] dias",
+              "Manequim invisível e flat lay"
+            ],
+            "button": {
+              "title": "Comprar [[pack2Images]] gerações"
+            },
+            "product_id": "credits-60",
+            "product_name": "[[pack2Images]] imagens Standard ([[pack2Credits]] créditos)",
+            "credits": 80,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Catálogo",
+            "description": "Para catálogos grandes e lançamentos frequentes.",
+            "interval": "one-time",
+            "amount": 1499,
+            "currency": "USD",
+            "price": "[[pack3Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack3Images]] gerações Standard",
+              "Válido por [[pack3Days]] dias",
+              "Manequim invisível e flat lay"
+            ],
+            "button": {
+              "title": "Comprar [[pack3Images]] gerações"
+            },
+            "product_id": "credits-150",
+            "product_name": "[[pack3Images]] imagens Standard ([[pack3Credits]] créditos)",
+            "credits": 300,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Estúdio",
+            "description": "Para lançamentos frequentes e catálogos em crescimento.",
+            "interval": "one-time",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "",
+            "is_featured": true,
+            "features": [
+              "[[pack4Images]] gerações Standard",
+              "Válido por [[pack4Days]] dias",
+              "Manequim invisível e flat lay"
+            ],
+            "button": {
+              "title": "Comprar [[pack4Images]] gerações"
+            },
+            "product_id": "credits-900",
+            "product_name": "[[pack4Images]] Standard images ([[pack4Credits]] credits)",
+            "credits": 900,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "Recomendado para volume"
+          },
+          {
+            "title": "Empresa",
+            "description": "Para lojas de alto volume e atualização de todo o catálogo.",
+            "interval": "one-time",
+            "amount": 9999,
+            "currency": "USD",
+            "price": "[[pack5Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack5Images]] gerações Standard",
+              "Válido por [[pack5Days]] dias",
+              "Manequim invisível e flat lay"
+            ],
+            "button": {
+              "title": "Comprar [[pack5Images]] gerações"
+            },
+            "product_id": "credits-2400",
+            "product_name": "[[pack5Images]] Standard images ([[pack5Credits]] credits)",
+            "credits": 2400,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "Menor preço por imagem"
+          },
+          {
+            "title": "Starter",
+            "description": "Para poucos lançamentos por mês.",
+            "interval": "month",
+            "amount": 999,
+            "currency": "USD",
+            "price": "$9.99",
+            "unit": "/mês",
+            "is_featured": false,
+            "features": [
+              "Até 60 imagens Básicas OU 30 Padrão",
+              "Manequim invisível e fotos em flat lay",
+              "Créditos expiram no fim de cada período pago",
+              "Básico: 1 crédito · Padrão: [[standardCredits]] créditos"
+            ],
+            "button": {
+              "title": "Assinar"
+            },
+            "product_id": "starter-monthly",
+            "product_name": "Starter Monthly",
+            "plan_name": "Starter",
+            "credits": 60,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          },
+          {
+            "title": "Store",
+            "description": "Para lojas com novidades frequentes.",
+            "interval": "month",
+            "amount": 1999,
+            "currency": "USD",
+            "price": "$19.99",
+            "unit": "/mês",
+            "is_featured": true,
+            "features": [
+              "Até 160 imagens Básicas OU 80 Padrão",
+              "Manequim invisível e fotos em flat lay",
+              "Créditos expiram no fim de cada período pago",
+              "Básico: 1 crédito · Padrão: [[standardCredits]] créditos"
+            ],
+            "button": {
+              "title": "Assinar"
+            },
+            "product_id": "store-monthly",
+            "product_name": "Store Monthly",
+            "plan_name": "Store",
+            "credits": 160,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"],
+            "label": "Recomendado"
+          },
+          {
+            "title": "Catalog",
+            "description": "Para um catálogo com alta atividade.",
+            "interval": "month",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "/mês",
+            "is_featured": false,
+            "features": [
+              "Até 400 imagens Básicas OU 200 Padrão",
+              "Manequim invisível e fotos em flat lay",
+              "Créditos expiram no fim de cada período pago",
+              "Básico: 1 crédito · Padrão: [[standardCredits]] créditos"
+            ],
+            "button": {
+              "title": "Assinar"
+            },
+            "product_id": "catalog-monthly",
+            "product_name": "Catalog Monthly",
+            "plan_name": "Catalog",
+            "credits": 400,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          }
+        ]
+      }
+    }
+  },
+  "credits": {
+    "title": "Nota de cobrança",
+    "paragraphs": [
+      "A conta registra créditos: uma geração Standard usa [[standardCredits]] créditos. Cada nova versão usa mais [[standardCredits]]; falhas devolvem toda a cobrança. Cada pacote vence [[pack1Days]] dias após a compra. Novas contas usam primeiro o teste; as regras das contas existentes não mudam."
+    ]
+  },
+  "trial": {
+    "title": "Teste sua própria peça",
+    "paragraphs": [
+      "Entre com e-mail ou Google. Após verificar o e-mail (Google conta como verificado), novas contas podem testar 1 geração Standard com marca d’água. Desbloqueie essa imagem por [[unlockPrice]] via PayPal; isso não adiciona gerações.",
+      "Um pacote adiciona gerações e desbloqueia a imagem de teste, com prévias sem marca d’água e downloads com lado curto de 2048 px."
+    ],
+    "trial_fallback": "Entre com e-mail ou Google. Após verificar o e-mail (Google conta como verificado), novas contas podem testar 1 geração Standard com marca d’água. Desbloqueie essa imagem por [[unlockPrice]] via PayPal; isso não adiciona gerações."
+  },
+  "refunds": {
+    "title": "Imagens com falha e reembolsos",
+    "paragraphs": [
+      "Se uma imagem falhar ou não puder ser processada, a geração volta para o seu saldo automaticamente. Você não precisa pedir.",
+      "Se a imagem ficou pronta mas não dá para usar, por exemplo porque a estampa mudou ou ainda aparece parte do manequim, fale com a gente mandando a imagem e vamos analisar. Não devolvemos gerações de imagens que você baixou e manteve."
+    ]
+  },
+  "payment": {
+    "title": "Pagamento",
+    "paragraphs": [
+      "Escolha uma forma de pagamento disponível no checkout. Os pacotes são compras únicas sem renovação automática.",
+      "Preços em dólares americanos, antes dos impostos aplicáveis. Impostos e total final são exibidos no checkout. As gerações são adicionadas após a confirmação do pagamento."
+    ]
+  },
+  "faq": {
+    "title": "Perguntas frequentes sobre preços",
+    "items": [
+      {
+        "question": "O que posso experimentar antes de comprar?",
+        "answer": "Entre com e-mail ou Google. As novas contas podem gerar 1 imagem Standard de teste e ver a prévia com marca d’água antes de decidir comprar."
+      },
+      {
+        "question": "Por que a prévia de teste tem marca d’água?",
+        "answer": "O teste permite avaliar o resultado. A compra de uma imagem desbloqueia essa imagem sem marca d’água; um pacote desbloqueia a imagem de teste e acrescenta gerações."
+      },
+      {
+        "question": "Posso baixar a imagem de teste original depois de pagar?",
+        "answer": "Sim. Após a confirmação do pagamento, abra a mesma imagem em Minhas imagens e baixe o original sem marca d’água. Não precisa gerar novamente."
+      },
+      {
+        "question": "Qual é a diferença entre uma imagem e um pacote?",
+        "answer": "A compra individual desbloqueia uma imagem existente sem novas gerações. Os pacotes oferecem 10, 40, 150, 450 ou 1.200 gerações Standard e desbloqueiam sua imagem de teste."
+      },
+      {
+        "question": "Essas compras renovam automaticamente?",
+        "answer": "Não. O desbloqueio individual e os pacotes exibidos são compras únicas, sem assinatura nem renovação automática."
+      },
+      {
+        "question": "Quando as gerações compradas vencem?",
+        "answer": "Cada pacote vale por [[pack1Days]] dias após a compra. Comprar outro soma saldo sem estender a validade das compras anteriores. Consulte o vencimento do teste na conta."
+      },
+      {
+        "question": "Refazer uma imagem consome outra geração?",
+        "answer": "Sim. Criar outra versão de um resultado concluído consome outra geração. Uma geração marcada como falha é devolvida automaticamente ao saldo."
+      },
+      {
+        "question": "Quantas fotos cabem em cada lote?",
+        "answer": "Até 10 fotos com os mesmos ajustes. Para 200 fotos, são 20 lotes antes de novas versões. Use o processamento individual para fotos de referência adicionais."
+      },
+      {
+        "question": "O que comprar para 200 fotos de roupas?",
+        "answer": "Recomendamos um pacote Catalog (150 gerações), um Store (40) e um Starter (10), comprados separadamente na mesma conta: 200 gerações Standard por {budget200Price} no total antes dos impostos. São 20 lotes de 10; reserve orçamento adicional para novas versões."
+      },
+      {
+        "question": "Onde vejo pagamentos e recibos?",
+        "answer": "Abra Pagamentos na conta para ver compras e links de fatura disponíveis. Se a confirmação demorar, consulte novamente o resultado antes de criar outro pedido."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Comparar pacotes",
+    "pack": "Pacote",
+    "standard": "gerações Standard",
+    "modes": "Modos",
+    "validity": "Validade",
+    "scenario": "Ideal para",
+    "expiry": "{days} dias",
+    "both": "Standard",
+    "starter": "Fotos cotidianas",
+    "store": "Novas coleções",
+    "catalog": "Catálogos grandes"
+  },
+  "value": {
+    "saving": "Economize cerca de {percent}% por geração em relação ao pacote de [[pack3Price]]",
+    "same": "Todos os pacotes usam a mesma qualidade Standard. Pacotes maiores reduzem o preço por geração."
+  },
+  "budget": {
+    "title": "Orçamento para suas fotos de roupas",
+    "photos": "Fotos para gerar uma vez",
+    "purchase": "Compra recomendada",
+    "total": "Total (USD, antes de impostos)",
+    "included": "Gerações incluídas",
+    "note": "O orçamento cobre uma geração Standard por foto. Novas versões contam novamente; não há garantia de fotos aprovadas para anúncio. Compre cada pacote separadamente na mesma conta: os saldos se somam e cada compra mantém seu vencimento."
+  },
+  "generation_note": "Cada nova versão usa uma geração. Gerações com falha voltam automaticamente ao saldo."
+}

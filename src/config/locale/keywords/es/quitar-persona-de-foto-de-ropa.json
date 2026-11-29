@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "title": "Quitar a la persona de una foto de ropa: de modelo a flat lay",
+    "description": "Convierte una foto de alguien con la prenda puesta en un flat lay limpio. La IA quita a la persona, conserva la prenda y la extiende sobre un fondo liso."
+  },
+  "anchor": "Quitar a la persona de una foto de ropa",
+  "breadcrumb": "Quitar persona",
+  "h1": "Quita a la persona de tu foto de ropa",
+  "subtitle": "¿Tienes la foto de la prenda puesta, un selfie en el espejo o una foto de modelo, pero necesitas una foto de producto? Súbela y la IA quita a la persona, deja solo la prenda y la extiende sobre blanco, gris claro, madera clara o lino.",
+  "generate_label": "Quitar a la persona",
+  "sections": [
+    {
+      "title": "Cuándo es la foto que tienes",
+      "paragraphs": [
+        "Quien vende ropa de segunda mano se hace la foto probándose la prenda. Las marcas pequeñas reciben las fotos de una amiga que hizo de modelo. Algunos proveedores solo mandan fotos con modelo. En todos estos casos la prenda está en la foto, pero un marketplace o una colección ordenada la necesitan sola.",
+        "Recortar a una persona a mano deja brazos en las sisas, cuello y pelo en el escote. Aquí la IA quita a la persona por completo y vuelve a dibujar la prenda extendida y vista desde arriba, así que parece un flat lay de verdad y no un recorte."
+      ]
+    },
+    {
+      "title": "Qué fotos con la prenda puesta funcionan",
+      "items": [
+        {
+          "title": "Funcionan bien",
+          "body": "De frente, de pie, con los brazos relajados a los lados y la prenda entera a la vista, del cuello al bajo."
+        },
+        {
+          "title": "Más difíciles",
+          "body": "Brazos cruzados, manos en los bolsillos, el asa de un bolso o el pelo largo encima. La IA tiene que imaginar lo que hay debajo y puede no coincidir."
+        },
+        {
+          "title": "Mejor evitar",
+          "body": "Poses de lado o de espalda, sentada, varias personas en la foto o prendas cortadas por el borde."
+        }
+      ]
+    },
+    {
+      "title": "Cómo funciona",
+      "steps": [
+        {
+          "title": "Sube la foto",
+          "body": "Elige Puesta en «¿Qué muestra tu foto?». JPG, PNG o WEBP, de al menos 800 px en el lado corto."
+        },
+        {
+          "title": "Elige el estilo",
+          "body": "Fondo, proporción, margen y si quieres una sombra suave bajo la prenda."
+        },
+        {
+          "title": "Revisa y descarga",
+          "body": "Compara el resultado con la prenda. La persona no aparece en el resultado y la descarga mide 2048 px en el lado corto."
+        }
+      ]
+    },
+    {
+      "title": "Qué revisar antes de publicar",
+      "items": [
+        {
+          "title": "Lo que estaba tapado",
+          "body": "Todo lo que cubrían los brazos, el pelo o un bolso lo dibuja la IA: suelen ser los costados, el interior de las mangas y la parte de atrás del cuello. Compara esas zonas con la prenda."
+        },
+        {
+          "title": "Talla y caída",
+          "body": "Un flat lay muestra la forma de la prenda, no cómo sienta. Añade medidas tomadas de la prenda real, como el ancho de axila a axila y el largo."
+        },
+        {
+          "title": "Etiquetas",
+          "body": "Puede aparecer una etiqueta en el cuello que no estaba en tu foto. Quita todo lo que tu prenda no tenga antes de publicar."
+        },
+        {
+          "title": "Fotos de otras personas",
+          "body": "Usa solo fotos tuyas o con permiso. Quitar a la persona no cambia de quién es la foto."
+        }
+      ]
+    },
+    {
+      "title": "Privacidad y honestidad",
+      "paragraphs": [
+        "Sube solo fotos de personas que hayan dado su permiso y nunca fotos de menores. Tus fotos son privadas y se borran automáticamente a los 30 días.",
+        "Como la prenda se vuelve a dibujar extendida, lo que tapaba la pose lo genera la IA. Compara el resultado con la prenda real antes de publicarla, sobre todo las mangas y la espalda."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Aparecerá la cara o el cuerpo de la persona?",
+        "answer": "No. El resultado solo contiene la prenda. La foto original queda privada en tu cuenta hasta que se borra."
+      },
+      {
+        "question": "¿Puedo sacar un maniquí invisible de una foto con la prenda puesta?",
+        "answer": "Sí. Abre el generador de maniquí invisible y elige «Puesta» para una vista con volumen sin la persona. Para una vista desde arriba, usa flat lay. La IA genera las zonas ocultas: compara el resultado con la prenda real, ya que no mide cómo queda puesta."
+      },
+      {
+        "question": "¿Sirve un selfie en el espejo?",
+        "answer": "Muchas veces sí, si el móvil no tapa la prenda y sale entera. Una foto hecha por otra persona, de frente, funciona mejor."
+      },
+      {
+        "question": "¿Puedo dejar a la modelo y cambiar solo el fondo?",
+        "answer": "No. Esta herramienta siempre quita a la persona y crea un flat lay."
+      }
+    ]
+  },
+  "related_title": "Más formas de usarlo",
+  "workflow_note": "Elige la foto y después inicia sesión con tu correo electrónico o Google para crear una vista previa Standard con marca de agua. Una cuenta nueva en este sitio incluye [[trialCredits]] créditos de prueba; cada imagen nueva usa [[standardCredits]]. Desbloquear esa vista previa cuesta [[unlockPrice]] y no añade generaciones."
+}

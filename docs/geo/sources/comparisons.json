@@ -1,0 +1,105 @@
+[
+  {
+    "id": "photoroom-pricing",
+    "url": "https://www.photoroom.com/pricing",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Subscription tiers, AI credits and billing periods"
+  },
+  {
+    "id": "photoroom-ghost",
+    "url": "https://help.photoroom.com/en/articles/12353253-how-to-use-ghost-mannequin",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Source image settings; credit requirement; Batch and Shopify entry points"
+  },
+  {
+    "id": "photoroom-batch",
+    "url": "https://help.photoroom.com/en/articles/16001503-use-ai-tools-to-generate-images-in-batch-web-app",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Select images and generate with Ghost Mannequin inside Batch; old tier-specific limits removed from our copy"
+  },
+  {
+    "id": "photoroom-privacy",
+    "url": "https://www.photoroom.com/legal/privacy",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Uploaded-image model improvement with account opt-out; API exception"
+  },
+  {
+    "id": "claid-pricing",
+    "url": "https://claid.ai/pricing",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Monthly/yearly web billing and different operation credit costs; exact monetary prices not repeated"
+  },
+  {
+    "id": "claid-api-pricing",
+    "url": "https://claid.ai/api-pricing",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Separate API billing"
+  },
+  {
+    "id": "claid-fashion",
+    "url": "https://claid.ai/fashion",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Garment inputs to on-model photos, lifestyle content and video; not proof of ghost output"
+  },
+  {
+    "id": "claid-api",
+    "url": "https://claid.ai/apis/",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "API chaining, batch jobs and asynchronous workflows"
+  },
+  {
+    "id": "claid-privacy",
+    "url": "https://claid.ai/privacy-policy/",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Published policy linked; no specific image retention or training promise inferred"
+  },
+  {
+    "id": "claid-terms",
+    "url": "https://claid.ai/terms",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Deletion uses reasonable efforts; cached references may remain"
+  },
+  {
+    "id": "path-service",
+    "url": "https://pathedits.com/pages/ghost-mannequin",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Human ghost mannequin editing; per-image pricing from USD 0.89; volume workflows"
+  },
+  {
+    "id": "path-privacy",
+    "url": "https://pathedits.com/pages/privacy-policy",
+    "retrieved_at": "2026-11-06",
+    "type": "official",
+    "method": "public web retrieval",
+    "verified_fact": "Policy linked; no specific image retention guarantee asserted"
+  },
+  {
+    "id": "claid-credit-help-unavailable",
+    "url": "https://help.claid.ai/en/article/how-claid-credits-work-1h2ln7g/",
+    "retrieved_at": "2026-11-06",
+    "status": "404 on direct retrieval; search had stale indexed extract",
+    "used": false
+  }
+]

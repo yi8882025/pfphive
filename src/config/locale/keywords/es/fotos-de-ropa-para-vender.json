@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "title": "Fotos de ropa para vender en Vinted, Wallapop e Instagram",
+    "description": "Convierte fotos de ropa en percha, en maniquí o puesta en fotos flat lay ordenadas para vender en Vinted, Wallapop, Mercado Libre o Instagram."
+  },
+  "anchor": "Fotos de ropa para vender online",
+  "breadcrumb": "Fotos para vender",
+  "h1": "Fotos de ropa para vender online",
+  "subtitle": "La foto de portada es lo que decide si alguien entra en tu anuncio. Sube una foto de la prenda en percha, en maniquí o puesta y obtén un flat lay limpio visto desde arriba, con el mismo fondo y encuadre en todo tu armario a la venta.",
+  "generate_label": "Crear foto para vender",
+  "sections": [
+    {
+      "title": "Por qué el flat lay funciona para vender ropa",
+      "paragraphs": [
+        "En Vinted, Wallapop o en el feed de Instagram, los compradores ven decenas de miniaturas seguidas. Una prenda extendida y vista desde arriba enseña de un vistazo la forma, el largo y el estampado, y se reconoce aunque la miniatura sea pequeña.",
+        "El problema es hacerla: hace falta espacio en el suelo, luz pareja y subirse a una silla para cada prenda. Con esta herramienta puedes partir de la foto que ya hiciste en la percha o delante del espejo."
+      ]
+    },
+    {
+      "title": "Cómo hacer la foto de partida en casa",
+      "steps": [
+        {
+          "title": "Cuelga o pon la prenda",
+          "body": "En una percha contra una puerta lisa o en un maniquí. Si la llevas puesta, hazte la foto de frente y con la prenda entera a la vista."
+        },
+        {
+          "title": "Busca luz natural",
+          "body": "Cerca de una ventana, sin sol directo ni flash. Evita sombras fuertes y la luz amarilla de las bombillas."
+        },
+        {
+          "title": "Encuadra la prenda entera",
+          "body": "Del cuello al bajo, con las dos mangas. La herramienta necesita ver la prenda completa para extenderla bien."
+        }
+      ]
+    },
+    {
+      "title": "Portada limpia, detalles reales",
+      "items": [
+        {
+          "title": "Portada",
+          "body": "Usa el flat lay como primera foto: fondo blanco, gris claro, madera o lino, siempre el mismo para que tu perfil se vea ordenado."
+        },
+        {
+          "title": "Detalles sin editar",
+          "body": "En ropa de segunda mano el comprador quiere ver el estado real. Añade fotos sin retocar de la etiqueta, la talla, el tejido y cualquier marca de uso."
+        },
+        {
+          "title": "Medidas",
+          "body": "Un flat lay es ideal para indicar medidas como el ancho de pecho o el largo. Escríbelas en la descripción y evitarás preguntas y devoluciones."
+        }
+      ]
+    },
+    {
+      "title": "Sé claro con lo que genera la IA",
+      "paragraphs": [
+        "La IA tiene la instrucción de conservar el color, el estampado y el logo de tu foto, pero dibuja lo que la foto no muestra, como la parte de atrás de las mangas o cómo cae la tela. Compara el resultado con la prenda antes de publicarlo y no lo uses para ocultar defectos: la foto tiene que mostrar la prenda que vas a enviar."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Puedo usar una foto en la que llevo la prenda puesta?",
+        "answer": "Sí. Elige Puesta y se quitará a la persona. Funciona mejor una foto de frente con la prenda entera visible, sin brazos cruzados ni bolsos delante."
+      },
+      {
+        "question": "¿Qué proporción uso para Vinted o Wallapop?",
+        "answer": "Las miniaturas suelen mostrarse verticales o cuadradas, así que 4:5 o 1:1 funcionan bien. Lo importante es usar la misma en todas tus prendas."
+      },
+      {
+        "question": "¿Sirve para ropa de bebé o complementos?",
+        "answer": "Sirve para prendas: camisetas, camisas, vestidos, pantalones, sudaderas y chaquetas, también de niño. Bolsos, zapatos y joyas no son lo suyo."
+      },
+      {
+        "question": "¿Cuánto cuesta cada foto?",
+        "answer": "Estándar usa 2 créditos por generación. Las generaciones fallidas devuelven sus créditos; cada nueva versión usa otros 2 créditos. Los paquetes se compran una sola vez."
+      }
+    ]
+  },
+  "related_title": "Más formas de usarlo"
+}

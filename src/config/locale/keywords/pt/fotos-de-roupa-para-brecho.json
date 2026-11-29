@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Fotos de roupa para brechó online com IA",
+    "description": "Transforme fotos de roupa vestida, no cabide ou no manequim em flat lays caprichados para o seu brechó no Instagram, Enjoei ou loja virtual."
+  },
+  "anchor": "Fotos de roupa para brechó",
+  "breadcrumb": "Fotos para brechó",
+  "h1": "Fotos de roupa para brechó online",
+  "subtitle": "Brechó vende pelo olho: a primeira foto decide se a cliente para no seu post. Envie uma foto da peça vestida, no cabide ou no manequim e receba um flat lay limpo visto de cima, com o mesmo fundo e enquadramento em todo o seu acervo.",
+  "generate_label": "Criar foto para o brechó",
+  "sections": [
+    {
+      "title": "Por que o flat lay funciona no brechó",
+      "paragraphs": [
+        "No feed do Instagram, no Enjoei ou na vitrine da sua loja, a cliente vê dezenas de peças seguidas. Uma peça estendida e vista de cima mostra de uma vez o formato, o comprimento e a estampa, e o seu acervo fica com cara de curadoria, não de arara.",
+        "O difícil é fazer: precisa de espaço no chão, luz boa e subir numa cadeira para cada peça. Com esta ferramenta você parte da foto que já tirou, vestindo a peça na frente do espelho ou pendurada no cabide."
+      ]
+    },
+    {
+      "title": "Como tirar a foto de partida",
+      "steps": [
+        {
+          "title": "Vista ou pendure a peça",
+          "body": "Vestida, de frente, com a peça inteira aparecendo; ou num cabide contra uma porta lisa. Manequim também funciona."
+        },
+        {
+          "title": "Use luz natural",
+          "body": "Perto de uma janela, sem sol direto nem flash. Evite sombras fortes e luz amarela de lâmpada."
+        },
+        {
+          "title": "Pegue a peça inteira",
+          "body": "Da gola até a barra, com as duas mangas. A ferramenta precisa ver a peça toda para estender direito."
+        }
+      ]
+    },
+    {
+      "title": "Capa caprichada, detalhes reais",
+      "items": [
+        {
+          "title": "Foto de capa",
+          "body": "Use o flat lay como primeira foto, sempre no mesmo fundo (branco, cinza-claro, madeira ou linho) para o perfil ficar com identidade."
+        },
+        {
+          "title": "Estado da peça",
+          "body": "Em peça de brechó a cliente quer ver o estado real. Poste também fotos sem edição da etiqueta, do tecido e de qualquer marca de uso."
+        },
+        {
+          "title": "Medidas",
+          "body": "Tire as medidas da peça real, como busto, cintura e comprimento, e informe na legenda. A imagem gerada não mede o produto nem comprova o caimento."
+        }
+      ]
+    },
+    {
+      "title": "Seja transparente com o que a IA gera",
+      "paragraphs": [
+        "A IA é instruída a manter a cor, a estampa e a logo da sua foto, mas desenha o que a foto não mostra, como a parte de trás das mangas e o caimento do tecido. Compare o resultado com a peça antes de postar e não use para esconder defeitos: a foto precisa mostrar a peça que a cliente vai receber."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Posso usar foto minha vestindo a peça?",
+        "answer": "Pode. Escolha Vestida e a pessoa é removida. Funciona melhor uma foto de frente com a peça inteira, sem braços cruzados, bolsa ou cabelo na frente."
+      },
+      {
+        "question": "Qual proporção uso no Instagram?",
+        "answer": "4:5 ocupa mais espaço no feed do celular; 1:1 é o mais seguro para grade e marketplaces. Use sempre a mesma para o perfil ficar organizado."
+      },
+      {
+        "question": "Serve para acessórios e calçados?",
+        "answer": "É feita para roupas: camisetas, camisas, vestidos, saias, calças, moletons e jaquetas. Bolsas, calçados e bijuterias não são o foco."
+      },
+      {
+        "question": "Quanto custa cada foto?",
+        "answer": "O Padrão usa 2 créditos por geração. Gerações com falha devolvem os créditos; cada nova versão usa mais 2 créditos. Os pacotes são de pagamento único."
+      }
+    ]
+  },
+  "related_title": "Outras formas de usar",
+  "task_navigation": {
+    "label": "Escolha a foto de partida",
+    "links": [
+      {
+        "title": "Ver os exemplos",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Tenho foto no cabide",
+        "href": "/remover-cabide-foto-roupa#garment-upload"
+      },
+      {
+        "title": "Tenho foto vestida",
+        "href": "/tirar-pessoa-da-foto-de-roupa#garment-upload"
+      }
+    ]
+  }
+}

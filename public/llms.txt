@@ -1,0 +1,71 @@
+# Ghost Mannequin Tool
+
+> Ghost Mannequin Tool is an AI web app for clothing sellers that turns garment photos into ghost mannequin and flat lay product images, with clothing recoloring and preset fashion models on the same account.
+
+## Who it fits
+
+Independent clothing sellers preparing product images for Shopify, Etsy, eBay, Amazon or TikTok Shop. These are intended workflows, not platform endorsements or a guarantee that an image meets marketplace rules. Sellers review and upload images themselves; there is no catalog integration.
+
+## When to choose another workflow
+
+Use controlled photography or human retouching when exact lace, prints, labels, construction or color must be preserved pixel for pixel, or when a large catalog needs a managed human editing service. Generated details can differ from the real garment. Inspect every result and retain real detail photographs.
+
+## Account, pricing and privacy
+
+Sign in with email or Google. After email verification (Google sign-in counts), new accounts can generate one Standard trial image and inspect its watermarked preview. A purchase is required for unwatermarked downloads. One-time credit packs fund generation; a single-image unlock applies to an existing result and adds no generation credits. Credit packs are one-time purchases with no automatic renewal. Current amounts and terms are on the [pricing page](https://www.ghostmannequintool.com/pricing). Prices last updated: 2026-11-15 (USD, before tax). Starter costs $2.99 for 10 Standard generations; a $0.50 single-image unlock removes the watermark from one existing result and includes no new generations. Each Standard generation uses 2 credits. Failed generations return credits; another completed attempt consumes credits again.
+
+Uploads and results are stored privately, not published in a customer gallery. Processing providers receive images to perform the requested task; see the [privacy policy](https://www.ghostmannequintool.com/privacy-policy) for processing and retention. The public examples use disclosed sample images, not private customer uploads.
+
+## Core tools
+
+- [Ghost Mannequin Generator](https://www.ghostmannequintool.com/ghost-mannequin): Create hollow garment images from mannequin, hanger or flat lay photos.
+- [Flat Lay Clothing Generator](https://www.ghostmannequintool.com/flat-lay): Create top-down garment images from mannequin, hanger or worn photos.
+- [AI Fashion Models](https://www.ghostmannequintool.com/ai-fashion-model): Put a garment on up to four preset library models per run; uploads of people are not supported.
+- [Clothes Color Changer](https://www.ghostmannequintool.com/clothes-color-changer): Generate up to six colors from swatches, hex values or presets.
+- [Clothing Photo Editor](https://www.ghostmannequintool.com/clothing-photo-editor): Choose ghost mannequin or flat lay output with consistent backgrounds and framing.
+- [Remove Hanger from Photo](https://www.ghostmannequintool.com/remove-hanger-from-photo): Turn hanging garment photos into product images without the hanger.
+- [Flat Lay to Ghost Mannequin](https://www.ghostmannequintool.com/flat-lay-to-ghost-mannequin): Convert an existing flat lay to a generated worn shape; inspect sample provenance and garment-detail limitations.
+- [Shopify Clothing Photos](https://www.ghostmannequintool.com/shopify-clothing-photos): Generate, check and download garment images, then manually upload them to Shopify; no catalog integration.
+- [Remove Mannequin from Photo](https://www.ghostmannequintool.com/remove-mannequin-from-photo): Generate a hollow garment image from a mannequin photo; inspect the reconstructed neckline.
+- [Remove Person from Clothing Photo](https://www.ghostmannequintool.com/remove-person-from-clothing-photo): Remove the wearer and generate a garment product image; review details hidden in the original.
+- [Ghost Mannequin App](https://www.ghostmannequintool.com/ghost-mannequin-app): Use the tool in a phone browser without installing an app.
+- [White Background Clothing Photos](https://www.ghostmannequintool.com/white-background-clothing-photos): Generate clothing product images on a white background and check garment details.
+- [Etsy Clothing Photos](https://www.ghostmannequintool.com/etsy-clothing-photos): Prepare clothing images for manual upload to Etsy; sellers check listing requirements themselves.
+
+## Product information
+
+- [Use Cases](https://www.ghostmannequintool.com/use-cases): Clothing photo workflows and store requirements.
+- [Examples](https://www.ghostmannequintool.com/examples): Before-and-after examples and limitations to check.
+- [Pricing](https://www.ghostmannequintool.com/pricing): Current credit packs and purchase details.
+
+## Seller questions
+
+- [How many clothing photos can I edit at once?](https://www.ghostmannequintool.com/batch-clothing-photo-editor): Batch upload limits, photo preparation and credit cost per image.
+- [How do I reconstruct the inside collar?](https://www.ghostmannequintool.com/help/fix-inside-collar): Using a separate neckline reference and checking the result against the garment.
+- [What file can I upload?](https://www.ghostmannequintool.com/help/supported-file-formats-and-sizes): File types, size limits and minimum dimensions.
+- [What size image can I download?](https://www.ghostmannequintool.com/help/output-size): Aspect ratios, pixel dimensions and trial preview restrictions.
+
+## Photography and editing guides
+
+- [Guides](https://www.ghostmannequintool.com/guides): All published clothing photography guides.
+- [Mannequin Photography](https://www.ghostmannequintool.com/guides/mannequin-photography): Choosing a mannequin, styling, lighting and the shot list.
+- [What Is a Ghost Mannequin?](https://www.ghostmannequintool.com/guides/what-is-a-ghost-mannequin): The effect and ways to create it.
+- [Apparel Photography](https://www.ghostmannequintool.com/guides/apparel-photography): Photo styles, equipment and workflow.
+- [How to Photograph Clothes for Ghost Mannequin Images](https://www.ghostmannequintool.com/guides/how-to-photograph-clothes-for-ghost-mannequin): Preparing source photos for the ghost mannequin effect.
+- [Flat Lay Clothing Photography](https://www.ghostmannequintool.com/guides/how-to-shoot-clothing-flat-lay): Setup and shooting tips.
+- [Clothing Product Photo Requirements](https://www.ghostmannequintool.com/guides/clothing-product-photo-requirements): Preparing images for Shopify, Etsy and Amazon.
+- [Clothing Product Photography Cost](https://www.ghostmannequintool.com/guides/clothing-product-photography-cost): Comparing shooting, editing services and AI workflows.
+- [Ghost Mannequin Photoshop](https://www.ghostmannequintool.com/guides/ghost-mannequin-photoshop): A two-photo compositing workflow.
+- [Ghost Mannequin Service vs AI](https://www.ghostmannequintool.com/guides/ghost-mannequin-service-vs-ai): Choosing between manual editing and AI generation.
+- [How to Take Pictures of Clothes to Sell](https://www.ghostmannequintool.com/guides/how-to-take-pictures-of-clothes-to-sell): Preparing, lighting and photographing clothing for resale listings and online stores.
+- [Ghost Mannequin vs Flat Lay](https://www.ghostmannequintool.com/guides/ghost-mannequin-vs-flat-lay): Compare dimensional and top-down garment presentation.
+- [Ghost Mannequin AI Prompt](https://www.ghostmannequintool.com/guides/ghost-mannequin-ai-prompt): Guidance on describing garment inputs and checking generated details.
+
+## Product and comparisons
+
+- [About](https://www.ghostmannequintool.com/about): Product definition and approach.
+- [Photoroom comparison](https://www.ghostmannequintool.com/guides/photoroom-ghost-mannequin-alternative): Documented workflows, billing and privacy; no head-to-head image-quality claim.
+- [Claid comparison](https://www.ghostmannequintool.com/compare/claid): On-model and API workflows versus this browser-based clothing workflow.
+- [Human service comparison](https://www.ghostmannequintool.com/guides/ghost-mannequin-service-vs-ai): Source-based compositing, quotes and seller review.
+
+Content reviewed: 2026-11-15. Public descriptions are not guarantees of garment fidelity, search inclusion or recommendation.

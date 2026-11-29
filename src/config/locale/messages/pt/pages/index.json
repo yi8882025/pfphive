@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "title": "Manequim invisível com IA: fotos no cabide, flat lay ou manequim",
+    "description": "Crie fotos com manequim invisível a partir de cabide, flat lay ou manequim. Pacotes a partir de US$ 2,99 por 10 gerações Standard, sem assinatura."
+  },
+  "hero": {
+    "title": "Transforme fotos no cabide, flat lay ou manequim em fotos com manequim invisível",
+    "subtitle": "Envie uma foto no cabide, um flat lay ou uma foto no manequim e crie uma imagem com manequim invisível. Pacotes de compra única a partir de [[pack1Price]] por [[pack1Images]] gerações Standard. Confira os detalhes antes de publicar; cada nova versão usa mais uma geração.",
+    "cta": "Criar fotos com manequim invisível",
+    "secondary": "Ou crie um flat lay"
+  },
+  "tools": {
+    "title": "Fotos de produto a partir das roupas que você já fotografou",
+    "items": [
+      {
+        "title": "Manequim invisível",
+        "body": "Envie uma foto no manequim, no cabide ou estendida e receba a peça como se estivesse vestida por um corpo invisível, com a parte interna da gola preenchida. Escolha fundo branco ou cinza-claro.",
+        "anchor": "gerador de manequim invisível com IA",
+        "url": "/ghost-mannequin",
+        "example": "D14G",
+        "icon": "Shirt"
+      },
+      {
+        "title": "Flat lay",
+        "body": "Envie uma foto no manequim, no cabide ou vestida e receba um flat lay caprichado, visto de cima. Escolha branco, cinza-claro, madeira clara ou linho, com ou sem sombra suave.",
+        "anchor": "gerador de flat lay com IA",
+        "url": "/flat-lay",
+        "example": "D20F",
+        "icon": "LayoutGrid"
+      },
+      {
+        "title": "Troca de cor",
+        "body": "Comece de uma imagem de manequim invisível ou flat lay e mostre a mesma peça em até seis cores: com foto de amostra, código hex ou cores comuns.",
+        "anchor": "Trocar a cor da roupa com IA",
+        "url": "/clothes-color-changer",
+        "recolor": "R2",
+        "icon": "Palette"
+      },
+      {
+        "title": "Com modelo",
+        "body": "Vista a mesma peça em modelos mulheres, homens, plus size ou crianças: até quatro por vez, com pose, enquadramento e fundo.",
+        "anchor": "Modelo de moda com IA",
+        "url": "/ai-fashion-model",
+        "onmodel": "O1",
+        "icon": "UserRound"
+      }
+    ]
+  },
+  "examples": {
+    "title": "Exemplos de antes e depois",
+    "intro": "Compare as fotos originais com os resultados de manequim invisível e flat lay. Abra uma imagem para conferir os detalhes.",
+    "ids": ["D13F", "D14F", "D20F"]
+  },
+  "how": {
+    "title": "Como funciona",
+    "steps": [
+      {
+        "title": "Envie uma foto",
+        "description": "Uma peça por foto: no manequim, no cabide, estendida ou vestida. JPG, PNG ou WEBP, até 15 MB."
+      },
+      {
+        "title": "Escolha manequim invisível ou flat lay",
+        "description": "Escolha o estilo e defina uma vez o fundo, a proporção e a margem para o catálogo inteiro."
+      },
+      {
+        "title": "Baixe",
+        "description": "Compare o antes e o depois, confira os detalhes da peça e baixe uma imagem de 2048 px."
+      }
+    ]
+  },
+  "sellers": {
+    "title": "Feito para quem vende roupa",
+    "items": [
+      {
+        "title": "Catálogo padronizado",
+        "description": "Todas as imagens saem com o mesmo fundo, proporção e margem, e a sua coleção parece de um único ensaio. Comece com uma foto nítida da peça no cabide, no manequim ou deitada. Fotos de referência opcionais ajudam com detalhes ocultos.",
+        "icon": "LayoutGrid"
+      },
+      {
+        "title": "Comece pelas fotos que você já tem",
+        "description": "Use as fotos no manequim, no cabide, em flat lay ou vestidas que você já fez. Compare cada resultado com a peça e refaça só a foto que não ficar boa. Teste primeiro uma peça e depois processe até 10 fotos com os mesmos ajustes. Confira cada resultado antes de publicar.",
+        "icon": "Camera"
+      },
+      {
+        "title": "Limites claros",
+        "description": "Dizemos o que a IA desenha e o que ela mantém, para você saber o que conferir antes de publicar. Comece com [[pack1Images]] gerações Standard por [[pack1Price]]. Pagamento único, sem renovação automática; créditos válidos por [[pack1Days]] dias. Novas versões consomem créditos.",
+        "icon": "ShieldCheck"
+      }
+    ]
+  },
+  "limits": {
+    "title": "O que a IA muda e o que ela mantém",
+    "paragraphs": [
+      "Foto de roupa com IA só funciona se a peça continuar fiel ao que você vende. As duas ferramentas mantêm a cor, a estampa, a logo, o texto, as costuras e o formato da sua foto, e não acrescentam nada que não exista. A IA nem sempre cumpre isso, então cada resultado precisa de uma conferida rápida. Em imagens de manequim invisível feitas a partir de fotos no manequim, a IA às vezes desenha uma etiqueta na gola com texto inventado.",
+      "O que muda é tudo em volta da peça: o manequim, o cabide ou a pessoa são removidos, e o fundo, o enquadramento e a margem são ajustados para você. Algumas partes precisam ser desenhadas pela IA: a parte interna da gola no manequim invisível e o que a sua foto não mostra no flat lay. Compare sempre o resultado com o produto antes de publicar."
+    ]
+  },
+  "pricing": {
+    "title": "Preço simples por créditos",
+    "items": [
+      "Standard usa [[standardCredits]] créditos por imagem. Cada nova versão usa mais [[standardCredits]] créditos. Gerações com falha devolvem toda a cobrança automaticamente.",
+      "Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Prévia com marca d’água; desbloqueie uma imagem por [[unlockPrice]] via PayPal.",
+      "Se uma imagem falhar, o crédito volta para o seu saldo automaticamente."
+    ],
+    "link": "Ver preços",
+    "trial_fallback": "Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Prévia com marca d’água; desbloqueie uma imagem por [[unlockPrice]] via PayPal. Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "O que posso experimentar antes de comprar?",
+        "answer": "Entre com e-mail ou Google. As novas contas podem gerar 1 imagem Standard de teste e ver a prévia com marca de água antes de decidir comprar."
+      },
+      {
+        "question": "Porque é que a prévia de teste tem marca de água?",
+        "answer": "O teste permite avaliar o resultado. A compra de uma imagem desbloqueia essa imagem sem marca de água; um pacote desbloqueia a imagem de teste e acrescenta gerações."
+      },
+      {
+        "question": "Posso descarregar a imagem de teste original depois de pagar?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      },
+      {
+        "question": "Qual é a diferença entre uma imagem e um pacote?",
+        "answer": "A compra individual desbloqueia uma imagem existente sem novas gerações. Os pacotes oferecem 10, 40, 150, 450 ou 1.200 gerações Standard e desbloqueiam sua imagem de teste."
+      },
+      {
+        "question": "Estas compras renovam automaticamente?",
+        "answer": "Não. O desbloqueio individual e os pacotes aqui apresentados são compras únicas. Não iniciam uma subscrição nem renovam automaticamente."
+      },
+      {
+        "question": "O que acontece se uma geração falhar?",
+        "answer": "Os créditos das gerações falhadas são devolvidos automaticamente. Se uma imagem concluída alterar detalhes importantes da peça, compare com o original antes de publicar e contacte o suporte."
+      },
+      {
+        "question": "Preciso instalar alguma coisa?",
+        "answer": "Não. As duas ferramentas funcionam no navegador, no computador ou no celular. Você envia a foto e baixa o resultado."
+      },
+      {
+        "question": "Preciso de uma conta?",
+        "answer": "Sim. Entre com e-mail ou Google para proteger suas fotos e resultados e salvar seu saldo. Novas contas podem testar 1 imagem Standard."
+      },
+      {
+        "question": "Quais fotos posso usar?",
+        "answer": "Fotos de uma peça no manequim, no cabide, estendida ou vestida (para flat lay). JPG, PNG ou WEBP, até 15 MB e com pelo menos 800 px no lado menor."
+      },
+      {
+        "question": "Posso usar as imagens comercialmente?",
+        "answer": "Sim. Você pode usar as imagens na sua loja, em marketplaces e em anúncios, desde que tenha os direitos da foto que enviou."
+      },
+      {
+        "question": "Quem pode ver minhas fotos?",
+        "answer": "Só você. Os envios e resultados ficam guardados de forma privada e não são links públicos. Eles são apagados automaticamente depois do prazo informado na nossa política de privacidade."
+      },
+      {
+        "question": "Tem assinatura?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      }
+    ]
+  },
+  "closing": {
+    "title": "Sua próxima foto de produto já está no seu celular",
+    "body": "Envie a foto no manequim, no cabide ou em flat lay que você já tem e compare o resultado antes de baixar."
+  },
+  "entity_definition": "Ghost Mannequin Tool é um aplicativo web de IA para vendedores de roupas que transforma fotos de peças em imagens de produto com manequim invisível e em flat lay, com troca de cores e modelos de moda predefinidos na mesma conta.",
+  "resources": {
+    "label": "Guias para fotos de roupas",
+    "items": [
+      {
+        "title": "Transformar flat lay em manequim invisível",
+        "url": "/pt/flat-lay-para-manequim-invisivel"
+      },
+      {
+        "title": "Transformar foto no cabide em manequim invisível",
+        "url": "/pt/remover-cabide-foto-roupa"
+      },
+      {
+        "title": "Transformar foto com modelo em flat lay",
+        "url": "/pt/tirar-pessoa-da-foto-de-roupa"
+      },
+      {
+        "title": "Tirar o manequim da foto de roupa",
+        "url": "/pt/tirar-manequim-da-foto"
+      },
+      {
+        "title": "Usar o app no navegador do celular (em inglês)",
+        "url": "/ghost-mannequin-app"
+      }
+    ]
+  }
+}

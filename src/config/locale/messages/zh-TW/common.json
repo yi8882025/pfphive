@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "title": "PFPHive",
+    "description": "免費原創動漫頭貼、情侶頭貼、質感頭貼和橫幅，IG、LINE、Threads、Discord 都能直接用；還有免費頭貼製作工具和 AI頭貼產生器。"
+  },
+  "sign": {
+    "sign_in_title": "登入",
+    "sign_in_description": "歡迎回來，你的點數和 AI 頭貼都在這裡。",
+    "sign_up_title": "註冊",
+    "sign_up_description": "免費註冊，驗證信箱後送 2 次 AI 頭貼生成。",
+    "email_title": "電子郵件",
+    "email_placeholder": "請輸入你的電子郵件",
+    "password_title": "密碼",
+    "password_placeholder": "請輸入你的密碼",
+    "forgot_password": "忘記密碼？",
+    "or": "或",
+    "continue": "繼續",
+    "no_account": "還沒有帳號？",
+    "already_have_account": "已經有帳號了？",
+    "email_sign_in": "使用電子郵件登入",
+    "google_sign_in_title": "使用 Google 登入",
+    "github_sign_in_title": "使用 GitHub 登入",
+    "close_title": "關閉",
+    "cancel_title": "取消",
+    "sign_out_title": "登出",
+    "billing_title": "帳單",
+    "name_title": "姓名",
+    "name_placeholder": "請輸入你的姓名",
+    "email_verification_hint": "請輸入可以正常收信的電子郵件。註冊後須完成信箱驗證才能正常使用。",
+    "admin_title": "管理後台",
+    "credits_title": "點數：{credits}",
+    "verification_delivery_failed": "驗證信寄送失敗，請點選「重新寄送驗證信」。",
+    "verify_email_sent": "驗證信已寄出，請到信箱完成驗證。",
+    "verify_email_required": "請先完成信箱驗證再登入。",
+    "resend_verification": "重新寄送驗證信",
+    "resend_verification_sent": "驗證信已重新寄出，請查收。",
+    "verify_email_page_title": "請查看你的信箱",
+    "verify_email_page_description": "繼續操作前，請點選寄到以下信箱的驗證連結：",
+    "verify_email_continue": "繼續",
+    "verify_email_tip": "完成驗證後，請點選「繼續」按鈕。",
+    "verify_email_not_verified_yet": "尚未完成驗證，請先到信箱點選驗證連結。",
+    "verify_email_account_mismatch": "目前登入的是 {current}，此頁面正在等待 {expected} 的驗證結果。",
+    "resend_verification_countdown": "重新寄送驗證信（{seconds} 秒）",
+    "resend_verification_wait": "請等待 {seconds} 秒後再重新寄送。",
+    "back_to_sign_in": "返回登入",
+    "remember_me": "記住我",
+    "popup_blocked": "彈出視窗被封鎖，正在改用頁面跳轉登入…",
+    "sign_in_failed": "登入失敗",
+    "trial_note": "新帳號可試用 1 張 Standard 圖片（2 個試用點數）。預覽圖會有浮水印，可透過 PayPal 以 [[unlockPrice]] 解鎖一張圖片。",
+    "admin_sign_in_title": "管理員登入",
+    "admin_sign_in_description": "使用原本的管理員電子郵件和密碼登入。",
+    "admin_sign_in_failed": "請確認電子郵件、密碼和管理員帳號後再試一次。",
+    "admin_rate_limited": "嘗試次數過多，請等待一分鐘後再試。"
+  },
+  "payment": {
+    "choose_payment_method": "選擇付款方式",
+    "choose_payment_method_description": "",
+    "cancel_title": "取消",
+    "unavailable": "此方案目前沒有可用的付款方式。",
+    "monthly_waffo_only": "月繳方案僅支援 Waffo。"
+  },
+  "locale_detector": {
+    "title": "偵測到瀏覽器語言為：{locale}，要切換嗎？",
+    "switch_to": "切換為{locale}"
+  },
+  "toast": {
+    "profile_updated": "個人資料已更新",
+    "apikey_updated": "API 金鑰已更新",
+    "apikey_deleted": "API 金鑰已刪除",
+    "apikey_created": "API 金鑰已建立",
+    "subscription_canceled": "訂閱已取消",
+    "copied": "已複製"
+  },
+  "uploader": {
+    "upload": "上傳",
+    "max": "最大 {size}MB",
+    "uploading": "上傳中…",
+    "failed": "上傳失敗",
+    "replace": "上傳新圖片取代"
+  },
+  "payment_result": {
+    "pending": {
+      "title": "正在確認付款",
+      "description": "正在等待金流平台確認訂單，確認後點數才會入帳。"
+    },
+    "paid": {
+      "title": "付款已確認",
+      "description": "付款已確認，點數已加入你的帳號。"
+    },
+    "failed": {
+      "title": "付款未完成",
+      "description": "此訂單尚未付款成功。再次購買前，請先查看訂單。"
+    },
+    "refunded": {
+      "title": "付款已退款",
+      "description": "這筆付款已退款，請查看更新後的點數餘額。"
+    },
+    "manual_review": {
+      "title": "訂單需要人工審核",
+      "description": "此訂單需要人工審核，請與我們聯絡並提供訂單編號。"
+    },
+    "error": {
+      "title": "暫時無法確認付款",
+      "description": "目前暫時無法查詢訂單，這不代表付款失敗，請稍後再查詢。"
+    },
+    "auth": {
+      "title": "登入後查看訂單",
+      "description": "登入已逾時，請登入購買時使用的帳號。"
+    },
+    "still_pending": "確認時間較久，可以再查詢一次，或稍後到訂單頁查看。",
+    "order": "訂單編號",
+    "amount": "訂單金額",
+    "credits": "已入帳點數",
+    "retry": "重新查詢",
+    "sign_in": "登入",
+    "balance": "查看餘額",
+    "orders": "查看訂單",
+    "contact": "聯絡客服",
+    "invalid_order": "訂單編號無效。",
+    "image_unlocked": "原圖已解鎖，可以直接下載無浮水印版本；這次不會增加新的生成次數。",
+    "download_image": "開啟圖片",
+    "back_photo": "回到剛才的照片",
+    "credited": "點數已入帳。"
+  },
+  "purchase": {
+    "starter": "購買 10 張圖片 · [[pack1Price]]",
+    "locked": "購買後即可繼續使用",
+    "taxes": "價格以美元計價，未含適用稅金。適用稅金與最終總額會在結帳時顯示。確認付款後點數即入帳。",
+    "summary": "{price} · {credits} 點 · Standard 每張扣 [[standardCredits]] 點。稅金於結帳時顯示。",
+    "single_summary": "{price} · 解鎖 1 張現有圖片 · 不增加生成次數"
+  },
+  "password_reset": {
+    "title": "忘記密碼？",
+    "reset": "重設密碼",
+    "email": "電子郵件地址",
+    "password": "新密碼（8–128 個字元）",
+    "send": "寄送重設連結",
+    "sent": "如果此電子郵件已註冊，你會收到操作說明。",
+    "success": "密碼已更新，請使用新密碼登入。",
+    "invalid": "連結無效或已過期，請重新申請。",
+    "retry": "請稍後再試。",
+    "unavailable": "目前暫時無法重設密碼。",
+    "sign_in": "返回登入",
+    "email_body": "請在一小時內使用此連結重設密碼，連結只能使用一次。",
+    "google_only": "此帳號是使用 Google 登入。請改用 Google 登入，我們沒有為此帳號設定密碼。",
+    "ignore": "如果這不是你送出的請求，可以忽略這封信。"
+  }
+}

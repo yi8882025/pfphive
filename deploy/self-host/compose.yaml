@@ -1,0 +1,28 @@
+name: ghostmannequin
+services:
+  web:
+    image: ${GMT_IMAGE:?Set GMT_IMAGE to a verified immutable release tag}
+    container_name: ghostmannequin
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:3038:3000"
+    env_file:
+      - path: /opt/ghostmannequin/shared/runtime.env
+        format: raw
+    environment:
+      NODE_ENV: production
+      VERCEL_ENV: production
+      NODE_OPTIONS: --max-old-space-size=1536
+    cpus: 1.5
+    mem_limit: 2g
+    pids_limit: 256
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

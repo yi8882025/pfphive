@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "title": "Quitar la percha de una foto de ropa",
+    "description": "Elimina la percha de tus fotos de ropa y crea una imagen con volumen. Añade fotos del cuello y revisa la etiqueta antes de publicar."
+  },
+  "anchor": "Quitar la percha de una foto de ropa",
+  "breadcrumb": "Quitar la percha de una foto de ropa",
+  "h1": "Quitar la percha de una foto de ropa",
+  "subtitle": "Si fotografiaste la prenda colgada en una puerta, puedes aprovechar esa toma. La herramienta retira la percha y el gancho, redondea los hombros y presenta la ropa con efecto de maniquí invisible.",
+  "generate_label": "Quitar la percha",
+  "sections": [
+    {
+      "title": "De la percha al catálogo",
+      "paragraphs": [
+        "Una foto colgada permite preparar muchas prendas sin vestir un maniquí. Pero el gancho, los extremos del soporte y la pared distraen del producto. Aquí el tipo de foto ya está ajustado a percha: sube una sola prenda completa, con las mangas separadas del cuerpo y el bajo dentro del encuadre.",
+        "El resultado tiene volumen, no es simplemente la misma silueta recortada. Compara el ancho de los hombros, el largo de las mangas y la caída con tu prenda real. Para pantalones o faldas que solo necesitan una vista desde arriba, también puedes usar el generador de fotos en plano."
+      ]
+    },
+    {
+      "title": "Procesa tus fotos en percha por lotes",
+      "paragraphs": [
+        "¿Tienes una colección de camisas, vestidos o chaquetas fotografiados en perchas? Procesa hasta 10 fotos de prendas a la vez con los mismos ajustes."
+      ],
+      "steps": [
+        {
+          "title": "Prueba primero una pequeña muestra",
+          "body": "Elige algunas prendas representativas, con distintos colores, tejidos y cuellos. Compara los resultados con las fotos originales y las prendas antes de procesar el resto."
+        },
+        {
+          "title": "Configura el lote",
+          "body": "Inicia sesión y selecciona Procesamiento por lotes. Sube hasta 10 fotos, con una prenda en cada una. Elige Percha y ajusta la vista, el fondo, la proporción y el margen para todo el lote. Repite los ajustes en los siguientes lotes y revisa cada resultado: la IA puede producir diferencias."
+        },
+        {
+          "title": "Revisa antes de descargar",
+          "body": "Contrasta cuellos, hombros, mangas, colores, estampados y cierres con las prendas originales. Descarga las imágenes por separado o juntas con Descargar imágenes terminadas. Comprueba qué imagen corresponde a cada producto antes de subirla a tu tienda."
+        },
+        {
+          "title": "Continúa con el siguiente lote",
+          "body": "Para 200 fotos, organiza 20 lotes de 10, además de las generaciones adicionales que decidas hacer. Si necesitas una referencia del interior del cuello o de otro ángulo, utiliza Una prenda."
+        }
+      ],
+      "columns": 2
+    },
+    {
+      "title": "Cómo se cobran los créditos por lote",
+      "paragraphs": [
+        "Estándar usa 2 créditos por imagen generada. El total del lote se muestra antes de empezar.",
+        "Generar una vez cada una de 200 imágenes consume 400 créditos. Cada versión adicional usa otros 2 créditos. Las generaciones fallidas devuelven sus créditos; cambiar una imagen ya terminada requiere otra generación.",
+        "Las fotos de referencia no consumen créditos adicionales. Añádelas en el modo Una prenda."
+      ],
+      "items": [
+        {
+          "title": "Lote de 10 imágenes",
+          "body": "20 créditos por 10 generaciones Estándar."
+        },
+        {
+          "title": "Catálogo de 200 imágenes",
+          "body": "400 créditos para 20 lotes de 10, con una generación por imagen."
+        }
+      ],
+      "links": [
+        {
+          "title": "Ver paquetes de créditos de pago único",
+          "href": "/pricing"
+        }
+      ],
+      "columns": 2
+    },
+    {
+      "title": "Prepara el cuello antes de subir",
+      "paragraphs": [
+        "Abrocha botones y cremalleras, alisa pliegues fuertes y fotografía de frente con luz suave. Una percha demasiado estrecha deja picos en los hombros; conviene usar una que se adapte a la talla. Evita que otras prendas crucen el contorno.",
+        "Si la etiqueta interior aparece en la foto, la herramienta busca conservarla. Puedes añadir una foto del interior del cuello y otra desde un ángulo diferente, sin créditos adicionales. Son referencias de la misma prenda, no otros productos: ayudan a reconstruir lo que tapa el soporte."
+      ]
+    },
+    {
+      "title": "Qué puedes elegir y qué debes revisar",
+      "paragraphs": [
+        "Elige fondo blanco o gris claro, proporción y margen. No hay salida con fondo transparente. La vista frontal sirve para una ficha consistente; la opción de 45° pertenece al maniquí invisible y la IA reconstruye el lado que no aparece en la foto. Una referencia lateral reduce la información que debe inferir.",
+        "Amplía la unión del cuello, las costuras, los botones y el estampado. Aunque se conserve la etiqueta visible, las letras pequeñas pueden cambiar. No publiques una marca o una instrucción de lavado inventada: contrasta cada detalle con el original y repite la toma si la referencia no es clara."
+      ]
+    },
+    {
+      "title": "Quita las perchas de las fotos de chaquetas para eBay",
+      "paragraphs": [
+        "Si fotografías chaquetas en perchas para tus anuncios de eBay, puedes aprovechar esas fotos para crear una vista con maniquí invisible sobre fondo blanco.",
+        "Empieza con una foto frontal nítida de la chaqueta completa. Elige Percha, vista frontal y fondo blanco. Usa la misma proporción y margen en toda la colección. El Procesamiento por lotes aplica los mismos ajustes a un máximo de 10 fotos.",
+        "Antes de subir los resultados a eBay, compara cuello, ancho de hombros, cremallera, bolsillos, botones y tejido con la chaqueta real. La IA puede cambiar esos detalles o reconstruir partes ocultas por la percha.",
+        "Conserva fotos originales de etiquetas, medidas y cualquier desgaste o defecto junto con la imagen editada. Descarga los resultados y sube a tus anuncios las imágenes que hayas revisado."
+      ],
+      "links": [
+        {
+          "title": "Consultar la política de imágenes de eBay",
+          "href": "https://www.ebay.com/help/policies/listing-policies/picture-policy?id=4370"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas sobre las fotos en percha",
+    "items": [
+      {
+        "question": "¿Sirve cualquier percha?",
+        "answer": "Puedes usar madera, plástico o alambre. Importa más que la prenda esté recta y no quede tapada por el soporte."
+      },
+      {
+        "question": "¿Las fotos adicionales cuestan más?",
+        "answer": "No. Las referencias opcionales del cuello interior y de otro ángulo no consumen créditos adicionales."
+      },
+      {
+        "question": "¿Puedo obtener un PNG transparente?",
+        "answer": "No. Los fondos disponibles son blanco y gris claro. Revisa el resultado antes de usarlo en tu tienda."
+      },
+      {
+        "question": "¿Puedo quitar las perchas de 200 fotos de ropa?",
+        "answer": "Sí, en lotes de hasta 10 fotos. Para 200 fotos necesitas 20 lotes, sin contar generaciones adicionales. Cada lote comparte los mismos ajustes. Comprueba primero una pequeña muestra."
+      },
+      {
+        "question": "¿Basta con quitar el fondo para eliminar la percha?",
+        "answer": "No siempre. La percha puede quedar dentro del cuello o superpuesta a la prenda después de quitar el fondo. Esta herramienta elimina la percha y genera la forma de un maniquí invisible, reconstruyendo también las zonas ocultas del cuello."
+      },
+      {
+        "question": "¿El cuello, el logotipo y el tejido quedan exactamente iguales?",
+        "answer": "La IA puede cambiar letras pequeñas, colores, estampados, costuras y la forma de la prenda. Compara cada resultado con el artículo real. Una foto más clara o una referencia pueden ayudar, pero no garantizan una coincidencia exacta."
+      },
+      {
+        "question": "¿Puedo añadir una foto de la etiqueta real del cuello?",
+        "answer": "Sí. En Una prenda puedes añadir una foto del interior del cuello y, si lo necesitas, otro ángulo de la misma prenda. No consumen créditos adicionales. Las letras pequeñas aún pueden cambiar; revisa el resultado."
+      },
+      {
+        "question": "¿Puedo borrar solo la percha sin cambiar la forma de la ropa?",
+        "answer": "La herramienta crea una imagen de maniquí invisible, por lo que puede redondear los hombros y cambiar la forma. Si necesitas conservar la silueta original con exactitud, recurre al retoque manual selectivo."
+      },
+      {
+        "question": "¿Puedo usar los resultados en mis anuncios de eBay?",
+        "answer": "Antes de subirlos, contrasta la imagen con el artículo real y consulta la política de imágenes vigente de eBay. Conserva fotos originales de etiquetas, medidas, estado y defectos para que el comprador pueda valorar la prenda."
+      },
+      {
+        "question": "¿Qué ocurre si falla una generación?",
+        "answer": "Se devuelven los créditos de una generación marcada como fallida. Si la imagen está terminada pero quieres otra versión, generar de nuevo consume créditos. Si el estado no está resuelto, consulta Mis imágenes para comprobar el resultado y el reembolso antes de volver a enviarla."
+      }
+    ]
+  },
+  "related_title": "Más usos para tus fotos"
+}

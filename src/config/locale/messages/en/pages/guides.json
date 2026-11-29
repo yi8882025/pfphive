@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "title": "Clothing photo guides",
+    "description": "Practical advice on ghost mannequin and flat lay photos, shooting clothes and image requirements for Shopify, Etsy and Amazon."
+  },
+  "h1": "Guides for clothing product photos",
+  "intro": "How to shoot clothes, choose a photo style and prepare images for your store.",
+  "read": "Read the guide",
+  "breadcrumb": "Guides",
+  "updated": "Last updated:",
+  "more": "More guides",
+  "related": "Related use cases",
+  "tools": {
+    "ghost": "Try the ghost mannequin generator",
+    "flatlay": "Try the flat lay generator"
+  },
+  "items": {
+    "ghost-mannequin-vs-flat-lay": {
+      "title": "Ghost Mannequin vs Flat Lay: Which Should You Use?",
+      "ctaTitle": "Make both from the photos you have",
+      "ctaBody": "Upload one garment photo and create a ghost mannequin or a flat lay with the same background, ratio and spacing."
+    },
+    "how-to-photograph-clothes-for-ghost-mannequin": {
+      "title": "Ghost Mannequin Photography: How to Shoot Clothes",
+      "ctaTitle": "Ready to try your photo?",
+      "ctaBody": "Upload a mannequin, hanger, flat lay or worn shot and compare the ghost mannequin result with your photo."
+    },
+    "clothing-product-photo-requirements": {
+      "title": "Clothing Photo Requirements: Shopify, Etsy and Amazon",
+      "ctaTitle": "Export at the size your store needs",
+      "ctaBody": "Pick the background, ratio and padding once and get 2048 px images that match across your catalog."
+    },
+    "how-to-shoot-clothing-flat-lay": {
+      "title": "Flat Lay Clothing Photography: Setup and Shooting Tips",
+      "ctaTitle": "Garment won’t lie flat?",
+      "ctaBody": "Upload a mannequin, hanger or worn photo and get a top-down flat lay on a clean background."
+    },
+    "clothing-product-photography-cost": {
+      "title": "How Much Does Clothing Product Photography Cost?",
+      "ctaTitle": "Try your own photos first",
+      "ctaBody": "Upload a mannequin, hanger, flat lay or worn photo and see the ghost mannequin result before you book a shoot."
+    },
+    "ghost-mannequin-service-vs-ai": {
+      "title": "Ghost Mannequin Service vs AI: Which Fits Your Store?",
+      "ctaTitle": "Compare the result with your garment",
+      "ctaBody": "Start with a clear product photo, then check the generated shape, fabric and details before using the image in a listing."
+    },
+    "flat-lay-clothing-photography-ideas": {
+      "title": "Flat Lay Clothing Photography Ideas: 10 Practical Setups",
+      "ctaTitle": "Compare the result with your garment",
+      "ctaBody": "Start with a clear product photo, then check the generated shape, fabric and details before using the image in a listing."
+    },
+    "ghost-mannequin-photoshop": {
+      "title": "Ghost Mannequin Photoshop: A Two-Photo Editing Workflow",
+      "ctaTitle": "Compare the result with your garment",
+      "ctaBody": "Start with a clear product photo, then check the generated shape, fabric and details before using the image in a listing."
+    },
+    "photoroom-ghost-mannequin-alternative": {
+      "title": "Photoroom Ghost Mannequin vs Ghost Mannequin Tool",
+      "ctaTitle": "Check the workflow with your garment",
+      "ctaBody": "Start with a clear photo, choose a clothing presentation and compare the generated result with your product before publishing."
+    },
+    "what-is-a-ghost-mannequin": {
+      "title": "What Is a Ghost Mannequin? The Effect Explained",
+      "ctaTitle": "See the effect on your own garment",
+      "ctaBody": "Upload a mannequin, hanger, flat lay or worn photo and compare the ghost mannequin result with the original before you use it."
+    },
+    "how-to-take-pictures-of-clothes-to-sell": {
+      "title": "How to Take Pictures of Clothes to Sell at Home",
+      "ctaTitle": "Turn a hanger shot into a clean main photo",
+      "ctaBody": "Upload the photo you took and get a ghost mannequin or flat lay view. Keep your real photos for labels and flaws."
+    },
+    "apparel-photography": {
+      "title": "Clothing and Apparel Photography: Styles, Setup and Workflow",
+      "ctaTitle": "Keep every product photo consistent",
+      "ctaBody": "Set the background, ratio and spacing once and make ghost mannequin or flat lay images from your existing photos."
+    },
+    "ghost-mannequin-ai-prompt": {
+      "title": "Ghost Mannequin AI Prompt: What to Write and Check",
+      "ctaTitle": "Skip the prompt writing",
+      "ctaBody": "Choose your input, background, ratio and spacing; the tool builds the prompt and you compare the result with your garment."
+    },
+    "mannequin-photography": {
+      "title": "Mannequin Photography: Shoot Clothes Without Models",
+      "ctaTitle": "Turn your mannequin photos into ghost mannequin images",
+      "ctaBody": "Upload a front mannequin photo, add the inside of the collar if you have it, and compare the result with your garment before you publish."
+    }
+  }
+}

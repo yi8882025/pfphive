@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "title": "Casos de uso: fotos de roupa e regras de cada marketplace",
+    "description": "Veja como preparar as fotos das suas roupas: tirar manequim, cabide ou pessoa, e seguir as regras da foto principal no Mercado Livre, Shopee, Shopify e Instagram."
+  },
+  "breadcrumb": "Casos de uso",
+  "h1": "Casos de uso para fotos de roupa",
+  "intro": "Comece pela foto que você já tem ou pela loja onde vende. Cada caso abre a ferramenta com os ajustes certos, e as notas por plataforma resumem o que cada marketplace pede na foto principal.",
+  "problems": {
+    "title": "Pela sua foto",
+    "intro": "Os pontos de partida mais comuns, cada um com seu passo a passo e exemplos."
+  },
+  "platforms": {
+    "title": "Por onde você vende",
+    "intro": "O que cada plataforma pede na foto principal de roupa e os ajustes que atendem.",
+    "settings": "Ajustes recomendados",
+    "open_tool": "Abrir a ferramenta com estes ajustes",
+    "guide": "Ver o passo a passo",
+    "source": "Orientação oficial",
+    "checked": "Conferido nas páginas de ajuda de cada plataforma em outubro de 2026. As regras mudam: confira a fonte antes de subir muitas fotos.",
+    "items": {
+      "mercadolibre": {
+        "name": "Mercado Livre",
+        "specs": [
+          "Para roupas, o tamanho ideal da capa é 1200 × 1540 px (vertical); 1200 × 1200 px também é aceito.",
+          "Fundo da capa branco, cinza-claro ou creme, sem degradê nem textura.",
+          "Se a foto foi feita no manequim, ele precisa ser apagado para aparecer só a peça."
+        ]
+      },
+      "shopee": {
+        "name": "Shopee",
+        "specs": [
+          "Imagens com no mínimo 640 × 640 px.",
+          "Nas lojas oficiais (Shopee Mall), a capa precisa de fundo branco e a peça deve ocupar 70% ou mais da imagem.",
+          "Sem textos promocionais como \"promoção\" ou \"frete grátis\" na capa."
+        ]
+      },
+      "shopify": {
+        "name": "Shopify",
+        "specs": [
+          "Imagens quadradas costumam ficar melhores em 2048 × 2048 px.",
+          "Até 5000 × 5000 px e menos de 20 MB por imagem."
+        ]
+      },
+      "instagram": {
+        "name": "Instagram",
+        "specs": [
+          "Envie fotos com pelo menos 1080 px de largura para publicar em 1080 px.",
+          "Aceita proporções de 1.91:1 a 4:5; o formato vertical 4:5 ocupa mais tela no celular."
+        ]
+      }
+    }
+  },
+  "tools": {
+    "title": "Ou vá direto para uma ferramenta"
+  }
+}

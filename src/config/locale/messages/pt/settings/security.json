@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "email": "E-mail",
+    "password": "Senha",
+    "new_password": "Nova senha",
+    "confirm_password": "Confirmar senha"
+  },
+  "reset_password": {
+    "title": "Redefinir senha",
+    "description": "Redefina sua senha",
+    "tip": "Vamos enviar um e-mail para você redefinir sua senha.",
+    "crumbs": {
+      "settings": "Configurações",
+      "security": "Segurança"
+    },
+    "buttons": {
+      "submit": "Salvar"
+    }
+  },
+  "delete_account": {
+    "title": "Excluir conta",
+    "description": "Exclua sua conta",
+    "tip": "Tem certeza de que quer excluir sua conta? Não dá para desfazer.",
+    "crumbs": {
+      "settings": "Configurações",
+      "security": "Segurança"
+    },
+    "buttons": {
+      "submit": "Excluir"
+    }
+  }
+}

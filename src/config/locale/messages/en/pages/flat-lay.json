@@ -1,0 +1,262 @@
+{
+  "metadata": {
+    "title": "AI Flat Lay Generator: Hanger, Mannequin or Model to Flat Lay",
+    "description": "Turn mannequin, hanger or worn clothing photos into top-down flat lay images. Check garment details and download product photos with a consistent layout."
+  },
+  "breadcrumb": "Flat Lay",
+  "h1": "AI Flat Lay Clothing Generator",
+  "subtitle": "Turn hanger, mannequin or model photos into flat lay clothing images with AI. Upload one garment, choose the matching input type and get a top-down presentation. Check each result against the garment before listing it.",
+  "generate_label": "Create flat lay photo",
+  "sign_in": "Sign in with email or Google. New accounts can try 1 Standard image ([[trialCredits]] trial credits). Trial credits are granted after email verification; Google sign-in counts as verified.",
+  "limit_note": "Parts your photo doesn't show, like the back of the sleeves, are drawn by AI, so compare the result with your product before you publish it.",
+  "input_notes": {
+    "worn": "We only keep the garment. The person in your photo won't appear in the result. For worn photos, a front view with the whole garment visible works best."
+  },
+  "examples": {
+    "title": "Flat Lay Examples",
+    "items": [
+      {
+        "title": "Turn mannequin photos into flat lay clothing images",
+        "body": "Mannequin photos become complete overhead flat lays. Compare the colour, print and small parts against the original.",
+        "ids": ["D15F"]
+      },
+      {
+        "title": "Turn hanger photos into flat lay clothing images",
+        "body": "This existing example shows a silk blouse converted from a hanger photo to a top-down flat lay on linen. Choose Hanger in the tool above to use this workflow. Compare the bow, buttons, lustre and curved hem with the original; AI may change these details.",
+        "ids": ["D14F"],
+        "id": "hanger-flat-lay"
+      },
+      {
+        "title": "Turn model photos into flat lay clothing images",
+        "body": "These examples start with a person wearing the garment and show the garment laid flat. Choose Worn in the tool above. Check sleeves, neckline and any area hidden by the pose; the output is reconstructed, not a measurement of fit.",
+        "ids": ["D20F", "D12F"],
+        "id": "worn-flat-lay"
+      }
+    ]
+  },
+  "best": {
+    "title": "Which Photos Work Best",
+    "intro": "One garment per photo, fully in frame, evenly lit. A sharp photo at least 800 px on its shortest side gives a sharp result.",
+    "items": [
+      {
+        "title": "Mannequin photos",
+        "body": "Shoot straight on with the whole garment visible, including the hem and both sleeves."
+      },
+      {
+        "title": "Hanger photos",
+        "body": "Hang the garment against a plain background and shoot from the front, with nothing covering it.",
+        "link": {
+          "before": " To make a top-down image, choose Hanger in ",
+          "anchor": "this flat lay tool",
+          "after": ".",
+          "url": "#garment-upload"
+        }
+      },
+      {
+        "title": "Worn photos",
+        "body": "A front view with the whole garment visible works best. Avoid crossed arms, bags or hair covering the garment, and side or back poses."
+      }
+    ]
+  },
+  "how": {
+    "title": "How to Make a Flat Lay Photo",
+    "steps": [
+      {
+        "title": "Upload your photo",
+        "description": "Pick a mannequin, hanger or worn photo of one garment. JPG, PNG or WEBP, up to 15 MB."
+      },
+      {
+        "title": "Optional: add a collar or another-angle photo",
+        "description": "Add up to two reference photos of the same garment: the inside of the collar and another angle. These do not cost extra credits. For supplementary photos, use single-item processing."
+      },
+      {
+        "title": "Choose your settings",
+        "description": "Tell us what the photo shows, then pick a background, aspect ratio, padding and whether you want a soft shadow."
+      },
+      {
+        "title": "Download",
+        "description": "Compare before and after with the slider, check the details, then download a 2048 px image."
+      }
+    ]
+  },
+  "limits": {
+    "title": "What the AI Changes and What It Keeps",
+    "paragraphs": [
+      "The AI lays your garment flat and photographs it from above. It is told to keep the color, print, logo and details you see in your photo.",
+      "Laying a garment flat means redrawing parts your photo doesn't show, like the back of the sleeves and how the fabric falls. Those parts are AI-generated, so always compare the result with your product before you publish it.",
+      "A visible neck label or an optional collar-interior photo gives the AI a reference for the real label, but small lettering may change or disappear. The output is enlarged to a 2048 px short edge; start with a sharp, evenly lit photo."
+    ]
+  },
+  "check": {
+    "title": "Check Before You Publish",
+    "intro": "Put the result next to your garment or your original photo and look at these six things.",
+    "items": [
+      {
+        "title": "Color",
+        "body": "Compare the shade in the same light. Navy, black and pastels shift most easily."
+      },
+      {
+        "title": "Print and text",
+        "body": "Logos, lettering and repeated prints should match your garment. Small text is the most likely to change."
+      },
+      {
+        "title": "Neck label",
+        "body": "Small lettering on a neck label may not be preserved. Compare the real label with the result and include a close-up in your listing when it matters."
+      },
+      {
+        "title": "Length and sleeves",
+        "body": "Laying flat redraws the garment. Check the length, sleeve length and cuffs against the real piece."
+      },
+      {
+        "title": "Buttons and pockets",
+        "body": "Count the buttons, and check that pockets, zips and seams are where they should be."
+      },
+      {
+        "title": "Hidden parts",
+        "body": "Parts your photo doesn't show, like the back of the sleeves, are drawn by AI. Check them against the garment."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing",
+    "body": "Sign in with email or Google. New accounts can try 1 Standard image with [[trialCredits]] trial credits and inspect a watermarked preview. Unlock that existing image for [[unlockPrice]], or buy a one-time credit pack for more generations and an unlocked trial image. The [[unlockPrice]] unlock adds no generation credits; neither option starts a subscription. Standard uses [[standardCredits]] credits per generation, including each retry. Failed generations return the full charge automatically.",
+    "link": "See pricing"
+  },
+  "faq": {
+    "title": "Flat Lay FAQ",
+    "items": [
+      {
+        "question": "What is a flat lay product photo?",
+        "answer": "It's a photo of a garment laid flat and shot from directly above. It shows the whole shape of the garment at once and is common on marketplaces and social shops."
+      },
+      {
+        "question": "Can I use a photo of someone wearing the garment?",
+        "answer": "Yes. Choose Worn. The person is removed and only the garment is kept. A front view with the whole garment visible works best, and results vary more than with mannequin or hanger photos."
+      },
+      {
+        "question": "Why is there no transparent background?",
+        "answer": "A flat lay's soft shadow and surface are part of what makes it look real, so the tool gives you white, light gray, light wood or linen instead."
+      },
+      {
+        "question": "Can I turn the shadow off?",
+        "answer": "Yes. Untick \"Soft shadow under the garment\" before you create the image."
+      },
+      {
+        "question": "Will the print or logo change?",
+        "answer": "The AI is told to keep the color, print, logo and text as they are. Parts your photo doesn't show are AI-generated, so check the result against your product before you publish it.",
+        "link": {
+          "url": "/help/label-or-collar-changes",
+          "label": "Check changed garment details"
+        }
+      },
+      {
+        "question": "Can I keep the real neck label, and do extra photos cost more?",
+        "answer": "Standard uses 2 credits per generation, including retries.",
+        "link": {
+          "url": "/help/fix-inside-collar",
+          "label": "See how to use an inside-collar reference"
+        }
+      },
+      {
+        "question": "Where can I compare this workflow with Photoroom?",
+        "answer": "Our guide compares Photoroom’s official documentation with this tool’s inputs, batch processing, credit packs and garment-detail checks.",
+        "link": {
+          "url": "/guides/photoroom-ghost-mannequin-alternative",
+          "label": "Read the Photoroom comparison."
+        }
+      },
+      {
+        "question": "What can I try before buying?",
+        "answer": "Sign in with email or Google. New accounts can generate 1 Standard trial image and inspect its watermarked preview before deciding to buy."
+      },
+      {
+        "question": "Why does my trial preview have a watermark?",
+        "answer": "The trial lets you inspect the generated result. A single-image purchase unlocks that image without a watermark; a credit pack unlocks your trial image and adds more generations."
+      },
+      {
+        "question": "Can I download my original trial image after paying?",
+        "answer": "Standard uses 2 credits per generation, including retries.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "See billing answers"
+        }
+      },
+      {
+        "question": "What is the difference between one image and a pack?",
+        "answer": "A single-image purchase unlocks one existing image and adds no generation credits. Packs provide 10, 40, 150, 450 or 1,200 Standard generations and unlock your existing trial image."
+      },
+      {
+        "question": "Do these purchases renew automatically?",
+        "answer": "No. Single-image unlocks and the credit packs shown here are one-time purchases. They do not start a subscription or renew automatically.",
+        "link": {
+          "url": "/help/credit-expiry-and-subscriptions",
+          "label": "Read about credit expiry and renewals"
+        }
+      },
+      {
+        "question": "What happens if generation fails?",
+        "answer": "Credits for failed generations are returned automatically. If a completed image has changed important garment details, compare it with the original before publishing and contact support for help.",
+        "link": {
+          "url": "/help/failed-generation",
+          "label": "Read about failed generations"
+        }
+      },
+      {
+        "question": "What size are the downloaded images?",
+        "answer": "The short edge is 2048 px: 1:1 downloads at 2048 × 2048, 4:5 at 2048 × 2560 and 3:4 at 2048 × 2731. Flat lays download as JPG.",
+        "link": {
+          "url": "/help/output-size",
+          "label": "See output dimensions"
+        }
+      },
+      {
+        "question": "Who can see my photos?",
+        "answer": "Only you. Uploads and results are stored privately, previews use links that expire after a few minutes, and downloads check that you're signed in to the account that made the image."
+      },
+      {
+        "question": "How does batch processing use credits?",
+        "answer": "Standard uses 2 credits per generation, including retries.",
+        "link": {
+          "url": "/help/edit-many-clothing-photos",
+          "label": "See batch upload guidance"
+        }
+      }
+    ]
+  },
+  "cross": {
+    "title": "Need a Ghost Mannequin Instead?",
+    "before": "To show the garment with a 3D worn shape instead of laid flat, try the ",
+    "anchor": "ghost mannequin generator",
+    "after": " with the same photo and credits.",
+    "url": "/ghost-mannequin"
+  },
+  "supplementary": {
+    "title": "When to add extra photos",
+    "paragraphs": [
+      "If your garment has a neck label you want to retain, photograph the inside of the collar clearly and add it as the optional neck-label photo. A label visible in the main photo is also used as a reference. Small lettering may not survive the edit.",
+      "An optional photo from another angle helps the AI understand seams, fabric and the garment’s shape. Use the same garment in similar lighting; it is a reference, not a second product to generate."
+    ]
+  },
+  "start_tasks": {
+    "title": "Start with your task"
+  },
+  "batch_note": "Batch processing supports up to 10 photos, charges credits per generation and refunds the credits for each failed image. Use single-item processing when you need supplementary photos.",
+  "task_navigation": {
+    "label": "Flat lay examples and pricing",
+    "links": [
+      {
+        "title": "Hanger to flat lay",
+        "href": "#hanger-flat-lay"
+      },
+      {
+        "title": "Worn photo to flat lay",
+        "href": "#worn-flat-lay"
+      },
+      {
+        "title": "Trial and download costs",
+        "href": "#task-pricing"
+      }
+    ]
+  },
+  "best_for": "For sellers who need top-down clothing images without setting up an overhead shoot, start with a clear mannequin, hanger or worn photo. The flat lay tool generates a laid-out garment presentation with background and spacing controls. Compare seams, proportions and labels with the original; generated fabric details may change."
+}

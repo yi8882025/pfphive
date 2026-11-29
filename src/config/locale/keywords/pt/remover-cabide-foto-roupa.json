@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "title": "Remover cabide da foto: manequim invisível ou flat lay",
+    "description": "Transforme fotos de roupas no cabide em imagens com manequim invisível ou peças estendidas em flat lay. Use IA e confira gola, estampa e formato antes de anunciar."
+  },
+  "anchor": "Remover cabide da foto de roupa",
+  "breadcrumb": "Remover cabide da foto de roupa",
+  "h1": "Da foto no cabide ao manequim invisível ou flat lay",
+  "subtitle": "Aproveite a foto da roupa no cabide para criar uma imagem de produto. Nesta página, a IA remove o suporte e dá volume à peça com efeito de manequim invisível. Para mostrar a roupa estendida e vista de cima, abra a ferramenta de flat lay. Confira gola, estampa e formato antes de publicar.",
+  "generate_label": "Remover o cabide",
+  "sections": [
+    {
+      "title": "Aproveite a foto que sua loja já tem",
+      "paragraphs": [
+        "Fotografar no cabide é prático para cadastrar uma coleção, mas o gancho, as pontas nos ombros e as sombras da parede podem distrair. Use a foto que sua loja já tem para criar uma peça com volume no manequim invisível ou uma apresentação estendida, vista de cima, no flat lay. O gerador desta página cria o manequim invisível; o link para flat lay leva à outra opção.",
+        "O efeito de manequim invisível dá estrutura à roupa. Não é só apagar um objeto ou recortar o fundo: a gola e os ombros são reconstruídos. Confira a largura, a barra e o comprimento das mangas com a peça original; a imagem gerada não substitui medidas ou uma foto real de prova."
+      ]
+    },
+    {
+      "title": "Processe suas fotos no cabide em lotes",
+      "paragraphs": [
+        "Tem uma coleção de camisetas, vestidos ou jaquetas fotografados no cabide? Processe até 10 fotos de peças por vez com as mesmas configurações."
+      ],
+      "steps": [
+        {
+          "title": "Teste uma pequena amostra primeiro",
+          "body": "Escolha algumas peças representativas, com cores, tecidos e golas diferentes. Compare os resultados com as fotos originais e as peças reais antes de processar o restante."
+        },
+        {
+          "title": "Configure o lote",
+          "body": "Entre na conta e selecione Processamento em lote. Envie até 10 fotos, com uma peça em cada imagem. Escolha Cabide e ajuste a vista, o fundo, a proporção e a margem para todo o lote. Repita as configurações nos próximos lotes e confira cada resultado, pois a IA ainda pode gerar diferenças."
+        },
+        {
+          "title": "Confira antes de baixar",
+          "body": "Compare gola, ombros, mangas, cores, estampas e fechos com as peças originais. Baixe as imagens individualmente ou juntas em Baixar imagens concluídas. Confira a qual produto cada resultado pertence antes de enviar à loja."
+        },
+        {
+          "title": "Continue com o próximo lote",
+          "body": "Para 200 fotos, organize 20 lotes de 10, além das gerações extras que decidir fazer. Peças que precisam de referência do interior da gola ou de outro ângulo devem usar Peça única."
+        }
+      ],
+      "columns": 2
+    },
+    {
+      "title": "Como os créditos são cobrados no lote",
+      "paragraphs": [
+        "Entre com e-mail ou Google. Novas contas recebem [[trialCredits]] créditos de teste para gerar [[trialImages]] imagem Standard e conferir uma prévia com marca d’água. Pague [[unlockPrice]] para desbloquear essa imagem já gerada, ou compre um pacote avulso para novas gerações e desbloquear a imagem de teste. O desbloqueio de [[unlockPrice]] não adiciona créditos; nenhuma dessas opções inicia uma assinatura.",
+        "O Padrão usa [[standardCredits]] créditos por imagem gerada. O total do lote aparece antes de começar.",
+        "Gerar cada uma de 200 imagens uma vez usa 400 créditos. Cada versão adicional usa mais [[standardCredits]] créditos. Gerações com falha devolvem os créditos; mudar uma imagem concluída exige uma nova geração.",
+        "Fotos de referência não consomem créditos extras. Adicione-as em Peça única."
+      ],
+      "items": [
+        {
+          "title": "Lote de 10 imagens",
+          "body": "20 créditos para 10 gerações no Padrão."
+        },
+        {
+          "title": "Catálogo de 200 imagens",
+          "body": "400 créditos para 20 lotes de 10, gerando cada imagem uma vez."
+        }
+      ],
+      "links": [
+        {
+          "title": "Ver pacotes avulsos de créditos",
+          "href": "/pricing"
+        }
+      ],
+      "columns": 2,
+      "id": "task-cost"
+    },
+    {
+      "title": "Uma gola bem fotografada ajuda",
+      "paragraphs": [
+        "Pendure a peça sem torcer, feche os botões e deixe espaço ao redor. Use luz suave, câmera de frente e um cabide de tamanho adequado. Se as pontas marcam o tecido, troque o suporte antes de fotografar. Para saias e calças presas por clips, confira também o cós.",
+        "A etiqueta visível na foto do cabide serve de referência, mas letras pequenas podem mudar ou desaparecer. Para mostrar a etiqueta real, acrescente uma foto do interior da gola em Peça única. Outra foto da mesma roupa, de lado ou de costas, pode mostrar detalhes ocultos. As duas referências são opcionais e não gastam créditos extras."
+      ]
+    },
+    {
+      "title": "Prepare uma imagem consistente para o catálogo",
+      "paragraphs": [
+        "Escolha branco ou cinza-claro: não há fundo transparente. Mantenha a mesma proporção e margem para a coleção não parecer fotografada em escalas diferentes. A vista de 45° está disponível no manequim invisível; a parte que a câmera não mostrou é desenhada pela IA, mesmo quando há uma referência complementar.",
+        "Antes de publicar, amplie a gola, as estampas, os fechos e as costuras. Confira se o suporte realmente desapareceu e se a etiqueta corresponde à peça. Dobras profundas e marcas do cabide podem continuar visíveis. Se precisar de uma apresentação vista de cima, o gerador flat lay aceita a mesma foto no cabide."
+      ]
+    },
+    {
+      "title": "Do cabide ao anúncio do seu brechó ou loja",
+      "paragraphs": [
+        "Para montar um catálogo de brechó, Shopee ou Instagram, aproveite a foto no cabide: escolha Cabide, vista frontal e fundo branco. Mantenha proporção e margem iguais entre as peças. Você baixa as imagens e publica na sua loja; a ferramenta não publica por você.",
+        "Antes de anunciar, confira gola, largura dos ombros, zíper, bolsos, botões e tecido. A IA pode mudar detalhes ou reconstruir partes escondidas. Mantenha fotos sem edição de etiquetas, medidas, sinais de uso e defeitos junto à apresentação editada."
+      ],
+      "links": [
+        {
+          "title": "Fotos para brechó",
+          "href": "/fotos-de-roupa-para-brecho"
+        },
+        {
+          "title": "Fotos para Shopee",
+          "href": "/fotos-de-roupa-para-shopee"
+        },
+        {
+          "title": "Fotos para Instagram",
+          "href": "/fotos-de-roupa-para-instagram"
+        }
+      ]
+    },
+    {
+      "title": "Manequim invisível ou flat lay?",
+      "paragraphs": [
+        "O gerador desta página cria uma peça com volume, sem o cabide. Se precisar da roupa estendida e vista de cima, abra o flat lay com Cabide selecionado. Os dois usam a mesma conta e o mesmo saldo. A IA redesenha a peça; não é um retoque que preserva cada pixel original."
+      ],
+      "links": [
+        {
+          "title": "Criar flat lay",
+          "href": "/flat-lay?inputType=hanger#garment-upload"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Dúvidas antes de publicar",
+    "items": [
+      {
+        "question": "Preciso comprar um manequim?",
+        "answer": "Não para esta entrada: a foto no cabide é usada como referência para criar o volume. Fotografe a peça inteira e confira o resultado."
+      },
+      {
+        "question": "Posso enviar uma foto extra da etiqueta?",
+        "answer": "Sim, no campo opcional do interior da gola. A referência e a foto de outro ângulo não cobram créditos adicionais."
+      },
+      {
+        "question": "A IA mantém o texto da etiqueta?",
+        "answer": "A etiqueta visível serve de referência, mas o texto pequeno pode mudar ou desaparecer. Compare com a etiqueta real antes de publicar."
+      },
+      {
+        "question": "Posso remover cabides de 200 fotos de roupas?",
+        "answer": "Sim, em lotes de até 10 fotos. Para 200 fotos, são 20 lotes antes de qualquer geração extra. Cada lote usa as mesmas configurações. Confira uma pequena amostra primeiro."
+      },
+      {
+        "question": "Remover o fundo já remove o cabide?",
+        "answer": "Nem sempre. O cabide pode continuar dentro da gola ou sobreposto à peça depois da remoção do fundo. Esta ferramenta remove o cabide e gera o formato de manequim invisível, reconstruindo as áreas ocultas da gola."
+      },
+      {
+        "question": "A gola, o logo e o tecido ficam exatamente iguais?",
+        "answer": "A IA pode alterar letras pequenas, cores, estampas, costuras e o formato da peça. Compare cada resultado com o produto real. Uma foto mais nítida ou uma referência pode ajudar, mas não garante uma reprodução exata."
+      },
+      {
+        "question": "Posso adicionar uma foto da etiqueta real da gola?",
+        "answer": "Sim. Em Peça única, adicione uma foto do interior da gola e, se necessário, outro ângulo da mesma peça. As referências não consomem créditos extras. Letras pequenas ainda podem mudar, por isso confira o resultado."
+      },
+      {
+        "question": "Posso apagar só o cabide sem mudar o formato da roupa?",
+        "answer": "A ferramenta cria uma imagem de manequim invisível, podendo arredondar os ombros e mudar o formato da peça. Se precisar preservar exatamente a silhueta original, use retoque manual localizado."
+      },
+      {
+        "question": "Posso usar a imagem no meu anúncio de brechó ou loja?",
+        "answer": "Compare a imagem com a peça real e confira as regras atuais do canal onde vai anunciar. A imagem editada não substitui fotos reais de etiquetas, medidas, estado e defeitos, nem garante aprovação do anúncio."
+      },
+      {
+        "question": "O que acontece se uma geração falhar?",
+        "answer": "Os créditos de uma geração marcada como falha são devolvidos. Se a imagem estiver concluída, mas você quiser outra versão, gerar novamente consome créditos. Se o status ainda não for definitivo, confira Minhas imagens para ver o resultado e o reembolso antes de enviar de novo."
+      }
+    ]
+  },
+  "related_title": "Outras formas de preparar o catálogo",
+  "task_navigation": {
+    "label": "Prepare sua foto de produto",
+    "links": [
+      {
+        "title": "Ver antes e depois",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Teste e custos",
+        "href": "#task-cost"
+      },
+      {
+        "title": "Criar flat lay",
+        "href": "/flat-lay?inputType=hanger#garment-upload"
+      }
+    ]
+  }
+}

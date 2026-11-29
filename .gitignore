@@ -1,0 +1,65 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js / build output
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# fumadocs generated
+.source/
+
+# cloudflare / opennext
+.open-next/
+.wrangler/
+wrangler.toml
+.dev.vars*
+
+# vercel
+.vercel/
+
+# env files (contain secrets: database, auth, payment, AI keys)
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# certificates / keys
+*.pem
+
+# testing
+coverage/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# full-size example images and paid-call log (scripts/make-examples.ts)
+.examples-cache/
+
+work/
+
+node_modules
+
+.next-local/
+
+.next-prodcheck/
+.next-prodcheck-webpack/

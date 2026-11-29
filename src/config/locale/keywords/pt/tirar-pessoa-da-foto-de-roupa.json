@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "title": "Tirar a pessoa da foto de roupa: da modelo ao flat lay",
+    "description": "Transforme a foto de alguém vestindo a peça num flat lay limpo. A IA tira a pessoa, mantém a roupa e estende a peça sobre um fundo liso."
+  },
+  "anchor": "Tirar a pessoa da foto de roupa",
+  "breadcrumb": "Tirar pessoa",
+  "h1": "Transforme a foto de roupa vestida em flat lay",
+  "subtitle": "Use uma foto da peça vestida para criar uma imagem só da roupa, estendida e vista de cima. Escolha branco, cinza-claro, madeira clara ou linho. A IA reconstrói áreas cobertas por braços, cabelo ou celular; compare o resultado com a peça real.",
+  "generate_label": "Tirar a pessoa",
+  "sections": [
+    {
+      "title": "Quando essa é a foto que você tem",
+      "paragraphs": [
+        "Quem vende em brechó tira a foto provando a peça. Marcas pequenas recebem fotos de uma amiga que posou com a coleção. Muitos fornecedores só mandam foto com modelo. Em todos os casos a roupa está na foto, mas o marketplace ou uma vitrine organizada precisam dela sozinha.",
+        "Recortar a pessoa na mão deixa braço na cava, pescoço e cabelo na gola. Aqui a IA tira a pessoa por completo e redesenha a peça estendida e vista de cima, então parece um flat lay de verdade, não um recorte."
+      ]
+    },
+    {
+      "title": "Quais fotos vestidas funcionam",
+      "items": [
+        {
+          "title": "Funcionam bem",
+          "body": "De frente, em pé, braços soltos ao lado do corpo e a peça inteira aparecendo, da gola até a barra."
+        },
+        {
+          "title": "Mais difíceis",
+          "body": "Braços cruzados, mãos no bolso, alça de bolsa ou cabelo comprido na frente. A IA precisa imaginar o que está por baixo, e pode não bater."
+        },
+        {
+          "title": "Melhor evitar",
+          "body": "Poses de lado ou de costas, sentada, várias pessoas na foto ou peça cortada na borda."
+        }
+      ],
+      "id": "worn-inputs"
+    },
+    {
+      "title": "Como funciona",
+      "steps": [
+        {
+          "title": "Envie a foto",
+          "body": "Escolha Vestida em “O que sua foto mostra?”. JPG, PNG ou WEBP, com pelo menos 800 px no lado menor."
+        },
+        {
+          "title": "Escolha o estilo",
+          "body": "Fundo, proporção, margem e se quer uma sombra suave sob a peça."
+        },
+        {
+          "title": "Confira e baixe",
+          "body": "Confira se há vestígios de rosto, corpo ou cabelo e compare os detalhes com a peça. Após desbloquear a imagem ou comprar um pacote, baixe esse mesmo resultado em JPG com [[outputShortEdge]] px no lado menor."
+        }
+      ]
+    },
+    {
+      "title": "O que conferir antes de anunciar",
+      "items": [
+        {
+          "title": "O que estava escondido",
+          "body": "Tudo o que os braços, o cabelo ou uma bolsa cobriam é desenhado pela IA: geralmente as laterais, a parte de dentro das mangas e a gola atrás. Compare essas áreas com a peça."
+        },
+        {
+          "title": "Tamanho e caimento",
+          "body": "O flat lay mostra a forma da peça, não como ela veste. Coloque no anúncio as medidas tiradas da peça real, como busto (axila a axila) e comprimento."
+        },
+        {
+          "title": "Etiquetas",
+          "body": "Pode aparecer uma etiqueta na gola que não estava na sua foto. Tire tudo o que a sua peça não tem antes de publicar."
+        },
+        {
+          "title": "Foto de outra pessoa",
+          "body": "Use só fotos suas ou com autorização. Tirar a pessoa da foto não muda de quem ela é."
+        }
+      ]
+    },
+    {
+      "title": "Privacidade e transparência",
+      "paragraphs": [
+        "Envie só fotos de pessoas que autorizaram e nunca fotos de crianças. Suas fotos são privadas e apagadas automaticamente em 30 dias.",
+        "Como a peça é redesenhada estendida, o que a pose escondia é gerado pela IA. Compare com a peça real antes de anunciar, principalmente as mangas e as costas."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "O rosto ou o corpo da pessoa aparecem em algum lugar?",
+        "answer": "O resultado pretendido é só a roupa, estendida. A IA pode deixar vestígios: confira se há rosto, corpo ou cabelo antes de baixar ou publicar. Sua foto original fica privada na conta até ser apagada."
+      },
+      {
+        "question": "Dá para gerar manequim invisível a partir da foto vestida?",
+        "answer": "Sim. Abra o gerador de manequim invisível e escolha Vestida para uma imagem com volume sem a pessoa. Para uma vista de cima, use flat lay. A IA gera as áreas ocultas: compare com a peça real, pois o resultado não mede o caimento."
+      },
+      {
+        "question": "Selfie no espelho funciona?",
+        "answer": "Muitas vezes sim, se o celular não cobrir a peça e ela aparecer inteira. Uma foto tirada por outra pessoa, de frente, funciona melhor."
+      },
+      {
+        "question": "Dá para manter a modelo e só trocar o fundo?",
+        "answer": "Não. Esta ferramenta sempre tira a pessoa e cria um flat lay."
+      },
+      {
+        "question": "O que inclui o teste e quanto custa baixar a imagem?",
+        "answer": "Entre com e-mail ou Google. Novas contas recebem [[trialCredits]] créditos de teste para gerar [[trialImages]] imagem Standard e conferir uma prévia com marca d’água. Pague [[unlockPrice]] para desbloquear essa imagem já gerada, ou compre um pacote avulso para novas gerações e desbloquear a imagem de teste. O desbloqueio de [[unlockPrice]] não adiciona créditos; nenhuma dessas opções inicia uma assinatura."
+      },
+      {
+        "question": "Quantos créditos custa transformar uma foto vestida?",
+        "answer": "Standard usa [[standardCredits]] créditos por imagem gerada. Cada nova versão usa mais [[standardCredits]] créditos. Gerações marcadas como falha devolvem os créditos automaticamente. Em Peça única, você pode adicionar até duas referências da mesma roupa, sem cobrança extra pelas referências."
+      }
+    ]
+  },
+  "related_title": "Outras formas de usar",
+  "task_navigation": {
+    "label": "Prepare sua foto de produto",
+    "links": [
+      {
+        "title": "Ver antes e depois",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Conferir a foto",
+        "href": "#worn-inputs"
+      },
+      {
+        "title": "Teste e custos",
+        "href": "#task-faq"
+      }
+    ]
+  },
+  "workflow_note": "Escolha a foto abaixo e entre com e-mail ou Google para gerar uma prévia Standard com marca d’água. Uma conta nova neste site recebe [[trialCredits]] créditos de teste; cada nova imagem usa [[standardCredits]]. Por [[unlockPrice]], você libera a prévia já criada, sem adicionar novas gerações."
+}

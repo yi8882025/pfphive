@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "email": "이메일",
+    "password": "비밀번호",
+    "new_password": "새 비밀번호",
+    "confirm_password": "비밀번호 확인"
+  },
+  "reset_password": {
+    "title": "비밀번호 재설정",
+    "description": "비밀번호를 재설정하세요",
+    "tip": "비밀번호 재설정 메일을 보내 드릴게요.",
+    "crumbs": {
+      "settings": "설정",
+      "security": "보안"
+    },
+    "buttons": {
+      "submit": "저장"
+    }
+  },
+  "delete_account": {
+    "title": "계정 삭제",
+    "description": "계정을 삭제합니다",
+    "tip": "정말 계정을 삭제할까요? 삭제한 계정은 되돌릴 수 없어요.",
+    "crumbs": {
+      "settings": "설정",
+      "security": "보안"
+    },
+    "buttons": {
+      "submit": "삭제"
+    }
+  }
+}

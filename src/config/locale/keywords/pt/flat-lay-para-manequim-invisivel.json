@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "title": "De flat lay para manequim invisível",
+    "description": "Dê volume à foto de roupa estendida com manequim invisível. Acrescente referências da gola e revise corte, textura e partes reconstruídas."
+  },
+  "anchor": "De flat lay para manequim invisível",
+  "breadcrumb": "De flat lay para manequim invisível",
+  "h1": "De flat lay para manequim invisível",
+  "subtitle": "Sua peça foi fotografada sobre uma mesa ou no chão? Use essa foto flat lay para criar uma apresentação com ombros arredondados e gola com profundidade, sem precisar refazer a sessão no manequim.",
+  "generate_label": "Criar manequim invisível",
+  "sections": [
+    {
+      "title": "Quando a foto estendida deixa de mostrar a estrutura",
+      "paragraphs": [
+        "O flat lay mostra bem uma estampa ou a disposição de um conjunto. Em blazers, camisas e vestidos, porém, a superfície plana esconde parte do volume que ajuda o comprador a entender o corte. Esta entrada transforma a peça estendida em uma imagem de manequim invisível, com aparência tridimensional.",
+        "Não é uma simulação precisa do caimento no corpo. A IA reconstrói a estrutura a partir da foto, e detalhes escondidos precisam ser inferidos. Use o resultado junto de medidas e imagens reais; confira especialmente lapelas, recortes, comprimento e largura dos ombros."
+      ]
+    },
+    {
+      "title": "Arrume a peça antes de fotografar",
+      "paragraphs": [
+        "Estenda uma única peça, abra as mangas sem esticar o tecido e feche os botões. Fotografe diretamente de cima, com a câmera paralela à superfície. Um ângulo inclinado encurta a barra e dificulta interpretar as proporções. Deixe a roupa inteira no quadro e evite sombras duras.",
+        "Se a gola estiver fechada ou escondida, acrescente uma foto do interior. Uma referência de outro ângulo também ajuda a mostrar a construção. Esses dois campos são opcionais e não gastam créditos adicionais. Mostre a etiqueta real na referência quando ela fizer parte da apresentação; letras pequenas ainda podem mudar."
+      ]
+    },
+    {
+      "title": "Escolha a apresentação e valide o resultado",
+      "paragraphs": [
+        "A foto de entrada já está selecionada como flat lay. Escolha a proporção, a margem e fundo branco ou cinza-claro. Não há fundo transparente. Na ferramenta de manequim invisível você também pode selecionar 45°; a IA desenha o lado que não aparece na foto, por isso uma referência lateral não dispensa conferir o produto real.",
+        "Compare estampas, botões e costuras com o original ampliado. Confira se a gola ganhou profundidade sem mudar o desenho, se a barra tem o mesmo formato e se não surgiram bolsos ou etiquetas. Quando a estrutura da peça não está clara na foto plana, uma nova tomada ou uma referência complementar pode ser mais útil do que repetir a geração."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Dúvidas antes de publicar",
+    "items": [
+      {
+        "question": "Toda roupa estendida funciona bem?",
+        "answer": "Uma foto nítida da peça inteira ajuda. Roupas estruturadas precisam de atenção extra às partes que ficaram achatadas ou escondidas."
+      },
+      {
+        "question": "Preciso acrescentar fotos da gola?",
+        "answer": "É opcional. A foto do interior da gola e outra referência de ângulo não gastam créditos adicionais e ajudam quando a entrada esconde detalhes."
+      },
+      {
+        "question": "O resultado mostra o caimento exato?",
+        "answer": "Não. O volume é reconstruído por IA. Confira com a peça real e mantenha as medidas no anúncio."
+      }
+    ]
+  },
+  "related_title": "Outras necessidades do catálogo"
+}

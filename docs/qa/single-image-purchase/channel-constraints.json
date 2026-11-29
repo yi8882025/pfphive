@@ -1,0 +1,10 @@
+{
+  "date": "2026-10-24",
+  "requestedSingleImageUSD": "0.50",
+  "waffo": {"environment": "production merchant UI", "minimumUSD": "1.00", "createdProduct": false, "checkoutAttempted": false},
+  "stripe": {"environment": "dedicated sandbox acct_1USJrDR2D23Xpi4F", "attemptedAmountUSDCents": 50, "error": "Total must convert to at least HKD 4.00; USD 0.50 converted to approximately HKD 3.92", "createdSession": false, "liveSettlementCurrencyIndependentlyVerified": false},
+  "singleImageOfferedProviders": ["paypal"],
+  "creditPackProviders": ["stripe", "paypal", "waffo"],
+  "realPaymentsPerformed": false,
+  "productionSecretsDownloaded": false
+}

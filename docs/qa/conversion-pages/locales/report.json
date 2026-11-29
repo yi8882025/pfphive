@@ -1,0 +1,113 @@
+{
+  "realPayments": 0,
+  "report": [
+    {
+      "locale": "en",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "en",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "zh",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "zh",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "es",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "es",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "pt",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "pt",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "ja",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "ja",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "vi",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "vi",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "en",
+      "route": "/ghost-mannequin",
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "route": "/pricing",
+      "width": 414,
+      "overflow": false
+    }
+  ]
+}

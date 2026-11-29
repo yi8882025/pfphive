@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "title": "Hanger Photo to Ghost Mannequin or Flat Lay: Remove the Hanger With AI",
+    "description": "Turn a photo of clothes on a hanger into a clean product image. AI removes the hanger and hook, rounds the shoulders and puts the garment on a plain background."
+  },
+  "anchor": "Remove a hanger from a photo",
+  "breadcrumb": "Remove hanger",
+  "h1": "Turn a Hanger Photo Into a Ghost Mannequin or Flat Lay Image",
+  "subtitle": "Turn hanger photos into ghost mannequin images or flat lay clothing images with AI. Upload a clear photo, choose your output and inspect the neckline, print and shape. One-time packs start at [[pack1Price]] for [[pack1Images]] Standard generations.",
+  "generate_label": "Remove the hanger",
+  "sections": [
+    {
+      "title": "Hanger Photos Are the Easiest to Take",
+      "paragraphs": [
+        "No mannequin, no overhead rig: most sellers already have a pile of photos of clothes hanging on a door, a rail or a hook on the wall. The problem is that they look like what they are. The hook sticks up, the shoulders take the shape of the hanger, and the wall behind is never quite plain.",
+        "Removing the hanger fixes the first problem. Reshaping the shoulders fixes the second, and replacing the background fixes the third. That's what this page's tool does in one step."
+      ]
+    },
+    {
+      "title": "What Changes",
+      "items": [
+        {
+          "title": "The hanger and hook",
+          "body": "The AI is instructed to remove the hanger and hook, including the part visible through the neck opening. Check for remnants or redrawn collar details in the preview."
+        },
+        {
+          "title": "The shoulders",
+          "body": "Wire and plastic hangers leave sharp corners. The AI gives the shoulders a natural rounded shape, as if the garment were worn."
+        },
+        {
+          "title": "The background",
+          "body": "The door, wall or rail is replaced with pure white or light gray, with the garment centered and evenly spaced."
+        }
+      ]
+    },
+    {
+      "title": "Process Your Hanger Photos in Batches",
+      "paragraphs": [
+        "Have a collection of shirts, dresses or jackets photographed on hangers? Process up to 10 garment photos at a time with one set of settings."
+      ],
+      "steps": [
+        {
+          "title": "Check a small sample first",
+          "body": "Start with a few representative garments. Include different colors, fabrics and necklines, then compare the results with your originals before processing the rest."
+        },
+        {
+          "title": "Set up your batch",
+          "body": "Sign in and select Batch processing. Upload up to 10 photos, with one garment in each photo. Choose Hanger, then set the view, background, aspect ratio and padding for the whole batch. Reuse those settings across batches and check every result, because AI outputs can still vary."
+        },
+        {
+          "title": "Review before downloading",
+          "body": "Compare collars, shoulders, sleeves, colors, prints and fasteners with the original garments. Download completed images individually or together using Download completed images. Keep each result matched to its original product before uploading it to your store."
+        },
+        {
+          "title": "Continue with the next batch",
+          "body": "For 200 photos, plan for 20 batches of 10, plus any additional generations you choose to make. Use Single item processing when a garment needs an inside-collar or another-angle reference."
+        }
+      ],
+      "columns": 2
+    },
+    {
+      "title": "Trial, Downloads and Batch Credits",
+      "paragraphs": [
+        "Sign in with email or Google. New accounts can try 1 Standard image with 2 trial credits and inspect a watermarked preview. Unlock that existing image for [[unlockPrice]], or buy a one-time credit pack for more generations and an unlocked trial image. The [[unlockPrice]] unlock adds no generation credits; neither option starts a subscription.",
+        "Standard uses [[standardCredits]] credits per generated image. Your batch total is shown before you start.",
+        "Generating each of 200 images once uses 400 credits. Each additional version uses another [[standardCredits]] credits. Credits are returned for failed generations; a completed image you want to change is a new generation.",
+        "Optional reference photos do not cost extra credits. Add them in Single item processing."
+      ],
+      "items": [
+        {
+          "title": "10-image batch",
+          "body": "20 credits for 10 Standard generations."
+        },
+        {
+          "title": "200-image catalog",
+          "body": "400 credits for 20 batches of 10, generating each image once."
+        }
+      ],
+      "links": [
+        {
+          "title": "View one-time credit packs",
+          "href": "/pricing"
+        }
+      ],
+      "columns": 2,
+      "id": "task-cost"
+    },
+    {
+      "title": "How to Shoot a Good Hanger Photo",
+      "steps": [
+        {
+          "title": "Hang it straight",
+          "body": "Use a plain hanger that fits the garment, do up the buttons and zips, and let it hang without twisting."
+        },
+        {
+          "title": "Keep the wall plain",
+          "body": "A light, plain door or wall works best. Move other clothes, towels and hooks out of the frame."
+        },
+        {
+          "title": "Shoot straight on",
+          "body": "Stand in front of the garment at chest height, with soft daylight from the front or side, and get the whole garment in frame."
+        }
+      ]
+    },
+    {
+      "title": "What to Check in the Result",
+      "items": [
+        {
+          "title": "Shoulders",
+          "body": "Narrow wire or plastic hangers can leave pointed shoulders in the fabric. The tool rounds the shape out, but if the bumps were deep in your photo they can still show. A wide, rounded hanger avoids it."
+        },
+        {
+          "title": "Around the hook",
+          "body": "Check the collar where the hook came through: the neckline should be closed and even on both sides."
+        },
+        {
+          "title": "Labels",
+          "body": "A visible neck label is used as a reference. Small lettering may change or disappear: compare it with the actual label before publishing."
+        },
+        {
+          "title": "Clip marks",
+          "body": "Trousers and skirts hung from clips can show small dents at the waistband. Steam them out before shooting, because they stay in the result."
+        }
+      ]
+    },
+    {
+      "title": "Remove Hangers From Jacket Photos for eBay",
+      "paragraphs": [
+        "If you photograph jackets on hangers for your eBay listings, you can use those existing photos to create a ghost mannequin view on a white background.",
+        "Start with a clear front photo of the whole jacket. Choose Hanger, a front view and a white background. Use the same aspect ratio and padding across your collection. For several jackets, Batch processing applies one set of settings to up to 10 photos.",
+        "Before uploading the results to eBay, compare the collar, shoulder width, zip, pockets, buttons and fabric with the actual jacket. AI can change these details or reconstruct areas hidden by the hanger.",
+        "Keep original photos of labels, measurements and any wear or damage alongside the edited presentation image. Download the results and upload the approved images to your listings."
+      ],
+      "links": [
+        {
+          "title": "Check eBay’s picture policy",
+          "href": "https://www.ebay.com/help/policies/listing-policies/picture-policy?id=4370"
+        }
+      ]
+    },
+    {
+      "title": "Ghost Mannequin or Flat Lay?",
+      "paragraphs": [
+        "The tool above creates a ghost mannequin image with a dimensional, worn shape. To show the garment laid flat from above, open the flat lay tool with Hanger selected. Both workflows use the same account and credit balance. Neither is selective retouching that preserves every original pixel."
+      ],
+      "links": [
+        {
+          "title": "Turn a hanger photo into a flat lay",
+          "href": "/flat-lay?inputType=hanger#garment-upload"
+        }
+      ]
+    },
+    {
+      "title": "Optional References, Angles and Backgrounds",
+      "paragraphs": [
+        "Add an inner-neck photo and a photo from another angle when the hanger hides construction details. Both references are optional and use no additional credits. They should show the same garment, with a clear view of its real neck label when one is present.",
+        "The ghost mannequin tool offers front, 45° and back views. A view your input does not show is reconstructed by AI, so verify seams, prints and shape against the garment or add a reference photo. Backgrounds are white or light gray; transparent output is not available."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Remove Hanger FAQ",
+    "items": [
+      {
+        "question": "Does it work with wooden, plastic and wire hangers?",
+        "answer": "Yes. The type of hanger doesn't matter much. What matters more is that the garment hangs straight and is fully in frame."
+      },
+      {
+        "question": "What about clip hangers for trousers and skirts?",
+        "answer": "The AI can remove clips, but pinched waistbands and hidden details need checking. Choose ghost mannequin for a dimensional garment or flat lay for a top-down presentation; compare either result with your original."
+      },
+      {
+        "question": "Will it remove wrinkles?",
+        "answer": "It may even out light creases, but it isn't meant to iron the garment, and deep folds can stay. Steaming the garment before you shoot gives the best result."
+      },
+      {
+        "question": "Is the inner neck added like on a mannequin photo?",
+        "answer": "Front views reconstruct the inside of the neckline where needed. A real label visible in your hanger photo is used as a reference, but small text may change. Add an optional inner-neck reference to show the actual garment and check the result before publishing."
+      },
+      {
+        "question": "Can I remove hangers from 200 clothing photos?",
+        "answer": "Yes, by processing them in batches of up to 10 photos. For 200 photos, that means 20 batches before any additional generations. Each batch shares one set of settings. Check a small sample before working through the collection."
+      },
+      {
+        "question": "Is removing the background enough to remove a hanger?",
+        "answer": "Not always. A hanger can remain inside the collar or overlap the garment after background removal. This tool removes the hanger and generates a ghost mannequin shape, including reconstructing hidden neckline areas."
+      },
+      {
+        "question": "Will the collar, logo and fabric stay exactly the same?",
+        "answer": "AI can change small text, colors, prints, seams and garment shape. Compare every result with the original item. A clearer input or a reference photo can help, but does not guarantee an exact match."
+      },
+      {
+        "question": "Can I add a photo of the real neck label?",
+        "answer": "Yes. Use Single item processing to add an inside-collar photo and, optionally, another angle of the same garment. These references do not cost extra credits. Small lettering may still change, so check the result."
+      },
+      {
+        "question": "Can I erase only the hanger without reshaping the clothes?",
+        "answer": "This tool creates a ghost mannequin image, which can round the shoulders and change the garment’s shape. If you need to preserve the original silhouette exactly, use selective manual retouching instead."
+      },
+      {
+        "question": "Can I use the results in my eBay listings?",
+        "answer": "Check the edited image against the actual item and eBay’s current picture policy before uploading. Keep original photos of labels, measurements, condition and flaws so buyers can assess the garment accurately."
+      },
+      {
+        "question": "What happens if a generation fails?",
+        "answer": "Credits for a generation marked as failed are returned. If the result is completed but you want a different version, generating again uses credits again. If the status is unresolved, check My images for the final result and refund status before submitting another generation."
+      }
+    ]
+  },
+  "related_title": "More ways to use it",
+  "task_navigation": {
+    "label": "Hanger photo workflow",
+    "links": [
+      {
+        "title": "View pricing",
+        "href": "/pricing"
+      },
+      {
+        "title": "See hanger before and after",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Trial and batch costs",
+        "href": "#task-cost"
+      },
+      {
+        "title": "Need a flat lay instead?",
+        "href": "/flat-lay?inputType=hanger#garment-upload"
+      },
+      {
+        "title": "Edit hanger photos in bulk",
+        "href": "/batch-clothing-photo-editor"
+      }
+    ]
+  }
+}

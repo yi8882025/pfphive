@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "title": "Clothes Color Changer: Product Photos in New Colors",
+    "description": "Change the color of clothes in product photos with AI: dresses, T-shirts, shirts and more. Pick up to six colors from a swatch photo, hex code or presets."
+  },
+  "breadcrumb": "Clothes Color Changer",
+  "h1": "AI Clothes Color Changer for Product Photos",
+  "subtitle": "Show every colorway without reshooting. Start from a ghost mannequin or flat lay result, or a product photo on a light background, pick up to six colors and get one image per color, with the background and framing unchanged.",
+  "examples": {
+    "title": "Clothing Color Change Examples",
+    "intro": "Each pair shows the source image and the same garment in a new color, made with the live tool.",
+    "before": "Source",
+    "method": {
+      "swatch": "Color from a swatch photo",
+      "hex": "Color from a hex code"
+    },
+    "items": {
+      "R1": {
+        "title": "Silk blouse in dusty rose",
+        "note": "The satin sheen and pearl buttons are kept. The bow loops and highlights are redrawn slightly differently.",
+        "alt": "Silk tie-neck blouse recolored from champagne to dusty rose"
+      },
+      "R2": {
+        "title": "Herringbone blazer in camel",
+        "note": "Buttons, pockets and cuff buttons are unchanged. The herringbone weave is redrawn coarser and looks rougher than the source.",
+        "alt": "Herringbone blazer recolored from charcoal to camel"
+      },
+      "R3": {
+        "title": "Printed T-shirt in sage green",
+        "note": "The orange print keeps its original color. Wrinkles are redrawn and the shirt is drawn slightly larger in the frame.",
+        "alt": "Printed T-shirt recolored from ivory to sage green"
+      }
+    }
+  },
+  "how": {
+    "title": "How to Change the Color of Clothes in a Photo",
+    "steps": [
+      {
+        "title": "Start from a clean image",
+        "description": "Use a ghost mannequin or flat lay result (the Change color button under it), or upload a product photo on a white or light background."
+      },
+      {
+        "title": "Choose up to six colors",
+        "description": "Upload a swatch photo for the closest match, type a hex code or pick common colors. Each color becomes its own image."
+      },
+      {
+        "title": "Check and download",
+        "description": "Compare each colorway with the real product, then download 2048 px images that match the source framing."
+      }
+    ]
+  },
+  "best": {
+    "title": "When a Color Change Works Best",
+    "intro": "The tool changes the main fabric color and keeps the rest of the image. These cases give the most reliable results.",
+    "items": [
+      {
+        "title": "Solid-color garments",
+        "body": "One main fabric color, such as a plain shirt, knit, blazer or dress. Prints, logos, buttons and zips can stay in their original colors."
+      },
+      {
+        "title": "Light, plain backgrounds",
+        "body": "Ghost mannequin and flat lay results on white or light gray are ideal: the garment is easy to separate from the background, so the color can be calibrated."
+      },
+      {
+        "title": "Colorways you really stock",
+        "body": "Use it to show colors you sell. A swatch photo of the real fabric, taken in daylight, gives the closest match."
+      }
+    ]
+  },
+  "limits": {
+    "title": "What Changes and What Stays",
+    "paragraphs": [
+      "The AI redraws the image in the new color and is told to keep the outline, folds, texture, stitching and hardware. After that, the tool measures the fabric color and moves it to your target, leaving buttons and prints alone. On a white or light gray source the background is set back to the exact original color.",
+      "It is still a generated image. Texture, small folds and fine details can change slightly, as the notes under the examples show. Calibration runs only on light, plain backgrounds and on garments with one main color; on other images the color is the AI's own and is marked as not calibrated.",
+      "A screen never shows fabric color exactly, and your photo's light affects the result. Treat each colorway as a preview to compare with the real product."
+    ]
+  },
+  "check": {
+    "title": "Check Each Colorway Before You Publish",
+    "intro": "Buyers return items whose color differs from the listing. Before you use a recolored image, compare it with the garment.",
+    "items": [
+      {
+        "title": "Color in daylight",
+        "body": "Hold the real fabric next to your screen in daylight. If the shade is off, upload a swatch photo of that fabric and try again."
+      },
+      {
+        "title": "Prints, logos and hardware",
+        "body": "Check that prints, labels, buttons and zips have the colors your product really has in that colorway."
+      },
+      {
+        "title": "Texture and shape",
+        "body": "Compare weave, knit and folds with the source image. Keep real close-up photos for fabric details buyers ask about."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing",
+    "body": "Standard uses 2 credits per generation. Each new version uses another 2 credits. Failed generations return the full charge automatically. Sign in with email or Google. New accounts can try 1 Standard image (2 trial credits).",
+    "link": "See pricing"
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How accurate is the new color?",
+        "answer": "On light, plain backgrounds the tool calibrates the fabric to your target color after the AI has drawn it. The closest match comes from a swatch photo of the real fabric. Your photo's light and your screen still affect what you see, so compare each image with the product before listing it."
+      },
+      {
+        "question": "Can I change the colour of clothes in a photo online?",
+        "answer": "Yes. Upload the photo or start from a ghost mannequin or flat lay result, pick up to six colours and download one image per colour. You need an account and credits; each colour uses the credits of one image."
+      },
+      {
+        "question": "Will prints, logos, buttons and zips change color?",
+        "answer": "Not by default: the option to keep them in their original colors is on. Turn it off if a print should change together with the fabric."
+      },
+      {
+        "question": "Can I change the color of a photo with a model or a busy background?",
+        "answer": "The tool is made for product images on light, plain backgrounds. For a mannequin, hanger or worn photo, make a ghost mannequin or flat lay image first, then change its color. Photos with people are not supported in this tool."
+      },
+      {
+        "question": "How many colors can I make at once?",
+        "answer": "Up to six per run. Each color is a separate image and uses the credits of one image."
+      },
+      {
+        "question": "What size are the downloads?",
+        "answer": "2048 px on the short edge, in the same ratio as the source image (1:1, 4:5 or 3:4), as JPG."
+      },
+      {
+        "question": "Who can see my photos?",
+        "answer": "Only you. Photos and results are stored privately and are shown to you through short-lived links; you can delete them in My images."
+      }
+    ]
+  },
+  "cross": {
+    "title": "Start With a Ghost Mannequin Image",
+    "before": "Recolors work best on clean product images. Turn a mannequin or hanger photo into one with the ",
+    "anchor": "ghost mannequin generator",
+    "after": ", then change its color.",
+    "url": "/ghost-mannequin"
+  },
+  "garments": {
+    "title": "Change the Color of a Dress, T-Shirt or Shirt",
+    "paragraphs": [
+      "Dresses: solid-color dresses recolor well, including knits and satin. On a printed dress, keep the print in its original colors, or turn that option off so the print changes with the fabric. Long dresses keep their folds and shading, so darker colors still show the drape.",
+      "T-shirts and sweatshirts: plain cotton tops are the easiest garments to recolor. By default the recolor leaves graphic prints and logos out, which suits a print sold on several shirt colors. The AI can still alter a print, so check each result.",
+      "Shirts and blouses: buttons, stitching and collars keep their original colors. Changing a shirt to white or a very pale color on a white background is the exception: the garment and background are too close to calibrate, so start from a light gray background instead."
+    ]
+  },
+  "best_for": "For clothing sellers preparing color variants from one product photo, choose a swatch, hex value or preset and generate up to six colors. This workflow suits previewing variants you can verify against actual stock. Fabric texture, shading and color may shift, so keep real color references and check every result."
+}

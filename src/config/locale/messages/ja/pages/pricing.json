@@ -1,0 +1,334 @@
+{
+  "prices_updated": "価格の最終更新日：{date}",
+  "metadata": {
+    "title": "服の商品画像AIの料金｜買い切りパック",
+    "description": "服の商品画像をAIで生成。定期契約なし、生成回数に応じた買い切り料金。Standard 10回分$2.99から。200枚分の予算も確認できます。"
+  },
+  "h1": "ゴーストマネキン・平置き・AIモデル着用画像の料金",
+  "subtitle": "[[pack1Price]]でStandardを[[pack1Images]]回生成できます。数点の出品にも新しいコレクションにも使える買い切りパック。自動更新はありません。",
+  "page": {
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "items": [
+          {
+            "title": "画像1枚",
+            "description": "この作成済み画像を透かしなしで利用できます。新しい画像の生成回数は含みません。",
+            "interval": "one-time",
+            "amount": 50,
+            "currency": "USD",
+            "price": "[[unlockPrice]]",
+            "is_featured": false,
+            "features": [
+              "この作成済み画像を透かしなしで利用できます。新しい画像の生成回数は含みません。"
+            ],
+            "button": {
+              "title": "画像1枚を解除"
+            },
+            "product_id": "single-image",
+            "product_name": "Unlock 1 existing Standard image (no generation credits)",
+            "credits": 0,
+            "valid_days": 0,
+            "group": "image-unlock",
+            "payment_providers": ["paypal"]
+          },
+          {
+            "title": "スターター",
+            "description": "まずは数点の商品で試したい方に。",
+            "interval": "one-time",
+            "amount": 299,
+            "currency": "USD",
+            "price": "[[pack1Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "Standard [[pack1Images]]回生成",
+              "有効期間[[pack1Days]]日",
+              "ゴーストマネキン・平置き両方に使える"
+            ],
+            "button": {
+              "title": "[[pack1Images]]回分を購入"
+            },
+            "product_id": "credits-20",
+            "product_name": "Standard画像[[pack1Images]]枚（[[pack1Credits]]クレジット）",
+            "credits": 20,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "ストア",
+            "description": "新しいコレクションや小さなショップに。",
+            "interval": "one-time",
+            "amount": 699,
+            "currency": "USD",
+            "price": "[[pack2Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "Standard [[pack2Images]]回生成",
+              "有効期間[[pack2Days]]日",
+              "ゴーストマネキン・平置き両方に使える"
+            ],
+            "button": {
+              "title": "[[pack2Images]]回分を購入"
+            },
+            "product_id": "credits-60",
+            "product_name": "Standard画像[[pack2Images]]枚（[[pack2Credits]]クレジット）",
+            "credits": 80,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "カタログ",
+            "description": "商品数が多く、新作を頻繁に出すショップに。",
+            "interval": "one-time",
+            "amount": 1499,
+            "currency": "USD",
+            "price": "[[pack3Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "Standard [[pack3Images]]回生成",
+              "有効期間[[pack3Days]]日",
+              "ゴーストマネキン・平置き両方に使える"
+            ],
+            "button": {
+              "title": "[[pack3Images]]回分を購入"
+            },
+            "product_id": "credits-150",
+            "product_name": "Standard画像[[pack3Images]]枚（[[pack3Credits]]クレジット）",
+            "credits": 300,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "スタジオ",
+            "description": "定期的な新商品追加や拡大するカタログに。",
+            "interval": "one-time",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "",
+            "is_featured": true,
+            "features": [
+              "Standard [[pack4Images]]回生成",
+              "有効期間[[pack4Days]]日",
+              "ゴーストマネキン・平置き両方に使える"
+            ],
+            "button": {
+              "title": "[[pack4Images]]回分を購入"
+            },
+            "product_id": "credits-900",
+            "product_name": "[[pack4Images]] Standard images ([[pack4Credits]] credits)",
+            "credits": 900,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "まとめ買いにおすすめ"
+          },
+          {
+            "title": "ビジネス",
+            "description": "大量の商品画像やカタログ全体の更新に。",
+            "interval": "one-time",
+            "amount": 9999,
+            "currency": "USD",
+            "price": "[[pack5Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "Standard [[pack5Images]]回生成",
+              "有効期間[[pack5Days]]日",
+              "ゴーストマネキン・平置き両方に使える"
+            ],
+            "button": {
+              "title": "[[pack5Images]]回分を購入"
+            },
+            "product_id": "credits-2400",
+            "product_name": "[[pack5Images]] Standard images ([[pack5Credits]] credits)",
+            "credits": 2400,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "1枚あたり最安"
+          },
+          {
+            "title": "Starter",
+            "description": "毎月少量の新商品に。",
+            "interval": "month",
+            "amount": 999,
+            "currency": "USD",
+            "price": "$9.99",
+            "unit": "/月",
+            "is_featured": false,
+            "features": [
+              "最大 60 枚のベーシック画像、または 30 枚のスタンダード画像",
+              "ゴーストマネキンと平置きに対応",
+              "各支払い済み期間の終了時に失効",
+              "ベーシック：1 クレジット · スタンダード：2 クレジット"
+            ],
+            "button": {
+              "title": "申し込む"
+            },
+            "product_id": "starter-monthly",
+            "product_name": "Starter Monthly",
+            "plan_name": "Starter",
+            "credits": 60,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          },
+          {
+            "title": "Store",
+            "description": "定期的に新商品を出すショップに。",
+            "interval": "month",
+            "amount": 1999,
+            "currency": "USD",
+            "price": "$19.99",
+            "unit": "/月",
+            "is_featured": true,
+            "features": [
+              "最大 160 枚のベーシック画像、または 80 枚のスタンダード画像",
+              "ゴーストマネキンと平置きに対応",
+              "各支払い済み期間の終了時に失効",
+              "ベーシック：1 クレジット · スタンダード：2 クレジット"
+            ],
+            "button": {
+              "title": "申し込む"
+            },
+            "product_id": "store-monthly",
+            "product_name": "Store Monthly",
+            "plan_name": "Store",
+            "credits": 160,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"],
+            "label": "おすすめ"
+          },
+          {
+            "title": "Catalog",
+            "description": "更新の多い商品カタログに。",
+            "interval": "month",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "/月",
+            "is_featured": false,
+            "features": [
+              "最大 400 枚のベーシック画像、または 200 枚のスタンダード画像",
+              "ゴーストマネキンと平置きに対応",
+              "各支払い済み期間の終了時に失効",
+              "ベーシック：1 クレジット · スタンダード：2 クレジット"
+            ],
+            "button": {
+              "title": "申し込む"
+            },
+            "product_id": "catalog-monthly",
+            "product_name": "Catalog Monthly",
+            "plan_name": "Catalog",
+            "credits": 400,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          }
+        ]
+      }
+    }
+  },
+  "credits": {
+    "title": "課金の補足",
+    "paragraphs": [
+      "アカウントではクレジットを記録します。Standard生成1回は[[standardCredits]]クレジット、別バージョンも追加で[[standardCredits]]クレジットを使います。生成失敗時は全額自動返還。各パックは購入から[[pack1Days]]日間有効です。新規アカウントは試用分を先に使い、既存アカウントのルールは変わりません。"
+    ]
+  },
+  "trial": {
+    "title": "自分の衣類写真で試す",
+    "paragraphs": [
+      "メールアドレスまたはGoogleでログイン。メール認証後（Googleログインは認証済み扱い）、新規アカウントはStandardを1回試し、透かし付きプレビューを確認できます。PayPalで[[unlockPrice]]を支払うとその画像を解除できます。生成回数は増えません。",
+      "パック購入では生成回数が増え、試用画像も解除されます。透かしなしプレビューと短辺2048 pxのダウンロードを利用できます。"
+    ],
+    "trial_fallback": "メールアドレスまたはGoogleでログイン。メール認証後（Googleログインは認証済み扱い）、新規アカウントはStandardを1回試し、透かし付きプレビューを確認できます。PayPalで[[unlockPrice]]を支払うとその画像を解除できます。生成回数は増えません。"
+  },
+  "refunds": {
+    "title": "失敗した画像と返金",
+    "paragraphs": [
+      "画像の作成に失敗した場合や処理できなかった場合、生成回数は自動で残高に戻ります。申請は不要です。",
+      "画像はできたものの使えない場合（柄が変わった、マネキンの一部が残っているなど）は、その画像を添えてご連絡ください。確認いたします。ダウンロードして使った画像の生成回数は返却していません。"
+    ]
+  },
+  "payment": {
+    "title": "お支払い",
+    "paragraphs": [
+      "決済画面で利用可能な支払い方法を選択してください。パックは買い切りで、自動更新はありません。",
+      "価格は米ドルで、適用税は含まれていません。税額と最終合計は決済画面に表示されます。支払い確認後に生成回数が付与されます。"
+    ]
+  },
+  "faq": {
+    "title": "料金のよくある質問",
+    "items": [
+      {
+        "question": "購入前に何を試せますか？",
+        "answer": "メールアドレスまたはGoogleでログインすると、新規アカウントはStandard画像を1枚試せます。透かし付きのプレビューを確認してから購入を判断できます。"
+      },
+      {
+        "question": "試用プレビューに透かしがあるのはなぜですか？",
+        "answer": "試用では生成結果を確認できます。1枚の購入はその画像の透かしを解除し、パック購入は試用画像の解除と生成回数の追加を行います。"
+      },
+      {
+        "question": "支払い後、元の試用画像を直接ダウンロードできますか？",
+        "answer": "はい。支払い確認後、「マイ画像」で同じ画像を開くと、透かしなしの元画像をダウンロードできます。再生成は不要です。"
+      },
+      {
+        "question": "1枚の解除とパックの違いは何ですか？",
+        "answer": "単体購入は生成済み画像1枚のロック解除のみで、生成回数は増えません。パックは10・40・150・450・1,200枚分のStandard生成と、既存の試用画像のロック解除を含みます。"
+      },
+      {
+        "question": "自動更新されますか？",
+        "answer": "いいえ。表示している画像単体の解除とパックは買い切りです。定期契約や自動更新は始まりません。"
+      },
+      {
+        "question": "購入した生成回数はいつ失効しますか？",
+        "answer": "各パックは購入から[[pack1Days]]日間有効です。追加購入で残高は増えますが、以前の購入分の期限は延びません。試用分の期限はアカウントで確認できます。"
+      },
+      {
+        "question": "作り直すと生成回数をもう1回使いますか？",
+        "answer": "はい。完成した結果の別バージョンを生成すると、さらに1回分を使います。失敗と判定された生成は自動で残高に戻ります。"
+      },
+      {
+        "question": "1回のバッチで何枚処理できますか？",
+        "answer": "同じ設定で最大10枚です。200枚なら、追加の作り直しを除いて20回に分けます。補助の参照写真を使う場合は単体処理を選んでください。"
+      },
+      {
+        "question": "衣類写真200枚には何を買えばよいですか？",
+        "answer": "同じアカウントでCatalog（150回）、Store（40回）、Starter（10回）をそれぞれ1パック購入する方法をおすすめします。Standard計200回、税別合計{budget200Price}です。10枚ずつ20回に分け、作り直し分は別途見込んでください。"
+      },
+      {
+        "question": "支払い履歴と領収書はどこにありますか？",
+        "answer": "アカウントの支払いページで購入履歴と利用可能な請求書リンクを確認できます。確認が遅れている場合は、新たに注文する前に支払い結果を再確認してください。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "パックを比較",
+    "pack": "パック",
+    "standard": "Standard生成回数",
+    "modes": "モード",
+    "validity": "有効期間",
+    "scenario": "用途",
+    "expiry": "{days}日間",
+    "both": "Standard",
+    "starter": "日常の商品写真",
+    "store": "新コレクション",
+    "catalog": "大規模カタログ"
+  },
+  "value": {
+    "saving": "[[pack3Price]]パックより生成1回あたり約{percent}%お得",
+    "same": "すべて同じStandard品質です。大容量パックは生成1回あたりの料金が下がります。"
+  },
+  "budget": {
+    "title": "衣類写真の予算例",
+    "photos": "各1回生成する写真数",
+    "purchase": "おすすめの購入方法",
+    "total": "合計（米ドル・税別）",
+    "included": "含まれる生成回数",
+    "note": "写真1枚につきStandardを1回生成する予算です。別バージョンは追加で1回分を使い、全結果が出品に使えるとは限りません。同じアカウントで各パックを別々に購入すると残高が合算されます。有効期限は購入ごとに維持されます。"
+  },
+  "generation_note": "別バージョンの生成には1回分を使います。生成に失敗した場合、その回数分は自動で残高に戻ります。"
+}

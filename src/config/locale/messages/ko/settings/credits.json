@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "transaction_no": "거래 번호",
+    "description": "내용",
+    "type": "유형",
+    "scene": "사용처",
+    "credits": "크레딧",
+    "expires_at": "만료일",
+    "created_at": "생성일",
+    "action": "작업",
+    "trial_description": "체험 크레딧",
+    "refund_description": "결제 환불로 회수된 미사용 크레딧"
+  },
+  "list": {
+    "title": "크레딧 내역",
+    "tabs": {
+      "all": "전체",
+      "grant": "지급",
+      "consume": "사용"
+    }
+  },
+  "view": {
+    "title": "크레딧 잔액",
+    "buttons": {
+      "purchase": "크레딧 구매"
+    }
+  }
+}

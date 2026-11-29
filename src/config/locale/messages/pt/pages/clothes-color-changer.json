@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "title": "Trocar a cor da roupa em fotos de produto",
+    "description": "Troque a cor da roupa nas suas fotos de produto com IA. Escolha até seis cores com uma foto de amostra, código hex ou cores comuns e receba uma imagem por cor."
+  },
+  "breadcrumb": "Trocar cor de roupa",
+  "h1": "Trocar a cor da roupa com IA em fotos de produto",
+  "subtitle": "Mostre todas as cores sem fotografar de novo. Comece de uma imagem de manequim invisível ou flat lay, ou de uma foto de produto com fundo claro, escolha até seis cores e receba uma imagem por cor, com o mesmo fundo e enquadramento.",
+  "examples": {
+    "title": "Exemplos de troca de cor de roupa",
+    "intro": "Cada par mostra a imagem de origem e a mesma peça em uma nova cor, feita com a ferramenta real.",
+    "before": "Origem",
+    "method": {
+      "swatch": "Cor de uma foto de amostra",
+      "hex": "Cor de um código hex"
+    },
+    "items": {
+      "R1": {
+        "title": "Blusa de seda em rosa antigo",
+        "note": "O brilho acetinado e os botões de pérola foram mantidos. As alças do laço e os reflexos foram redesenhados com pequenas diferenças.",
+        "alt": "Blusa de seda com laço trocada de champanhe para rosa antigo"
+      },
+      "R2": {
+        "title": "Blazer espinha de peixe em caramelo",
+        "note": "Botões, bolsos e botões da manga não mudaram. A espinha de peixe foi redesenhada mais grossa e parece mais áspera que na origem.",
+        "alt": "Blazer espinha de peixe trocado de grafite para caramelo"
+      },
+      "R3": {
+        "title": "Camiseta estampada em verde-sálvia",
+        "note": "A estampa laranja manteve a cor original. As dobras foram redesenhadas e a camiseta aparece um pouco maior no enquadramento.",
+        "alt": "Camiseta estampada trocada de marfim para verde-sálvia"
+      }
+    }
+  },
+  "how": {
+    "title": "Como trocar a cor da roupa em uma foto",
+    "steps": [
+      {
+        "title": "Comece com uma imagem limpa",
+        "description": "Use um resultado de manequim invisível ou flat lay (botão Trocar cor abaixo do resultado) ou envie uma foto de produto com fundo branco ou claro."
+      },
+      {
+        "title": "Escolha até seis cores",
+        "description": "Envie uma foto de amostra para a cor mais próxima, digite um código hex ou escolha cores comuns. Cada cor gera a própria imagem."
+      },
+      {
+        "title": "Confira e baixe",
+        "description": "Compare cada cor com o produto real e baixe imagens de 2048 px com o mesmo enquadramento da origem."
+      }
+    ]
+  },
+  "best": {
+    "title": "Quando a troca de cor funciona melhor",
+    "intro": "A ferramenta muda a cor do tecido principal e mantém o resto da imagem. Estes casos dão os resultados mais confiáveis.",
+    "items": [
+      {
+        "title": "Peças de uma cor só",
+        "body": "Um tecido principal de uma cor, como camisa lisa, tricô, blazer ou vestido. Estampas, logos, botões e zíperes podem ficar na cor original."
+      },
+      {
+        "title": "Fundos claros e lisos",
+        "body": "Imagens de manequim invisível e flat lay em branco ou cinza-claro são ideais: a peça se separa fácil do fundo e a cor pode ser calibrada."
+      },
+      {
+        "title": "Cores que você vende de verdade",
+        "body": "Use para mostrar as cores do seu estoque. Uma foto de amostra do tecido real, com luz do dia, dá a cor mais próxima."
+      }
+    ]
+  },
+  "limits": {
+    "title": "O que muda e o que fica",
+    "paragraphs": [
+      "A IA redesenha a imagem na nova cor com a instrução de manter contorno, dobras, textura, costuras e aviamentos. Depois, a ferramenta mede a cor do tecido e ajusta para a cor escolhida, sem mexer em botões e estampas. Se a origem tem fundo branco ou cinza-claro, o fundo volta exatamente à cor original.",
+      "Continua sendo uma imagem gerada. Textura, dobras pequenas e detalhes finos podem mudar um pouco, como mostram as notas dos exemplos. A calibração só acontece em fundos claros e lisos e em peças com uma cor principal; nas outras imagens a cor é a da IA e aparece como não calibrada.",
+      "Nenhuma tela mostra a cor do tecido com exatidão, e a luz da sua foto afeta o resultado. Trate cada cor como uma prévia para comparar com o produto real."
+    ]
+  },
+  "check": {
+    "title": "Confira cada cor antes de anunciar",
+    "intro": "Compradores devolvem peças com cor diferente do anúncio. Antes de usar uma imagem com a cor trocada, compare com a peça.",
+    "items": [
+      {
+        "title": "Cor na luz do dia",
+        "body": "Coloque o tecido real ao lado da tela, na luz do dia. Se o tom não bater, envie uma foto de amostra desse tecido e tente de novo."
+      },
+      {
+        "title": "Estampas, logos e aviamentos",
+        "body": "Confira se estampas, etiquetas, botões e zíperes têm as cores reais dessa variação."
+      },
+      {
+        "title": "Textura e forma",
+        "body": "Compare trama, tricô e dobras com a imagem de origem. Mantenha fotos reais de detalhe do tecido."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Preços",
+    "body": "Standard usa 2 créditos por imagem. Cada nova versão usa mais 2 créditos. Gerações com falha devolvem toda a cobrança automaticamente. Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard (2 créditos de teste).",
+    "link": "Ver preços"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "A nova cor fica fiel?",
+        "answer": "Em fundos claros e lisos, a ferramenta calibra o tecido para a cor escolhida depois que a IA desenha. A cor mais próxima vem de uma foto de amostra do tecido real. A luz da sua foto e a sua tela ainda influenciam, então compare cada imagem com o produto antes de anunciar."
+      },
+      {
+        "question": "Posso trocar a cor da roupa em uma foto online?",
+        "answer": "Sim. Envie a foto ou comece de um resultado de manequim invisível ou flat lay, escolha até seis cores e baixe uma imagem por cor. É preciso ter conta e créditos; cada cor usa os créditos de uma imagem."
+      },
+      {
+        "question": "Estampas, logos, botões e zíperes mudam de cor?",
+        "answer": "Por padrão, não: a opção de manter a cor original vem ligada. Desligue se a estampa deve mudar junto com o tecido."
+      },
+      {
+        "question": "Posso trocar a cor em foto com modelo ou fundo poluído?",
+        "answer": "A ferramenta foi feita para imagens de produto com fundo claro e liso. Para foto em manequim, cabide ou vestida, crie primeiro uma imagem de manequim invisível ou flat lay e depois troque a cor. Fotos com pessoas não são aceitas nesta ferramenta."
+      },
+      {
+        "question": "Quantas cores posso criar de uma vez?",
+        "answer": "Até seis por vez. Cada cor é uma imagem separada e usa os créditos de uma imagem."
+      },
+      {
+        "question": "Qual o tamanho dos downloads?",
+        "answer": "2048 px no lado menor, na mesma proporção da origem (1:1, 4:5 ou 3:4), em JPG."
+      },
+      {
+        "question": "Quem pode ver minhas fotos?",
+        "answer": "Só você. Fotos e resultados ficam guardados de forma privada e aparecem para você por links de curta duração; você pode apagar em Minhas imagens."
+      }
+    ]
+  },
+  "cross": {
+    "title": "Comece com uma imagem de manequim invisível",
+    "before": "A troca de cor funciona melhor em imagens de produto limpas. Transforme uma foto em manequim ou cabide com o ",
+    "anchor": "gerador de manequim invisível",
+    "after": " e depois troque a cor.",
+    "url": "/ghost-mannequin"
+  },
+  "garments": {
+    "title": "Trocar a cor de um vestido, camiseta ou camisa",
+    "paragraphs": [
+      "Vestidos: vestidos lisos trocam bem de cor, inclusive tricô e cetim. Em um vestido estampado, mantenha a estampa nas cores originais ou desligue essa opção para a estampa mudar junto com o tecido. Vestidos longos mantêm dobras e sombras, então cores escuras ainda mostram o caimento.",
+      "Camisetas e moletons: peças lisas de algodão são as mais fáceis de trocar de cor. Estampas e logos ficam como estão por padrão, que é o que você quer quando vende a mesma estampa em várias cores de camiseta.",
+      "Camisas e blusas: botões, costuras e golas mantêm a cor original. A exceção é trocar uma camisa para branco ou um tom muito claro em fundo branco: peça e fundo ficam próximos demais para calibrar, então comece de uma imagem com fundo cinza-claro."
+    ]
+  },
+  "best_for": "Para preparar variações de cor a partir de uma foto de produto, escolha uma amostra, valor hexadecimal ou predefinição e gere até seis cores. É útil para visualizar variações que possam ser conferidas com o estoque real. Textura, sombras e cor podem mudar; mantenha referências reais e revise cada resultado."
+}

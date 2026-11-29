@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "title": "Before and After Examples: Ghost Mannequin and Flat Lay",
+    "description": "Untouched before and after results: mannequin, hanger, flat lay and worn photos turned into ghost mannequin and flat lay product images."
+  },
+  "breadcrumb": "Examples",
+  "h1": "Before and after examples",
+  "intro": "Compare original photos with ghost mannequin and flat lay results. Open an image to inspect the details.",
+  "filter_tool": "Result",
+  "filter_input": "Original photo",
+  "all": "All",
+  "count": "{count} examples",
+  "empty": "No example matches this combination yet.",
+  "try": "Try this tool",
+  "known_issue": {
+    "title": "Check the neck before you publish",
+    "body": "When a mannequin or person hides the inside of the neck, the AI reconstructs it. It can invent a label, remove an original one or change its lettering. The image notes identify observed differences. Add a photo of the inside of the collar as an extra reference, and compare every result with your garment."
+  },
+  "filter_category": "Garment category",
+  "categories": {
+    "t-shirt": "T-shirt",
+    "hoodie": "Hoodie",
+    "denim-jacket": "Denim jacket",
+    "dress": "Dress",
+    "jeans": "Jeans",
+    "knit-sweater": "Knit sweater",
+    "polo": "Polo",
+    "button-down-shirt": "Button-down shirt",
+    "other": "Other garments",
+    "puffer-jacket": "Puffer jacket",
+    "trench-coat": "Trench coat",
+    "cardigan": "Cardigan",
+    "shorts": "Shorts",
+    "skirt": "Skirt",
+    "romper": "Baby romper",
+    "tank-top": "Tank top",
+    "joggers": "Joggers",
+    "sweatshirt": "Sweatshirt",
+    "blazer": "Blazers",
+    "silk-blouse": "Silk blouses",
+    "leather-jacket": "Leather jackets",
+    "knit-dress": "Knit dresses",
+    "waistcoat": "Waistcoats",
+    "jumpsuit": "Jumpsuits",
+    "track-top": "Track tops",
+    "tunic": "Tunics"
+  },
+  "interaction": {
+    "original": "Original",
+    "ghost": "Ghost mannequin",
+    "flatlay": "Flat lay",
+    "angle": "45° view",
+    "result": "Result",
+    "choose_garment": "Choose a garment",
+    "same_garment": "Compare the same garment",
+    "stages": "Image stages",
+    "open": "View {id} full screen",
+    "close": "Close viewer",
+    "previous": "Previous example",
+    "next": "Next example",
+    "zoom_in": "Zoom in",
+    "zoom_out": "Zoom out",
+    "zoom_hint": "Double-click to zoom. Move over the image to inspect details.",
+    "back": "Back view"
+  },
+  "filter_background": "Result background",
+  "comparison": {
+    "title": "Compare basic and standard",
+    "body": "Each pair uses the same fixed input, prompt and settings; only the requested resolution changes from 1K to 2K. These are separate AI generations, so details can differ. The web images are resized to at most 1024 px; standard is not always visibly better."
+  },
+  "backgrounds": {
+    "white": "White",
+    "lightgray": "Light gray",
+    "wood": "Light wood",
+    "linen": "Linen"
+  },
+  "v3": {
+    "title": "Ghost mannequin comparisons · V1–V8",
+    "intro": "Compare each original with its Standard 2K ghost mannequin result. Open the full image or inspect the close-ups.",
+    "disclosure": "",
+    "settings": "Ghost mannequin · Front · White · 1:1 · Standard padding",
+    "view_all": "View all examples",
+    "filter": "Batch",
+    "v3": "Latest examples · V1–V8",
+    "historical": "Earlier examples",
+    "original_detail": "Original detail",
+    "result_detail": "Result detail",
+    "cases": {
+      "V1": {
+        "garment": "Sage pullover hoodie",
+        "detail": "Hood opening and drawstrings",
+        "note": "The hanger is removed. The hood opening is wider and its inner folds are reconstructed. Drawstring knots look larger; pocket shape, cuffs and creases shift. The green looks slightly brighter and the fabric texture softer. No readable label or lettering is visible in either image."
+      },
+      "V2": {
+        "garment": "White cotton shirt",
+        "detail": "Collar and blank neck patch",
+        "note": "The white hanger is removed and the shirt looks cooler and brighter. The collar is more open; the blank inner-neck patch changes size. The chest pocket, hem curve and sleeve creases shift. Six visible front buttons remain, but their spacing changes. Fine weave fidelity cannot be confirmed from these images."
+      },
+      "V3": {
+        "garment": "Straight-leg blue jeans",
+        "detail": "Waistband and pocket stitching",
+        "note": "The jeans become narrower and more upright, especially at the hips and lower legs. The waistband opening is reconstructed; pocket curves, belt loops, stitching and faded areas shift. The brass button looks simpler and the denim grain changes. No readable branding is visible, so label fidelity cannot be assessed."
+      },
+      "V4": {
+        "garment": "Geometric-print T-shirt",
+        "detail": "Three-shape chest print",
+        "note": "The three shapes remain in the same left-to-right order, but their spacing, proportions and position on the chest shift; the rectangle edge bends slightly. The print looks more saturated. The collar opening is reconstructed, the body narrows, and sleeves, hem and wrinkles change. Fabric texture is smoother; there is no lettering to assess."
+      },
+      "V5": {
+        "garment": "Cable-knit sweater",
+        "detail": "Cable-knit texture",
+        "note": "The mannequin and stand are removed. The cable pattern is recognizable, but braid shapes, stitch spacing, sleeve volume and gathers above the hem change. The cream appears brighter and the knit more pronounced. The hidden inner collar is reconstructed without a visible label; those unseen details cannot be verified against the original."
+      },
+      "V6": {
+        "garment": "Terracotta belted dress",
+        "detail": "Waist tie and gathers",
+        "note": "The dress form and stand are removed. Fabric is invented across the previously hidden back neckline, and the V-neck outline changes. The tie loops and ends, waist gathers and hem curve shift. The terracotta looks brighter and more orange; the linen texture is re-rendered. No original neck label is visible, so its absence in the result cannot be verified."
+      },
+      "V7": {
+        "garment": "Sheer lace blouse",
+        "detail": "Lace openings and transparency",
+        "note": "Difficult case: the hanger is removed, but floral repeats, mesh openings and scalloped edges are redrawn. The neckline, sleeves, waist and folds change. The ivory is brighter and parts of the lace look denser; the different backgrounds prevent a reliable opacity comparison. Do not use this result as an exact reference for lace pattern or transparency. No label or text is visible."
+      },
+      "V8": {
+        "garment": "Pleated burgundy skirt",
+        "detail": "Waistband and pleats",
+        "note": "The flat waistband becomes an open, rounded waist. Pleat spacing and direction are regularized, several broad folds disappear, and the skirt outline and hem change. The burgundy looks deeper and the fabric highlights and texture shift. The inner waistband is reconstructed; hidden labels or fastenings cannot be checked from this original."
+      }
+    },
+    "attempt": "Attempt {n} of {total}"
+  }
+}

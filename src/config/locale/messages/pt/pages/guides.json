@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "title": "Guias de fotos de roupas",
+    "description": "Aprenda a fotografar para manequim invisível e flat lay e confira as exigências de Shopify, Etsy e Amazon."
+  },
+  "h1": "Guias de fotos para sua loja de roupas",
+  "intro": "Prepare a foto, escolha o estilo e confira as regras de cada canal de venda.",
+  "read": "Ler o guia",
+  "breadcrumb": "Guias",
+  "updated": "Última atualização:",
+  "more": "Mais guias",
+  "related": "Usos relacionados",
+  "tools": {
+    "ghost": "Testar o gerador de manequim invisível",
+    "flatlay": "Testar o gerador de flat lay"
+  },
+  "items": {
+    "ghost-mannequin-vs-flat-lay": {
+      "title": "Manequim invisível ou flat lay: qual foto usar?",
+      "ctaTitle": "Crie os dois com as fotos que já tem",
+      "ctaBody": "Envie a foto de uma peça e crie manequim invisível ou flat lay com o mesmo fundo, proporção e margem."
+    },
+    "how-to-photograph-clothes-for-ghost-mannequin": {
+      "title": "Como fotografar roupas para manequim invisível",
+      "ctaTitle": "Vamos testar sua foto?",
+      "ctaBody": "Envie uma foto no manequim, no cabide ou em flat lay e compare o resultado com a original."
+    },
+    "clothing-product-photo-requirements": {
+      "title": "Fotos de roupa: regras de Shopify, Etsy e Amazon",
+      "ctaTitle": "Exporte no tamanho da sua loja",
+      "ctaBody": "Escolha fundo, proporção e margem para criar imagens de 2048 px consistentes em todo o catálogo."
+    },
+    "how-to-shoot-clothing-flat-lay": {
+      "title": "Como fotografar roupas em flat lay em casa",
+      "ctaTitle": "A peça não fica plana?",
+      "ctaBody": "Envie uma foto no manequim, no cabide ou vestida e gere uma vista de cima com fundo limpo."
+    },
+    "clothing-product-photography-cost": {
+      "title": "Quanto custa fotografar roupas para uma loja?",
+      "ctaTitle": "Teste suas próprias fotos primeiro",
+      "ctaBody": "Envie uma foto no manequim, no cabide ou em flat lay e veja o resultado antes de contratar a sessão."
+    }
+  }
+}

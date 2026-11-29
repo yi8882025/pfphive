@@ -1,0 +1,73 @@
+[
+  {
+    "path": "/zh/remove-hanger",
+    "status": 200,
+    "h1": 1,
+    "metaKeywords": false,
+    "canonical": ["https://www.ghostmannequintool.com/zh/remove-hanger"],
+    "hreflang": 6,
+    "titleChars": 10,
+    "descriptionChars": 56,
+    "hubLinked": true,
+    "footerLinked": true,
+    "guides": []
+  },
+  {
+    "path": "/es/quitar-percha-foto-ropa",
+    "status": 200,
+    "h1": 1,
+    "metaKeywords": false,
+    "canonical": [
+      "https://www.ghostmannequintool.com/es/quitar-percha-foto-ropa"
+    ],
+    "hreflang": 6,
+    "titleChars": 36,
+    "descriptionChars": 132,
+    "hubLinked": true,
+    "footerLinked": true,
+    "guides": []
+  },
+  {
+    "path": "/pt/remover-cabide-foto-roupa",
+    "status": 200,
+    "h1": 1,
+    "metaKeywords": false,
+    "canonical": [
+      "https://www.ghostmannequintool.com/pt/remover-cabide-foto-roupa"
+    ],
+    "hreflang": 6,
+    "titleChars": 31,
+    "descriptionChars": 142,
+    "hubLinked": true,
+    "footerLinked": true,
+    "guides": []
+  },
+  {
+    "path": "/ja/remove-hanger",
+    "status": 200,
+    "h1": 1,
+    "metaKeywords": false,
+    "canonical": ["https://www.ghostmannequintool.com/ja/remove-hanger"],
+    "hreflang": 6,
+    "titleChars": 15,
+    "descriptionChars": 60,
+    "hubLinked": true,
+    "footerLinked": true,
+    "guides": []
+  },
+  {
+    "path": "/pt/flat-lay-para-manequim-invisivel",
+    "status": 200,
+    "h1": 1,
+    "metaKeywords": false,
+    "canonical": [
+      "https://www.ghostmannequintool.com/pt/flat-lay-para-manequim-invisivel"
+    ],
+    "hreflang": 7,
+    "titleChars": 35,
+    "descriptionChars": 138,
+    "hubLinked": true,
+    "footerLinked": true,
+    "guides": []
+  }
+]

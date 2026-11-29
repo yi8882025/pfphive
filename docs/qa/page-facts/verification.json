@@ -1,0 +1,590 @@
+{
+  "baseCommit": "128e0c710efe2c38fc4d1a88ba2c255ae9aa51b3",
+  "build": "passed: next build --webpack",
+  "typecheck": "passed: tsc --noEmit",
+  "localRuntime": "Node 24, localhost; production build, no production credentials",
+  "renderedRoutes": [
+    {
+      "route": "/es/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "title": "Fotos de ropa: requisitos de Shopify, Etsy y Amazon",
+      "h1": "Fotos de ropa: requisitos de Shopify, Etsy y Amazon"
+    },
+    {
+      "route": "/ja/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "title": "服の商品画像要件：Shopify・Etsy・Amazon",
+      "h1": "服の商品画像要件：Shopify・Etsy・Amazon"
+    },
+    {
+      "route": "/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "title": "Clothing Photo Requirements: Shopify, Etsy and Amazon",
+      "h1": "Clothing Product Photo Requirements for Shopify, Etsy and Amazon"
+    },
+    {
+      "route": "/pt/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "title": "Fotos de roupa: regras de Shopify, Etsy e Amazon",
+      "h1": "Fotos de roupa: regras de Shopify, Etsy e Amazon"
+    },
+    {
+      "route": "/vi/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "title": "Yêu cầu ảnh quần áo: Shopify, Etsy và Amazon",
+      "h1": "Yêu cầu ảnh quần áo: Shopify, Etsy và Amazon"
+    },
+    {
+      "route": "/zh/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "title": "Shopify、Etsy、Amazon 服装商品图要求",
+      "h1": "Shopify、Etsy、Amazon 服装商品图要求"
+    },
+    {
+      "route": "/es/guides/clothing-product-photography-cost",
+      "status": 200,
+      "title": "Cuánto cuesta fotografiar ropa para una tienda",
+      "h1": "Cuánto cuesta fotografiar ropa para una tienda"
+    },
+    {
+      "route": "/ja/guides/clothing-product-photography-cost",
+      "status": 200,
+      "title": "服の商品撮影はいくらかかる？",
+      "h1": "服の商品撮影はいくらかかる？"
+    },
+    {
+      "route": "/guides/clothing-product-photography-cost",
+      "status": 200,
+      "title": "How Much Does Clothing Product Photography Cost?",
+      "h1": "How Much Does Clothing Product Photography Cost?"
+    },
+    {
+      "route": "/pt/guides/clothing-product-photography-cost",
+      "status": 200,
+      "title": "Quanto custa fotografar roupas para uma loja?",
+      "h1": "Quanto custa fotografar roupas para uma loja?"
+    },
+    {
+      "route": "/vi/guides/clothing-product-photography-cost",
+      "status": 200,
+      "title": "Chụp ảnh quần áo bán hàng tốn bao nhiêu?",
+      "h1": "Chụp ảnh quần áo bán hàng tốn bao nhiêu?"
+    },
+    {
+      "route": "/zh/guides/clothing-product-photography-cost",
+      "status": 200,
+      "title": "服装商品摄影要多少钱？",
+      "h1": "服装商品摄影要多少钱？"
+    },
+    {
+      "route": "/guides/ghost-mannequin-ai-prompt",
+      "status": 200,
+      "title": "Ghost Mannequin AI Prompt: What to Write and Check",
+      "h1": "Ghost Mannequin AI Prompt: What to Write and What to Check"
+    },
+    {
+      "route": "/guides/ghost-mannequin-photoshop",
+      "status": 200,
+      "title": "Ghost Mannequin Photoshop: A Two-Photo Editing Workflow",
+      "h1": "Ghost Mannequin Photoshop: A Two-Photo Editing Workflow"
+    },
+    {
+      "route": "/etsy-clothing-photos",
+      "status": 200,
+      "title": "Etsy Clothing Photos: Flat Lays for Handmade and Vintage Shops",
+      "h1": "Clothing Photos for Your Etsy Shop"
+    },
+    {
+      "route": "/flat-lay-to-ghost-mannequin",
+      "status": 200,
+      "title": "Flat Lay to Ghost Mannequin: Make 3D Clothing Photos With AI",
+      "h1": "Turn a Flat Lay Into a Ghost Mannequin Photo"
+    },
+    {
+      "route": "/remove-hanger-from-photo",
+      "status": 200,
+      "title": "Remove Hanger From Clothing Photos With AI | Ghost Mannequin Tool",
+      "h1": "Remove the Hanger From Your Clothing Photos"
+    },
+    {
+      "route": "/remove-person-from-clothing-photo",
+      "status": 200,
+      "title": "Remove Person From Clothing Photo: Model Photo to Flat Lay",
+      "h1": "Remove the Person From a Clothing Photo"
+    },
+    {
+      "route": "/shopify-clothing-photos",
+      "status": 200,
+      "title": "Shopify Clothing Photos with AI | Ghost Mannequin Tool",
+      "h1": "Create Clothing Product Photos for Shopify"
+    },
+    {
+      "route": "/es/fotos-de-ropa-para-vender",
+      "status": 200,
+      "title": "Fotos de ropa para vender en Vinted, Wallapop e Instagram",
+      "h1": "Fotos de ropa para vender online"
+    },
+    {
+      "route": "/es/maniqui-invisible-desde-foto-plana",
+      "status": 200,
+      "title": "Maniquí invisible desde una foto plana: ropa en 3D con IA",
+      "h1": "De foto plana a maniquí invisible"
+    },
+    {
+      "route": "/es/quitar-percha-foto-ropa",
+      "status": 200,
+      "title": "Quitar la percha de una foto de ropa | Ghost Mannequin Tool",
+      "h1": "Quitar la percha de una foto de ropa"
+    },
+    {
+      "route": "/es/quitar-persona-de-foto-de-ropa",
+      "status": 200,
+      "title": "Quitar a la persona de una foto de ropa: de modelo a flat lay",
+      "h1": "Quita a la persona de tu foto de ropa"
+    },
+    {
+      "route": "/ja/base-stores-product-photos",
+      "status": 200,
+      "title": "BASE・STORESの服の商品写真をそろえる｜AI平置き画像 | Ghost Mannequin Tool",
+      "h1": "BASE・STORESの服の商品写真をそろえる"
+    },
+    {
+      "route": "/ja/flat-lay-to-ghost-mannequin",
+      "status": 200,
+      "title": "平置き写真を立体的に｜AIで平置きからゴーストマネキン画像へ | Ghost Mannequin Tool",
+      "h1": "平置き写真をゴーストマネキン画像に"
+    },
+    {
+      "route": "/ja/mercari-clothing-photos",
+      "status": 200,
+      "title": "メルカリで服を売る写真｜平置き画像をAIで作成 | Ghost Mannequin Tool",
+      "h1": "メルカリで服を売るための写真"
+    },
+    {
+      "route": "/ja/remove-hanger",
+      "status": 200,
+      "title": "服の商品写真からハンガーを消す | Ghost Mannequin Tool",
+      "h1": "服の商品写真からハンガーを消す"
+    },
+    {
+      "route": "/ja/remove-person-from-photo",
+      "status": 200,
+      "title": "着用写真から人物を消す｜モデル写真を服の平置き画像に | Ghost Mannequin Tool",
+      "h1": "着用写真から人物を消して服だけに"
+    },
+    {
+      "route": "/pt/fotos-de-roupa-para-brecho",
+      "status": 200,
+      "title": "Fotos de roupa para brechó online com IA | Ghost Mannequin Tool",
+      "h1": "Fotos de roupa para brechó online"
+    },
+    {
+      "route": "/pt/fotos-de-roupa-para-shopee",
+      "status": 200,
+      "title": "Fotos de roupa para Shopee: capa com manequim invisível",
+      "h1": "Fotos de roupa para a Shopee"
+    },
+    {
+      "route": "/pt/remover-cabide-foto-roupa",
+      "status": 200,
+      "title": "Remover cabide da foto de roupa | Ghost Mannequin Tool",
+      "h1": "Remover cabide da foto de roupa"
+    },
+    {
+      "route": "/pt/tirar-pessoa-da-foto-de-roupa",
+      "status": 200,
+      "title": "Tirar a pessoa da foto de roupa: da modelo ao flat lay",
+      "h1": "Tire a pessoa da sua foto de roupa"
+    },
+    {
+      "route": "/vi/anh-trai-phang-thanh-3d",
+      "status": 200,
+      "title": "Biến ảnh quần áo trải phẳng thành ảnh 3D bằng AI",
+      "h1": "Biến ảnh trải phẳng thành ảnh 3D"
+    },
+    {
+      "route": "/vi/chup-anh-quan-ao-ban-hang-online",
+      "status": 200,
+      "title": "Chụp ảnh quần áo bán hàng online bằng điện thoại + AI",
+      "h1": "Chụp ảnh quần áo bán hàng online"
+    },
+    {
+      "route": "/vi/xoa-moc-treo-khoi-anh-quan-ao",
+      "status": 200,
+      "title": "Xóa móc treo khỏi ảnh quần áo bằng AI | Ghost Mannequin Tool",
+      "h1": "Xóa móc treo khỏi ảnh quần áo"
+    },
+    {
+      "route": "/vi/xoa-nguoi-mau-khoi-anh-quan-ao",
+      "status": 200,
+      "title": "Xóa người mẫu khỏi ảnh quần áo: từ ảnh mặc sang flatlay",
+      "h1": "Xóa người mẫu khỏi ảnh quần áo"
+    },
+    {
+      "route": "/zh/flat-lay-to-3d-ghost-mannequin",
+      "status": 200,
+      "title": "平铺图转 3D 立体图：AI 生成服装隐形模特效果 | Ghost Mannequin Tool",
+      "h1": "把衣服平铺图变成 3D 立体效果"
+    },
+    {
+      "route": "/zh/remove-hanger",
+      "status": 200,
+      "title": "去除服装照片里的衣架 | Ghost Mannequin Tool",
+      "h1": "去除服装照片里的衣架"
+    },
+    {
+      "route": "/zh/remove-model-from-photo",
+      "status": 200,
+      "title": "上身图去掉模特：真人穿搭照转服装平铺图 | Ghost Mannequin Tool",
+      "h1": "把上身图里的模特去掉，只留衣服"
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "title": "About | Ghost Mannequin Tool",
+      "h1": "About"
+    },
+    {
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "title": "AI Ghost Mannequin Generator | Ghost Mannequin Tool",
+      "h1": "Ghost Mannequin Generator"
+    },
+    {
+      "route": "/pricing",
+      "status": 200,
+      "title": "Pricing – One-Time Image Unlocks and Credit Packs",
+      "h1": "Pricing"
+    },
+    {
+      "route": "/es/about",
+      "status": 200,
+      "title": "Quiénes somos | Ghost Mannequin Tool",
+      "h1": "Quiénes somos"
+    },
+    {
+      "route": "/es/ghost-mannequin",
+      "status": 200,
+      "title": "Maniquí invisible con IA: fotos de ropa sin maniquí",
+      "h1": "Generador de maniquí invisible con IA"
+    },
+    {
+      "route": "/es/pricing",
+      "status": 200,
+      "title": "Precios – Desbloqueo de imágenes y paquetes de pago único",
+      "h1": "Precios"
+    },
+    {
+      "route": "/ja/about",
+      "status": 200,
+      "title": "私たちについて | Ghost Mannequin Tool",
+      "h1": "私たちについて"
+    },
+    {
+      "route": "/ja/ai-fashion-model",
+      "status": 200,
+      "title": "AIファッションモデル生成：服をバーチャルモデルに着せる | Ghost Mannequin Tool",
+      "h1": "AIファッションモデル生成：服をバーチャルモデルに着せる"
+    },
+    {
+      "route": "/ja/ghost-mannequin",
+      "status": 200,
+      "title": "ゴーストマネキン画像をAIで作成｜マネキンなしの服の商品写真 | Ghost Mannequin Tool",
+      "h1": "AIゴーストマネキン画像作成"
+    },
+    {
+      "route": "/ja/pricing",
+      "status": 200,
+      "title": "料金 – 画像のロック解除と買い切りクレジット | Ghost Mannequin Tool",
+      "h1": "料金"
+    },
+    {
+      "route": "/pt/about",
+      "status": 200,
+      "title": "Sobre nós | Ghost Mannequin Tool",
+      "h1": "Sobre nós"
+    },
+    {
+      "route": "/pt/ghost-mannequin",
+      "status": 200,
+      "title": "Manequim invisível com IA: foto de roupa sem manequim",
+      "h1": "Gerador de manequim invisível com IA"
+    },
+    {
+      "route": "/pt/pricing",
+      "status": 200,
+      "title": "Preços – Desbloqueio de imagens e pacotes avulsos",
+      "h1": "Preços"
+    },
+    {
+      "route": "/vi/about",
+      "status": 200,
+      "title": "Giới thiệu | Ghost Mannequin Tool",
+      "h1": "Giới thiệu"
+    },
+    {
+      "route": "/vi/ghost-mannequin",
+      "status": 200,
+      "title": "Tạo ảnh ma-nơ-canh vô hình (ghost mannequin) bằng AI",
+      "h1": "Tạo ảnh ma-nơ-canh vô hình bằng AI"
+    },
+    {
+      "route": "/vi/pricing",
+      "status": 200,
+      "title": "Bảng giá – Mở khóa ảnh và gói tín dụng trả một lần",
+      "h1": "Bảng giá"
+    },
+    {
+      "route": "/zh/about",
+      "status": 200,
+      "title": "关于我们 | Ghost Mannequin Tool",
+      "h1": "关于我们"
+    },
+    {
+      "route": "/zh/ghost-mannequin",
+      "status": 200,
+      "title": "AI 3D 隐形模特图生成器：服装图去掉假人模特 | Ghost Mannequin Tool",
+      "h1": "AI 3D 隐形模特图生成器"
+    },
+    {
+      "route": "/zh/pricing",
+      "status": 200,
+      "title": "价格 – 单图解锁与一次性积分包 | Ghost Mannequin Tool",
+      "h1": "价格"
+    }
+  ],
+  "localeViewportChecks": [
+    {
+      "locale": "en",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "en",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "zh",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "zh",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "es",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "es",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "pt",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "pt",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "ja",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "ja",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "vi",
+      "route": "/pricing",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "vi",
+      "route": "/ghost-mannequin",
+      "status": 200,
+      "width": 375,
+      "overflow": false,
+      "purchaseFAQFirst": true
+    },
+    {
+      "locale": "en",
+      "route": "/ghost-mannequin",
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "route": "/pricing",
+      "width": 414,
+      "overflow": false
+    }
+  ],
+  "expandedFAQAndBatchChecks": [
+    {
+      "locale": "en",
+      "route": "/remove-person-from-clothing-photo",
+      "width": 375,
+      "faqExpanded": true,
+      "overflow": false,
+      "generationOrCheckoutRequests": 0
+    },
+    {
+      "locale": "zh",
+      "route": "/zh/remove-model-from-photo",
+      "width": 375,
+      "faqExpanded": true,
+      "overflow": false,
+      "generationOrCheckoutRequests": 0
+    },
+    {
+      "locale": "es",
+      "route": "/es/quitar-persona-de-foto-de-ropa",
+      "width": 375,
+      "faqExpanded": true,
+      "overflow": false,
+      "generationOrCheckoutRequests": 0
+    },
+    {
+      "locale": "pt",
+      "route": "/pt/tirar-pessoa-da-foto-de-roupa",
+      "width": 375,
+      "faqExpanded": true,
+      "overflow": false,
+      "generationOrCheckoutRequests": 0
+    },
+    {
+      "locale": "vi",
+      "route": "/vi/xoa-nguoi-mau-khoi-anh-quan-ao",
+      "width": 375,
+      "faqExpanded": true,
+      "overflow": false,
+      "generationOrCheckoutRequests": 0
+    },
+    {
+      "locale": "ja",
+      "route": "/ja/remove-person-from-photo",
+      "width": 375,
+      "faqExpanded": true,
+      "overflow": false,
+      "generationOrCheckoutRequests": 0
+    },
+    {
+      "route": "/remove-hanger-from-photo",
+      "width": 375,
+      "standardOnly": true,
+      "credits200": 400,
+      "overflow": false
+    },
+    {
+      "route": "/remove-hanger-from-photo",
+      "width": 1440,
+      "standardOnly": true,
+      "credits200": 400,
+      "overflow": false
+    }
+  ],
+  "pricingCatalogUnchanged": {
+    "en": true,
+    "zh": true,
+    "es": true,
+    "pt": true,
+    "vi": true,
+    "ja": true
+  },
+  "coreMetadataUnchanged": {
+    "en/index": true,
+    "en/ghost-mannequin": true,
+    "en/flat-lay": true,
+    "en/clothes-color-changer": true,
+    "en/ai-fashion-model": true,
+    "zh/index": true,
+    "zh/ghost-mannequin": true,
+    "zh/flat-lay": true,
+    "zh/clothes-color-changer": true,
+    "zh/ai-fashion-model": true,
+    "es/index": true,
+    "es/ghost-mannequin": true,
+    "es/flat-lay": true,
+    "es/clothes-color-changer": true,
+    "es/ai-fashion-model": true,
+    "pt/index": true,
+    "pt/ghost-mannequin": true,
+    "pt/flat-lay": true,
+    "pt/clothes-color-changer": true,
+    "pt/ai-fashion-model": true,
+    "vi/index": true,
+    "vi/ghost-mannequin": true,
+    "vi/flat-lay": true,
+    "vi/clothes-color-changer": true,
+    "vi/ai-fashion-model": true,
+    "ja/index": true,
+    "ja/ghost-mannequin": true,
+    "ja/flat-lay": true,
+    "ja/clothes-color-changer": true,
+    "ja/ai-fashion-model": true
+  },
+  "sampleReferencesUnchanged": {
+    "content/pages/guides/clothing-product-photo-requirements.es.mdx": true,
+    "content/pages/guides/clothing-product-photo-requirements.ja.mdx": true,
+    "content/pages/guides/clothing-product-photo-requirements.mdx": true,
+    "content/pages/guides/clothing-product-photo-requirements.pt.mdx": true,
+    "content/pages/guides/clothing-product-photo-requirements.vi.mdx": true,
+    "content/pages/guides/clothing-product-photo-requirements.zh.mdx": true,
+    "content/pages/guides/clothing-product-photography-cost.es.mdx": true,
+    "content/pages/guides/clothing-product-photography-cost.ja.mdx": true,
+    "content/pages/guides/clothing-product-photography-cost.mdx": true,
+    "content/pages/guides/clothing-product-photography-cost.pt.mdx": true,
+    "content/pages/guides/clothing-product-photography-cost.vi.mdx": true,
+    "content/pages/guides/clothing-product-photography-cost.zh.mdx": true,
+    "content/pages/guides/ghost-mannequin-ai-prompt.mdx": true,
+    "content/pages/guides/ghost-mannequin-photoshop.mdx": true
+  },
+  "actualGenerations": 0,
+  "orders": 0,
+  "payments": 0,
+  "newRecommendationTests": 0
+}

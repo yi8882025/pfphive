@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "title": "Shopify Clothing Photos with AI | Ghost Mannequin Tool",
+    "description": "Create ghost mannequin product photos from existing garment photos, check the details, and upload the JPG to Shopify. See the workflow, examples and limits."
+  },
+  "anchor": "Shopify clothing photos",
+  "breadcrumb": "Shopify clothing photos",
+  "h1": "Create Clothing Product Photos for Shopify",
+  "subtitle": "Turn existing garment photos into ghost mannequin product images with Ghost Mannequin Tool. Check each result, download a JPG and upload it to your Shopify product.",
+  "generate_label": "Create my product photo",
+  "overview": {
+    "title": "How can I make Shopify clothing photos without a new shoot?",
+    "answer": "Use an existing mannequin, hanger, flat lay or worn photo to generate a ghost mannequin image, then check the garment details and upload the downloaded JPG to Shopify. Ghost Mannequin Tool runs in your browser; it does not connect to or publish directly to your Shopify store.",
+    "facts": [
+      {
+        "title": "Existing photos in",
+        "body": "Start with one garment, fully in frame, in even light. Optional collar and another-angle photos are available in single-item processing."
+      },
+      {
+        "title": "Product images out",
+        "body": "Choose a white or light gray background and consistent framing. Square output is 2048 × 2048 px; portrait ratios are available too."
+      },
+      {
+        "title": "You control publication",
+        "body": "Check the generated image against the actual garment, then upload the JPG to your product in Shopify. There is no automatic catalog sync."
+      }
+    ],
+    "links": [
+      {
+        "title": "Inspect sample evidence",
+        "href": "#sample-evidence"
+      },
+      {
+        "title": "Compare ghost mannequin and flat lay",
+        "href": "/guides/ghost-mannequin-vs-flat-lay"
+      },
+      {
+        "title": "See current pricing",
+        "href": "/pricing"
+      }
+    ]
+  },
+  "evidence": {
+    "title": "Check the evidence before you use it",
+    "paragraphs": [
+      "Compare the original photos with the generated results. Open each image to inspect the garment details before preparing your Shopify listing.",
+      "Before using an image in your store, compare the source, generated output and actual garment. Inspect color, print, logos, seams, buttons, pockets and neck labels. Add your original and detail photos where they help shoppers see the actual item."
+    ],
+    "links": [
+      {
+        "title": "View all before-and-after examples",
+        "href": "/examples"
+      },
+      {
+        "title": "Prepare your clothing photographs",
+        "href": "/guides/how-to-photograph-clothes-for-ghost-mannequin"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "From an existing photo to your Shopify product",
+      "steps": [
+        {
+          "title": "Upload one clear garment photo",
+          "body": "Sign in with email or Google, choose the photo type and upload a clear hanger, mannequin or flat lay photo. New accounts can try [[trialImages]] Standard image with a watermarked preview; trial credits require a verified account email."
+        },
+        {
+          "title": "Choose a consistent presentation",
+          "body": "Select your background, view, aspect ratio and padding. Use the same settings across related products. A generated view is an approximation, not a verified photograph of an unseen side."
+        },
+        {
+          "title": "Inspect before downloading",
+          "body": "Compare the result with the original and actual garment at full size. Hidden necklines, text, logos, texture and silhouette can change. Keep only an image that represents the item you sell."
+        },
+        {
+          "title": "Add the JPG to Shopify",
+          "body": "In Shopify admin, open Products, choose your product and upload the downloaded JPG in Media. Arrange your product images and save. Shopify’s official instructions are linked below."
+        }
+      ]
+    },
+    {
+      "title": "Choose the workflow that matches your product",
+      "items": [
+        {
+          "title": "Ghost mannequin",
+          "body": "Use the tool above for a worn shape with no visible body or mannequin. The shape and any unseen fabric are generated; it is not evidence of fit or sizing."
+        },
+        {
+          "title": "Flat lay",
+          "body": "Choose the separate flat lay tool for a top-down presentation. It accepts mannequin, hanger or worn photos and uses the same credit balance."
+        },
+        {
+          "title": "Precise garment documentation",
+          "body": "Keep original photographs and close-ups when a buyer needs to verify a print, label, seam, color or flaw. A generated image can change details and cannot replace a photograph documenting the actual item."
+        }
+      ]
+    },
+    {
+      "title": "Credits and catalog work",
+      "paragraphs": [
+        "Standard uses 2 credits per generation. Failed generations return their credits, and another version uses another 2 credits. See the pricing page for current one-time image unlocks and credit packs.",
+        "Batch processing accepts up to 10 photos and charges per image, with credits returned for each failed image. Use single-item processing when you need supplementary reference photos. Test a few representative products before processing your catalog."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Shopify clothing photo questions",
+    "items": [
+      {
+        "question": "Is this a Shopify app or automatic catalog integration?",
+        "answer": "No. Ghost Mannequin Tool is a separate browser-based tool. Download your checked JPG and upload it to Shopify yourself; it does not read, sync or publish your catalog."
+      },
+      {
+        "question": "Can I use flat lay and hanger photos I already have?",
+        "answer": "Yes. The ghost mannequin tool accepts flat lay, hanger and mannequin photos. Use a clear photograph of one garment and check generated details against the actual product."
+      },
+      {
+        "question": "Are the downloads 3D models?",
+        "answer": "No. They are JPG product images with a 2048 px short edge. They are not 3D files, an interactive model or a measurement of how the garment fits."
+      },
+      {
+        "question": "Does it guarantee that logos and labels stay accurate?",
+        "answer": "No. The AI is instructed to preserve garment details, but print, lettering, colors and shape can change. Compare each result with the original and actual garment before publishing."
+      },
+      {
+        "question": "Do I need an account?",
+        "answer": "Yes. Sign in with email or Google. Trial credits require a verified account email. New accounts can try [[trialImages]] Standard image with a watermarked preview; a purchase is required to download it without a watermark."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Shopify Help Center: adding and arranging product media",
+      "href": "https://help.shopify.com/en/manual/products/product-media/add-media"
+    },
+    {
+      "title": "Ghost Mannequin Tool: inputs, output and credit rules",
+      "href": "/ghost-mannequin"
+    },
+    {
+      "title": "Current one-time image unlocks and credit packs",
+      "href": "/pricing"
+    }
+  ],
+  "related_title": "More clothing photo workflows"
+}

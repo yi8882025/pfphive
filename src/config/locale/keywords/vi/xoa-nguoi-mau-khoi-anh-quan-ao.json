@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "title": "Xóa người mẫu khỏi ảnh quần áo: từ ảnh mặc sang flatlay",
+    "description": "Biến ảnh người đang mặc sản phẩm thành ảnh flatlay sạch. AI xóa người, giữ lại quần áo và trải phẳng trên nền trơn để đăng bán."
+  },
+  "anchor": "Xóa người mẫu khỏi ảnh quần áo",
+  "breadcrumb": "Xóa người mẫu",
+  "h1": "Xóa người mẫu, tạo ảnh quần áo trải phẳng",
+  "subtitle": "Từ ảnh mặc thử hoặc ảnh người mẫu, tạo ảnh chỉ có quần áo trải phẳng nhìn từ trên xuống. Chọn nền trắng, xám nhạt, gỗ sáng hoặc vải lanh. AI vẽ bù phần bị tay, tóc hay điện thoại che; hãy đối chiếu với sản phẩm thật.",
+  "generate_label": "Xóa người mẫu",
+  "sections": [
+    {
+      "title": "Khi đây là ảnh bạn đang có",
+      "paragraphs": [
+        "Shop order hàng thường chỉ nhận ảnh người mẫu từ xưởng. Shop đồ si và local brand nhỏ hay tự mặc thử rồi chụp. Quần áo đều có trong ảnh, nhưng ảnh bìa trên sàn hay trang danh mục gọn gàng lại cần riêng sản phẩm.",
+        "Tự cắt người bằng tay sẽ để lại tay trong nách áo, cổ và tóc ở cổ áo. Ở đây AI xóa hẳn người và vẽ lại sản phẩm trải phẳng nhìn từ trên xuống, nên trông như ảnh flatlay thật chứ không phải ảnh cắt ghép."
+      ]
+    },
+    {
+      "title": "Ảnh mặc trên người nào dùng được",
+      "items": [
+        {
+          "title": "Cho kết quả tốt",
+          "body": "Chụp chính diện, đứng thẳng, tay buông tự nhiên hai bên và thấy toàn bộ sản phẩm từ cổ đến gấu."
+        },
+        {
+          "title": "Khó hơn",
+          "body": "Khoanh tay, tay đút túi, dây túi xách hoặc tóc dài che sản phẩm. AI phải đoán phần bị che nên có thể không giống."
+        },
+        {
+          "title": "Nên tránh",
+          "body": "Tư thế nghiêng hoặc quay lưng, ngồi, nhiều người trong một ảnh, hoặc sản phẩm bị cắt ở mép ảnh."
+        }
+      ],
+      "id": "worn-inputs"
+    },
+    {
+      "title": "Cách làm",
+      "steps": [
+        {
+          "title": "Tải ảnh lên",
+          "body": "Chọn Mặc trên người ở mục “Ảnh của bạn chụp kiểu gì?”. JPG, PNG hoặc WEBP, cạnh ngắn ít nhất 800 px."
+        },
+        {
+          "title": "Chọn kiểu ảnh",
+          "body": "Chọn nền, tỷ lệ, khoảng trống và có muốn bóng mờ nhẹ dưới sản phẩm không."
+        },
+        {
+          "title": "Kiểm tra và tải xuống",
+          "body": "Kiểm tra mặt, cơ thể hoặc tóc còn sót và đối chiếu chi tiết quần áo. Sau khi mở khóa ảnh hoặc mua gói tín dụng, tải chính kết quả đó dưới dạng JPG, cạnh ngắn [[outputShortEdge]] px."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra gì trước khi đăng bán",
+      "items": [
+        {
+          "title": "Phần bị che",
+          "body": "Những chỗ bị tay, tóc hay túi xách che đều do AI vẽ thêm, thường là hai bên thân áo, mặt trong tay áo và cổ sau. Hãy so những chỗ này với sản phẩm thật."
+        },
+        {
+          "title": "Size và dáng mặc",
+          "body": "Ảnh trải phẳng cho thấy hình dáng sản phẩm, không cho thấy mặc lên trông thế nào. Hãy ghi số đo lấy từ sản phẩm thật, như ngang ngực (nách đến nách) và dài áo."
+        },
+        {
+          "title": "Mác và nhãn",
+          "body": "Kết quả có thể có mác cổ mà ảnh gốc không có. Sản phẩm thật không có gì thì xóa đi trước khi đăng."
+        },
+        {
+          "title": "Ảnh của người khác",
+          "body": "Chỉ dùng ảnh bạn tự chụp hoặc được phép dùng. Xóa người khỏi ảnh không thay đổi quyền sở hữu bức ảnh."
+        }
+      ]
+    },
+    {
+      "title": "Quyền riêng tư và trung thực",
+      "paragraphs": [
+        "Chỉ tải lên ảnh người đã đồng ý, và tuyệt đối không tải ảnh trẻ em. Ảnh người mẫu của xưởng, hãy chắc chắn bạn được phép dùng. Ảnh của bạn được lưu riêng tư và tự động xóa sau 30 ngày.",
+        "Vì sản phẩm được vẽ lại ở dạng trải phẳng, những phần bị tư thế che là do AI tạo. Hãy so với sản phẩm thật trước khi đăng, nhất là tay áo và mặt sau."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Mặt hoặc người có còn xuất hiện không?",
+        "answer": "Mục tiêu là ảnh chỉ có quần áo trải phẳng, nhưng AI có thể để sót chi tiết. Kiểm tra mặt, cơ thể hoặc tóc còn lại trước khi tải xuống hay đăng bán. Ảnh gốc được lưu riêng tư trong tài khoản cho đến khi bị xóa."
+      },
+      {
+        "question": "Từ ảnh mặc có tạo được ảnh ma-nơ-canh vô hình không?",
+        "answer": "Có. Mở công cụ ma-nơ-canh vô hình và chọn ảnh mặc trên người để tạo ảnh có khối mà không giữ người mẫu. Muốn ảnh nhìn từ trên xuống, dùng flatlay. AI vẽ phần bị che khuất, nên hãy so với hàng thật; kết quả không đo độ vừa vặn."
+      },
+      {
+        "question": "Ảnh selfie trước gương có dùng được không?",
+        "answer": "Thường là được, nếu điện thoại không che sản phẩm và thấy trọn sản phẩm. Ảnh người khác chụp chính diện cho kết quả tốt hơn."
+      },
+      {
+        "question": "Giữ người mẫu, chỉ đổi nền được không?",
+        "answer": "Không. Công cụ này luôn xóa người và tạo ảnh flatlay."
+      },
+      {
+        "question": "Dùng thử gồm gì và tải ảnh xuống mất bao nhiêu?",
+        "answer": "Đăng nhập bằng email hoặc Google. Tài khoản mới nhận [[trialCredits]] tín dụng dùng thử để tạo [[trialImages]] ảnh Standard và xem bản có dấu chìm. Trả [[unlockPrice]] để mở khóa chính ảnh đã tạo đó, hoặc mua gói tín dụng trả một lần để tạo thêm và mở khóa ảnh dùng thử. Khoản [[unlockPrice]] không thêm tín dụng tạo ảnh; cả hai lựa chọn đều không phải gói tự gia hạn."
+      },
+      {
+        "question": "Chuyển ảnh mặc dùng bao nhiêu tín dụng?",
+        "answer": "Standard dùng [[standardCredits]] tín dụng cho mỗi ảnh được tạo. Mỗi phiên bản mới dùng thêm [[standardCredits]] tín dụng. Tác vụ được xác nhận thất bại sẽ tự hoàn tín dụng. Trong Xử lý từng món, bạn có thể thêm tối đa hai ảnh tham chiếu của cùng sản phẩm mà không mất thêm tín dụng cho ảnh tham chiếu."
+      }
+    ]
+  },
+  "related_title": "Cách dùng khác",
+  "task_navigation": {
+    "label": "Chuẩn bị ảnh sản phẩm",
+    "links": [
+      {
+        "title": "Xem trước và sau",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Kiểm tra ảnh gốc",
+        "href": "#worn-inputs"
+      },
+      {
+        "title": "Dùng thử và chi phí",
+        "href": "#task-faq"
+      }
+    ]
+  },
+  "workflow_note": "Chọn ảnh bên dưới, sau đó đăng nhập bằng email hoặc Google để tạo ảnh xem trước Standard có hình mờ. Tài khoản mới trên trang này nhận [[trialCredits]] tín dụng dùng thử; mỗi ảnh tạo mới dùng [[standardCredits]] tín dụng. Trả [[unlockPrice]] chỉ để mở khóa ảnh xem trước đã tạo, không thêm lượt tạo ảnh."
+}

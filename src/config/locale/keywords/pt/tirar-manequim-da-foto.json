@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "title": "Tirar o manequim da foto de roupa com IA",
+    "description": "Tire o manequim da foto de roupa, com pescoço, braços e suporte. A IA preenche a parte interna da gola e a peça fica com efeito manequim invisível."
+  },
+  "anchor": "Tirar o manequim da foto",
+  "breadcrumb": "Tirar manequim",
+  "h1": "Tire o manequim das suas fotos de roupa",
+  "subtitle": "Envie a foto de uma peça no manequim ou no busto de costura. A IA tira o manequim, o pescoço, os braços e o suporte, preenche a parte interna da gola e entrega uma foto de produto limpa em fundo branco ou cinza-claro.",
+  "generate_label": "Tirar o manequim",
+  "sections": [
+    {
+      "title": "Por que só remover o fundo não resolve",
+      "paragraphs": [
+        "Os removedores de fundo mantêm tudo o que está na frente, e o manequim está na frente. A roupa sai recortada, mas o pescoço do manequim continua aparecendo pela gola, ou fica um buraco onde ele estava.",
+        "Tirar o manequim direito são dois trabalhos: apagar cada parte dele e desenhar o que ele escondia, como a parte interna de trás da gola, o forro de um capuz ou a gola interna de uma camisa. É isso que mais demora quando se faz na mão no Photoshop, e é isso que esta ferramenta faz por você."
+      ]
+    },
+    {
+      "title": "O que acontece com a sua foto",
+      "steps": [
+        {
+          "title": "O manequim sai",
+          "body": "Tronco, pescoço, braços e suporte são removidos, incluindo o que aparece pelas cavas e embaixo da barra."
+        },
+        {
+          "title": "A gola é preenchida",
+          "body": "A parte interna de trás da gola é desenhada para dar profundidade, como se a peça estivesse num corpo invisível. Na foto de costas isso não é feito, porque não apareceria."
+        },
+        {
+          "title": "O enquadramento é ajustado",
+          "body": "A peça fica centralizada no fundo escolhido, com a proporção e a margem que você quiser, em 2048 px no lado menor."
+        }
+      ]
+    },
+    {
+      "title": "Quais manequins funcionam melhor",
+      "items": [
+        {
+          "title": "Funcionam bem",
+          "body": "Manequins e bustos brancos, cinza-claro ou transparentes, fotografados de frente com luz uniforme e a peça inteira na foto."
+        },
+        {
+          "title": "Funcionam, mas confira",
+          "body": "Manequins com braços ou cabeça também saem, mas mangas vestidas em braços rígidos podem ficar um pouco duras."
+        },
+        {
+          "title": "Melhor evitar",
+          "body": "Manequim preto ou estampado que se confunde com roupa escura, sombra forte atrás e fotos com a barra ou uma manga cortada."
+        }
+      ]
+    },
+    {
+      "title": "O que conferir antes de publicar",
+      "items": [
+        {
+          "title": "Parte de dentro da gola",
+          "body": "O manequim esconde essa parte na sua foto, então quem desenha é a IA. Veja se não apareceu uma etiqueta ou um texto que a sua peça não tem e se a cor do forro bate. Se a etiqueta verdadeira importa, mostre numa foto de detalhe separada."
+        },
+        {
+          "title": "Mangas e cavas",
+          "body": "Em manequim com braços, confira se as duas mangas têm o mesmo comprimento e se não ficou nenhuma mancha branca ou cor de pele dentro das cavas."
+        },
+        {
+          "title": "Barra e suporte",
+          "body": "Onde o suporte encostava na peça, a barra precisa aparecer como uma borda limpa e contínua. Vestido longo em busto de costura é o caso que pede mais atenção."
+        },
+        {
+          "title": "Cor",
+          "body": "Compare o resultado com a peça na luz do dia. Se a foto foi tirada com luz amarela de casa, esse tom vai junto para o resultado; a solução é uma foto com luz melhor, não mais edição."
+        }
+      ]
+    },
+    {
+      "title": "O que é mantido",
+      "paragraphs": [
+        "A IA é instruída a manter a cor, a estampa, a logo, o texto, as costuras e o formato da peça como na sua foto, e a mudar só o manequim e o fundo. A parte interna da gola é desenhada pela IA e pode não ser igual ao forro real; às vezes aparece uma etiqueta com texto inventado. Por isso, compare com a peça antes de publicar na loja, no Mercado Livre ou no Instagram."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Tira também o pé e a haste do manequim?",
+        "answer": "Sim. O pé, a haste e a base saem junto com o tronco. Se um vestido longo cobre o suporte, não há nada para tirar ali e a barra fica como está."
+      },
+      {
+        "question": "Funciona com busto de costura?",
+        "answer": "Sim. Escolha Manequim em “O que sua foto mostra?”. Bustos com capa de tecido funcionam bem desde que a capa não tenha a mesma cor da peça."
+      },
+      {
+        "question": "Dá para manter o manequim e só trocar o fundo?",
+        "answer": "Não. Esta ferramenta sempre tira o manequim. Se quiser mantê-lo, um removedor de fundo comum é o mais indicado."
+      },
+      {
+        "question": "Consigo deixar todas as fotos iguais?",
+        "answer": "Sim. A ferramenta lembra o fundo, a proporção e a margem, então as próximas fotos saem com o mesmo enquadramento."
+      },
+      {
+        "question": "E se ainda aparecer parte do manequim?",
+        "answer": "Clique em Gerar outra para uma nova versão. Se uma imagem pronta não servir, mande para a gente e vamos analisar."
+      }
+    ]
+  },
+  "related_title": "Outras formas de usar"
+}

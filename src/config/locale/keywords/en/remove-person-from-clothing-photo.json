@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "title": "Remove Person From Clothing Photo: Model Photo to Flat Lay",
+    "description": "Turn a photo of someone wearing a garment into a clean flat lay product image. AI removes the person, keeps the garment and lays it flat on a plain background."
+  },
+  "anchor": "Remove a person from a clothing photo",
+  "breadcrumb": "Remove person",
+  "h1": "Remove a Person From a Model Photo and Keep the Garment as a Flat Lay",
+  "subtitle": "If you only have a photo of a model wearing the garment, upload it here: Flat Lay and Worn are already selected. Generate, then check the parts the person covered, such as under the arms or behind hair. Output is [[outputShortEdge]] px on the short edge in [[outputRatios]].",
+  "generate_label": "Remove the person",
+  "sections": [
+    {
+      "title": "When This Is the Photo You Have",
+      "paragraphs": [
+        "Resellers photograph a piece while trying it on. Small brands get photos back from a friend who modeled the collection. Wholesale suppliers send on-model shots only. In all of these cases the garment is there, but a marketplace or a clean collection page needs it on its own.",
+        "Cutting a person out by hand leaves arm holes, a neck and hair in the collar. Here the AI removes the person entirely and redraws the garment laid flat and seen from above, so it looks like a proper flat lay rather than a cut-out."
+      ]
+    },
+    {
+      "title": "Which Worn Photos Work",
+      "items": [
+        {
+          "title": "Works well",
+          "body": "A front view, standing straight, arms relaxed at the sides, with the whole garment visible from collar to hem."
+        },
+        {
+          "title": "Harder",
+          "body": "Crossed arms, hands in pockets, a bag strap or long hair over the garment. The AI has to guess what's underneath, and that part may not match."
+        },
+        {
+          "title": "Avoid",
+          "body": "Side or back poses, sitting, several people in one photo, or garments that are cropped at the edge of the frame."
+        }
+      ],
+      "id": "worn-inputs"
+    },
+    {
+      "title": "How It Works",
+      "steps": [
+        {
+          "title": "Upload the worn photo",
+          "body": "Choose Worn under \"What does your photo show?\". JPG, PNG or WEBP, at least 800 px on the short side."
+        },
+        {
+          "title": "Pick the look",
+          "body": "Choose a background, aspect ratio, padding and whether you want a soft shadow under the garment."
+        },
+        {
+          "title": "Check and download",
+          "body": "Inspect the preview for any remaining face, body or hair, then check the garment details. After an image unlock or credit-pack purchase, download the same result as a JPG with a 2048 px short edge."
+        }
+      ]
+    },
+    {
+      "title": "What to Check Before You List It",
+      "items": [
+        {
+          "title": "Hidden parts",
+          "body": "Anything the person's arms, hair or a bag covered is drawn by the AI: often the sides of the body, the inside of the sleeves and the back of the collar. Compare those areas with the garment."
+        },
+        {
+          "title": "Size and fit",
+          "body": "A flat lay shows the garment's shape, not how it fits on a body. Add measurements to the listing, such as pit to pit and length, taken from the real garment."
+        },
+        {
+          "title": "Tags and labels",
+          "body": "The result can show a neck tag that wasn't in your photo. Remove anything your garment doesn't have before you publish it."
+        },
+        {
+          "title": "Other people's photos",
+          "body": "Only use photos you took or have permission to use. Removing the person doesn't change who owns the photo."
+        }
+      ]
+    },
+    {
+      "title": "Privacy and Honesty",
+      "paragraphs": [
+        "Only upload photos of people who agreed to it, and never photos of children. Your uploads are private and deleted automatically after 30 days.",
+        "Because the garment is redrawn laid flat, parts hidden by the pose are AI-generated. Compare the result with the real piece before you list it, especially the sleeves and the back."
+      ]
+    },
+    {
+      "title": "When your supplier only sent model photos",
+      "paragraphs": [
+        "If your supplier only sent model photos, you can turn an on-model clothing photo into a flat lay here. Use a photo you have permission to edit, choose Worn as the input and Flat lay as the output. A front view with the full garment visible works best. The AI redraws areas hidden by arms, hair or the pose, so compare the neckline, sleeves, hem and print with the actual product before using the image in a listing."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Remove Person FAQ",
+    "items": [
+      {
+        "question": "Will the person's face or body appear anywhere?",
+        "answer": "The intended output is the garment alone, laid flat. AI can leave artifacts, so inspect the preview for any face, body or hair before downloading or publishing. Your original upload is stored privately."
+      },
+      {
+        "question": "Can I get a ghost mannequin from a worn photo instead?",
+        "answer": "Yes. Open the ghost mannequin generator and choose Worn for a dimensional view without the person. Use the flat lay tool for a top-down view instead. Hidden areas are generated by AI, so compare the result with the actual garment; it is not a measurement of fit."
+      },
+      {
+        "question": "Does it work with a mirror selfie?",
+        "answer": "Often, yes, if the phone doesn't cover the garment and the whole piece is in frame. A photo taken by someone else, straight on, works better."
+      },
+      {
+        "question": "Can it keep the model and change the background?",
+        "answer": "No. This tool always removes the person and makes a flat lay."
+      },
+      {
+        "question": "What does the trial include, and what do I pay to download?",
+        "answer": "Sign in with email or Google. New accounts can try 1 Standard image with 2 trial credits and inspect a watermarked preview. Unlock that existing image for [[unlockPrice]], or buy a one-time credit pack for more generations and an unlocked trial image. The [[unlockPrice]] unlock adds no generation credits; neither option starts a subscription."
+      },
+      {
+        "question": "How many credits does converting a worn photo use?",
+        "answer": "Standard uses [[standardCredits]] credits per generated image. Each new version costs another [[standardCredits]] credits. Failed generations return the charge automatically. Extra photos of the same garment can be added in Single item processing without an extra credit charge."
+      }
+    ]
+  },
+  "related_title": "More ways to use it",
+  "task_navigation": {
+    "label": "Worn photo workflow",
+    "links": [
+      {
+        "title": "View pricing",
+        "href": "/pricing"
+      },
+      {
+        "title": "See worn-photo examples",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Check your input photo",
+        "href": "#worn-inputs"
+      },
+      {
+        "title": "Trial and download costs",
+        "href": "#task-faq"
+      }
+    ]
+  },
+  "workflow_note": "Pick your photo below, then sign in with email or Google to create a watermarked Standard preview. A new account on this site includes [[trialCredits]] trial credits; each new image uses [[standardCredits]]. Unlock the existing preview for [[unlockPrice]] without buying more generations."
+}

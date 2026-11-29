@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "transaction_no": "Transaction No",
+    "description": "Description",
+    "type": "Type",
+    "scene": "Scene",
+    "credits": "Credits",
+    "expires_at": "Expires At",
+    "created_at": "Created At",
+    "action": "Action",
+    "trial_description": "Trial credits",
+    "refund_description": "Unused credits reclaimed after payment refund"
+  },
+  "list": {
+    "title": "Credits Records",
+    "tabs": {
+      "all": "All",
+      "grant": "Grant",
+      "consume": "Consume"
+    }
+  },
+  "view": {
+    "title": "Credits Balance",
+    "buttons": {
+      "purchase": "Purchase Credits"
+    }
+  }
+}

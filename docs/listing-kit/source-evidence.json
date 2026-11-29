@@ -1,0 +1,152 @@
+{
+  "retrieved_at": "2026-11-06",
+  "method": "public HTTP retrieval and public web search; no login or messages",
+  "articles": [
+    {
+      "url": "https://designerbox.ai/blog/best-ai-fashion-photography-tools/",
+      "status": 200,
+      "title": "Best AI Fashion Photography Tools in 2026, Compared",
+      "contact_links": [
+        "https://designerbox.ai/blog/author/vytas/",
+        "https://designerbox.ai/blog/author/cristian/",
+        "https://designerbox.ai/about",
+        "https://designerbox.ai/contact"
+      ],
+      "emails": []
+    },
+    {
+      "url": "https://outfit.fm/blog/best-ai-product-photo-tools-for-apparel-2026",
+      "status": 200,
+      "title": "The best AI product photo tools for apparel brands in 2026 | Outfit",
+      "contact_links": [
+        "https://outfit.fm/author/rofida-yasser",
+        "mailto:yo@outfit.fm"
+      ],
+      "emails": []
+    },
+    {
+      "url": "https://www.photoroom.com/blog/tools-ai-fashion-photography",
+      "status": 200,
+      "title": "7 Best Tools for AI Fashion Photography | Photoroom",
+      "contact_links": [
+        "https://www.photoroom.com/contact-sales",
+        "https://www.photoroom.com/about",
+        "https://help.photoroom.com/en/articles/8210523-contact-photoroom"
+      ],
+      "emails": []
+    },
+    {
+      "url": "https://cherryshot.ai/best-ghost-mannequin-ai",
+      "status": 200,
+      "title": "Best Ghost Mannequin AI Tools in 2026, and On-Model Options",
+      "contact_links": [
+        "mailto:hello@cherryshot.ai"
+      ],
+      "emails": [
+        "hello@cherryshot.ai"
+      ]
+    },
+    {
+      "url": "https://socialshot.ai/blog/best-ai-product-photography-tools-fashion-2026",
+      "status": 200,
+      "title": "Best AI Product Photography Tools for Fashion Brands (2026)",
+      "contact_links": [
+        "https://socialshot.ai/about",
+        "https://socialshot.ai/contact"
+      ],
+      "emails": [
+        "hello@socialshot.ai"
+      ]
+    },
+    {
+      "url": "https://www.movavi.io/best-ai-tools-for-brand-fashion-photography/",
+      "status": 200,
+      "title": "Best AI Tools for Brand Fashion Photography in 2026",
+      "contact_links": [
+        "https://www.movavi.com/about/",
+        "https://www.movavi.com/about/job.html",
+        "https://www.movavi.com/about/contact-us.html"
+      ],
+      "emails": []
+    },
+    {
+      "url": "https://thenewblack.ai/blog/best-ai-ghost-mannequin-tools",
+      "status": 200,
+      "title": "7 Best AI Ghost Mannequin Tools in 2026 (Compared)",
+      "contact_links": [
+        "https://thenewblack.ai/contact_us",
+        "https://thenewblack.ai/about_us"
+      ],
+      "emails": []
+    },
+    {
+      "url": "https://snappyit.ai/blog/best-ai-fashion-photography-tools-2026",
+      "status": 200,
+      "title": "Best AI Fashion Photography Tools 2026: A Phone-to-Catalog Speed Test | Snappyit",
+      "contact_links": [
+        "https://snappyit.ai/about-us",
+        "https://snappyit.ai/contact-us"
+      ],
+      "emails": [
+        "contact@snappyit.ai"
+      ]
+    },
+    {
+      "url": "https://www.wearview.co/blog/best-ai-ghost-mannequin-tools",
+      "status": 200,
+      "title": "8 best AI ghost mannequin tools for ecommerce (2026)",
+      "contact_links": [
+        "https://www.wearview.co/contact",
+        "https://www.wearview.co/about"
+      ],
+      "emails": []
+    },
+    {
+      "url": "https://claid.ai/blog/article/ai-fashion-photography-tools",
+      "status": 200,
+      "title": "7 best AI tools for fashion photography in 2026",
+      "contact_links": [
+        "https://claid.ai/contact-sales"
+      ],
+      "emails": []
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://grid-shot.com/blog/best-ai-fashion-photography-tools",
+      "reason": "HTTP 522 / web retrieval timeout; excluded from 10 verified entries"
+    }
+  ],
+  "contact_checks": [
+    {
+      "url": "https://designerbox.ai/contact",
+      "status": 200,
+      "final_url": "https://designerbox.ai/contact"
+    },
+    {
+      "url": "https://outfit.fm/author/rofida-yasser",
+      "status": 200,
+      "final_url": "https://outfit.fm/author/rofida-yasser"
+    },
+    {
+      "url": "https://help.photoroom.com/en/articles/8210523-contact-photoroom",
+      "status": 200,
+      "final_url": "https://help.photoroom.com/en/articles/8210523-contact-photoroom"
+    },
+    {
+      "url": "https://www.movavi.com/about/contact-us.html",
+      "status": 200,
+      "final_url": "https://www.movavi.com/about/"
+    },
+    {
+      "url": "https://thenewblack.ai/contact_us",
+      "status": 200,
+      "final_url": "https://thenewblack.ai/contact_us"
+    },
+    {
+      "url": "https://www.wearview.co/contact",
+      "status": 200,
+      "final_url": "https://www.wearview.co/contact"
+    }
+  ]
+}

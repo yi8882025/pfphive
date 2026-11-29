@@ -1,0 +1,85 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/about",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/ghost-mannequin",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/flat-lay",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/clothes-color-changer",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/ai-fashion-model",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/guides/photoroom-ghost-mannequin-alternative",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/guides/ghost-mannequin-service-vs-ai",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/compare/claid",
+    "status": 200,
+    "singleH1": true,
+    "canonical": true
+  },
+  {
+    "route": "/zh/compare/claid",
+    "status": 404
+  },
+  {
+    "route": "/es/compare/claid",
+    "status": 404
+  },
+  {
+    "route": "/pt/compare/claid",
+    "status": 404
+  },
+  {
+    "route": "/vi/compare/claid",
+    "status": 404
+  },
+  {
+    "route": "/ja/compare/claid",
+    "status": 404
+  },
+  {
+    "llms": 200,
+    "indexnowKey": 200,
+    "indexnowSubmitted": false,
+    "sitemapEntries": 87,
+    "smallLocaleUrls": 24,
+    "comparisonUrls": 1,
+    "browserLayout": "not verified: browser unavailable"
+  }
+]

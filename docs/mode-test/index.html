@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>处理模式实测 · 2026-10-02</title
+  ><link rel="stylesheet" href="report.css" />
+  <main>
+    <p class="eyebrow">GHOST MANNEQUIN TOOL · 离线实测</p>
+    <h1>处理模式实测</h1>
+    <p class="lede">
+      18 次完成 · 实际总费用 <strong>$0.434196</strong> / $0.60 上限
+    </p>
+    <p>
+      2026-10-02 ·
+      没有上线界面或修改扣分。建议保留基础，标准待确认；本轮不建议上线高级。
+    </p>
+    <div class="costs">
+      <article>
+        <h2>基础</h2>
+        <p>$0.008500 / 张</p>
+        <small>6 次 · 85.34 秒均值（排除恢复样本）</small>
+      </article>
+      <article>
+        <h2>标准</h2>
+        <p>$0.014000 / 张</p>
+        <small>6 次 · 46.68 秒均值 · 原生2048px</small>
+      </article>
+      <article>
+        <h2>高级</h2>
+        <p>$0.049866 / 张</p>
+        <small>6 次 · 38.86 秒均值 · 原生1024px</small>
+      </article>
+    </div>
+    <p>
+      耗时含网络及10秒轮询；P2基础恢复后计时不完整，排除于均值。每档每件仅生成一次，未挑选最佳结果。
+    </p>
+    <p>
+      <a href="README.md">完整方法、成本与建议</a> ·
+      <a href="results.json">逐次账单</a> ·
+      <a href="comparison.webp">六行总览拼图</a> ·
+      <a href="details.webp">领口/纹理拼图</a>
+    </p>
+    <section>
+      <h2>P1 Polo：领片和门襟略有变化，高级没有稳定领先。</h2>
+      <div class="grid">
+        <figure>
+          <figcaption>原图</figcaption>
+          <img src="p1-input.webp" alt="P1 原图完整服装" />
+        </figure>
+        <figure>
+          <figcaption>基础</figcaption>
+          <img src="p1-basic.webp" alt="P1 基础完整服装" />
+        </figure>
+        <figure>
+          <figcaption>标准</figcaption>
+          <img src="p1-standard.webp" alt="P1 标准完整服装" />
+        </figure>
+        <figure>
+          <figcaption>高级</figcaption>
+          <img src="p1-advanced.webp" alt="P1 高级完整服装" />
+        </figure>
+      </div>
+      <details>
+        <summary>查看领口和纹理局部（来自原尺寸）</summary>
+        <h3>领口</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p1-input-neck.webp" alt="P1 原图领口局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p1-basic-neck.webp" alt="P1 基础领口局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p1-standard-neck.webp" alt="P1 标准领口局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p1-advanced-neck.webp" alt="P1 高级领口局部" />
+          </figure>
+        </div>
+        <h3>纹理</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p1-input-texture.webp" alt="P1 原图纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p1-basic-texture.webp" alt="P1 基础纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p1-standard-texture.webp" alt="P1 标准纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p1-advanced-texture.webp" alt="P1 高级纹理局部" />
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section>
+      <h2>P2 T恤：领口宽度和褶皱不同，商品缩略图尺度差别不大。</h2>
+      <div class="grid">
+        <figure>
+          <figcaption>原图</figcaption>
+          <img src="p2-input.webp" alt="P2 原图完整服装" />
+        </figure>
+        <figure>
+          <figcaption>基础</figcaption>
+          <img src="p2-basic.webp" alt="P2 基础完整服装" />
+        </figure>
+        <figure>
+          <figcaption>标准</figcaption>
+          <img src="p2-standard.webp" alt="P2 标准完整服装" />
+        </figure>
+        <figure>
+          <figcaption>高级</figcaption>
+          <img src="p2-advanced.webp" alt="P2 高级完整服装" />
+        </figure>
+      </div>
+      <details>
+        <summary>查看领口和纹理局部（来自原尺寸）</summary>
+        <h3>领口</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p2-input-neck.webp" alt="P2 原图领口局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p2-basic-neck.webp" alt="P2 基础领口局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p2-standard-neck.webp" alt="P2 标准领口局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p2-advanced-neck.webp" alt="P2 高级领口局部" />
+          </figure>
+        </div>
+        <h3>纹理</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p2-input-texture.webp" alt="P2 原图纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p2-basic-texture.webp" alt="P2 基础纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p2-standard-texture.webp" alt="P2 标准纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p2-advanced-texture.webp" alt="P2 高级纹理局部" />
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section>
+      <h2>P3 衬衫：标准边缘较清楚，高级布料偏平滑，领标小字不可靠。</h2>
+      <div class="grid">
+        <figure>
+          <figcaption>原图</figcaption>
+          <img src="p3-input.webp" alt="P3 原图完整服装" />
+        </figure>
+        <figure>
+          <figcaption>基础</figcaption>
+          <img src="p3-basic.webp" alt="P3 基础完整服装" />
+        </figure>
+        <figure>
+          <figcaption>标准</figcaption>
+          <img src="p3-standard.webp" alt="P3 标准完整服装" />
+        </figure>
+        <figure>
+          <figcaption>高级</figcaption>
+          <img src="p3-advanced.webp" alt="P3 高级完整服装" />
+        </figure>
+      </div>
+      <details>
+        <summary>查看领口和纹理局部（来自原尺寸）</summary>
+        <h3>领口</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p3-input-neck.webp" alt="P3 原图领口局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p3-basic-neck.webp" alt="P3 基础领口局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p3-standard-neck.webp" alt="P3 标准领口局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p3-advanced-neck.webp" alt="P3 高级领口局部" />
+          </figure>
+        </div>
+        <h3>纹理</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p3-input-texture.webp" alt="P3 原图纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p3-basic-texture.webp" alt="P3 基础纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p3-standard-texture.webp" alt="P3 标准纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p3-advanced-texture.webp" alt="P3 高级纹理局部" />
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section>
+      <h2>P4 连衣裙：腰部褶皱不同，未见高级稳定保真优势。</h2>
+      <div class="grid">
+        <figure>
+          <figcaption>原图</figcaption>
+          <img src="p4-input.webp" alt="P4 原图完整服装" />
+        </figure>
+        <figure>
+          <figcaption>基础</figcaption>
+          <img src="p4-basic.webp" alt="P4 基础完整服装" />
+        </figure>
+        <figure>
+          <figcaption>标准</figcaption>
+          <img src="p4-standard.webp" alt="P4 标准完整服装" />
+        </figure>
+        <figure>
+          <figcaption>高级</figcaption>
+          <img src="p4-advanced.webp" alt="P4 高级完整服装" />
+        </figure>
+      </div>
+      <details>
+        <summary>查看领口和纹理局部（来自原尺寸）</summary>
+        <h3>领口</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p4-input-neck.webp" alt="P4 原图领口局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p4-basic-neck.webp" alt="P4 基础领口局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p4-standard-neck.webp" alt="P4 标准领口局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p4-advanced-neck.webp" alt="P4 高级领口局部" />
+          </figure>
+        </div>
+        <h3>纹理</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p4-input-texture.webp" alt="P4 原图纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p4-basic-texture.webp" alt="P4 基础纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p4-standard-texture.webp" alt="P4 标准纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p4-advanced-texture.webp" alt="P4 高级纹理局部" />
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section>
+      <h2>P5 外套：标准缝线较清楚，衣领和衣身仍有生成差异。</h2>
+      <div class="grid">
+        <figure>
+          <figcaption>原图</figcaption>
+          <img src="p5-input.webp" alt="P5 原图完整服装" />
+        </figure>
+        <figure>
+          <figcaption>基础</figcaption>
+          <img src="p5-basic.webp" alt="P5 基础完整服装" />
+        </figure>
+        <figure>
+          <figcaption>标准</figcaption>
+          <img src="p5-standard.webp" alt="P5 标准完整服装" />
+        </figure>
+        <figure>
+          <figcaption>高级</figcaption>
+          <img src="p5-advanced.webp" alt="P5 高级完整服装" />
+        </figure>
+      </div>
+      <details>
+        <summary>查看领口和纹理局部（来自原尺寸）</summary>
+        <h3>领口</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p5-input-neck.webp" alt="P5 原图领口局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p5-basic-neck.webp" alt="P5 基础领口局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p5-standard-neck.webp" alt="P5 标准领口局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p5-advanced-neck.webp" alt="P5 高级领口局部" />
+          </figure>
+        </div>
+        <h3>纹理</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p5-input-texture.webp" alt="P5 原图纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p5-basic-texture.webp" alt="P5 基础纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p5-standard-texture.webp" alt="P5 标准纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p5-advanced-texture.webp" alt="P5 高级纹理局部" />
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section>
+      <h2>P6 针织衫：标准编织/罗纹较清楚，高级未见稳定细节收益。</h2>
+      <div class="grid">
+        <figure>
+          <figcaption>原图</figcaption>
+          <img src="p6-input.webp" alt="P6 原图完整服装" />
+        </figure>
+        <figure>
+          <figcaption>基础</figcaption>
+          <img src="p6-basic.webp" alt="P6 基础完整服装" />
+        </figure>
+        <figure>
+          <figcaption>标准</figcaption>
+          <img src="p6-standard.webp" alt="P6 标准完整服装" />
+        </figure>
+        <figure>
+          <figcaption>高级</figcaption>
+          <img src="p6-advanced.webp" alt="P6 高级完整服装" />
+        </figure>
+      </div>
+      <details>
+        <summary>查看领口和纹理局部（来自原尺寸）</summary>
+        <h3>领口</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p6-input-neck.webp" alt="P6 原图领口局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p6-basic-neck.webp" alt="P6 基础领口局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p6-standard-neck.webp" alt="P6 标准领口局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p6-advanced-neck.webp" alt="P6 高级领口局部" />
+          </figure>
+        </div>
+        <h3>纹理</h3>
+        <div class="grid">
+          <figure>
+            <figcaption>原图</figcaption>
+            <img src="p6-input-texture.webp" alt="P6 原图纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>基础</figcaption>
+            <img src="p6-basic-texture.webp" alt="P6 基础纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>标准</figcaption>
+            <img src="p6-standard-texture.webp" alt="P6 标准纹理局部" />
+          </figure>
+          <figure>
+            <figcaption>高级</figcaption>
+            <img src="p6-advanced-texture.webp" alt="P6 高级纹理局部" />
+          </figure>
+        </div>
+      </details>
+    </section>
+    <footer>
+      基础1 / 标准2 /
+      高级3积分仅为建议；店主确认后才可做第二步。小样本单次随机生成，不能将纹理差异等同保真提升。
+    </footer>
+  </main>
+</html>

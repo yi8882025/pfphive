@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "title": "Quitar el maniquí de una foto de ropa con IA",
+    "description": "Quita el maniquí de tus fotos de ropa, con el cuello, los brazos y el soporte. La IA rellena el interior del cuello y la prenda queda con efecto maniquí invisible."
+  },
+  "anchor": "Quitar el maniquí de una foto",
+  "breadcrumb": "Quitar maniquí",
+  "h1": "Quita el maniquí de tus fotos de ropa",
+  "subtitle": "Sube la foto de una prenda en maniquí o busto de costura. La IA quita el maniquí, su cuello, los brazos y el soporte, rellena el interior del cuello y te da una foto de producto limpia sobre fondo blanco o gris claro.",
+  "generate_label": "Quitar el maniquí",
+  "sections": [
+    {
+      "title": "Por qué no basta con quitar el fondo",
+      "paragraphs": [
+        "Los programas para quitar el fondo conservan todo lo que está delante, y el maniquí está delante. La prenda queda recortada, pero el cuello del maniquí sigue asomando por el escote o aparece un hueco donde estaba.",
+        "Quitar un maniquí bien son dos trabajos: eliminar cada parte del maniquí y dibujar lo que tapaba, como la parte interior trasera del cuello, el forro de una capucha o el cuello interior de una camisa. Eso es lo que más tiempo lleva cuando se hace a mano en Photoshop, y es lo que esta herramienta hace por ti."
+      ]
+    },
+    {
+      "title": "Qué le pasa a tu foto",
+      "steps": [
+        {
+          "title": "Se quita el maniquí",
+          "body": "Torso, cuello, brazos y soporte desaparecen, incluidas las partes que se ven por las sisas o bajo el bajo de la prenda."
+        },
+        {
+          "title": "Se rellena el cuello",
+          "body": "Se dibuja la parte interior trasera del cuello para dar profundidad, como si la llevara un cuerpo invisible. En la vista de espalda no se añade, porque desde atrás no se vería."
+        },
+        {
+          "title": "Se encuadra",
+          "body": "La prenda queda centrada sobre el fondo elegido, con la proporción y el margen que prefieras, y se exporta a 2048 px en el lado corto."
+        }
+      ]
+    },
+    {
+      "title": "Qué maniquíes funcionan mejor",
+      "items": [
+        {
+          "title": "Funcionan bien",
+          "body": "Maniquíes y bustos blancos, gris claro o transparentes, fotografiados de frente con luz uniforme y la prenda entera en la foto."
+        },
+        {
+          "title": "Funcionan, pero revisa",
+          "body": "Maniquíes con brazos o cabeza. También se quitan, pero las mangas que estaban puestas en brazos rígidos pueden quedar algo tiesas."
+        },
+        {
+          "title": "Mejor evitar",
+          "body": "Maniquíes negros o estampados que se confunden con prendas oscuras, sombras fuertes detrás y fotos con el bajo o una manga cortados."
+        }
+      ]
+    },
+    {
+      "title": "Qué revisar antes de publicar",
+      "items": [
+        {
+          "title": "El interior del cuello",
+          "body": "El maniquí lo tapa en tu foto, así que esa parte la dibuja la IA. Fíjate en que no aparezca una etiqueta o un texto que tu prenda no tiene y en que el color del forro coincida. Si tu etiqueta real importa, súbela como foto de detalle aparte."
+        },
+        {
+          "title": "Mangas y sisas",
+          "body": "En maniquíes con brazos, comprueba que las dos mangas midan lo mismo y que no queden manchas blancas o color piel dentro de las sisas."
+        },
+        {
+          "title": "Bajo y soporte",
+          "body": "Donde el soporte tocaba la prenda, el bajo debe verse como un borde limpio y continuo. Los vestidos largos en busto de costura son los que hay que mirar con más calma."
+        },
+        {
+          "title": "Color",
+          "body": "Compara el resultado con la prenda a la luz del día. Si la foto se hizo con luz cálida de interior, ese tono pasa al resultado, y se arregla con una foto mejor iluminada, no con más ediciones."
+        }
+      ]
+    },
+    {
+      "title": "Qué se conserva",
+      "paragraphs": [
+        "La IA tiene la instrucción de mantener el color, el estampado, el logo, el texto, las costuras y la forma de la prenda como en tu foto, y de cambiar solo el maniquí y el fondo. El interior del cuello lo dibuja la IA y puede no ser igual al forro real; a veces aparece una etiqueta con texto inventado. Por eso compáralo con la prenda antes de publicarla en tu tienda, en Mercado Libre o en Instagram."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿También quita el pie y la barra del maniquí?",
+        "answer": "Sí. El pie, la barra y la base se quitan junto con el torso. Si un vestido largo tapa el soporte, no hace falta quitar nada ahí y el bajo se queda igual."
+      },
+      {
+        "question": "¿Sirve con un busto de costura?",
+        "answer": "Sí. Elige Maniquí en «¿Qué muestra tu foto?». Los bustos forrados de tela funcionan bien siempre que la funda no sea del mismo color que la prenda."
+      },
+      {
+        "question": "¿Puedo dejar el maniquí y cambiar solo el fondo?",
+        "answer": "No. Esta herramienta siempre quita el maniquí. Si quieres conservarlo, te conviene un programa normal para quitar fondos."
+      },
+      {
+        "question": "¿Puedo hacer que todas mis fotos queden iguales?",
+        "answer": "Sí. La herramienta recuerda el fondo, la proporción y el margen, así que las siguientes fotos salen con el mismo encuadre."
+      },
+      {
+        "question": "¿Y si todavía se ve parte del maniquí?",
+        "answer": "Pulsa Otra versión para generar una nueva. Si una imagen terminada no sirve, escríbenos con ella y la revisaremos."
+      }
+    ]
+  },
+  "related_title": "Más formas de usarlo"
+}

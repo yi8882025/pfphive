@@ -1,0 +1,211 @@
+{
+  "fields": {
+    "id": "ID",
+    "name": "Name",
+    "avatar": "Avatar",
+    "email": "Email",
+    "email_verified": "Email Verified",
+    "remaining_credits": "Remaining Credits",
+    "created_at": "Created At",
+    "actions": "Actions",
+    "roles": "Roles",
+    "ip": "IP",
+    "locale": "Locale",
+    "utm_source": "UTM Source"
+  },
+  "list": {
+    "title": "Users",
+    "crumbs": {
+      "admin": "Admin",
+      "users": "Users"
+    },
+    "buttons": {
+      "add": "Add User",
+      "edit": "Edit User",
+      "view": "View User",
+      "delete": "Delete User",
+      "edit_roles": "Edit Roles",
+      "grant_credits": "Grant Credits"
+    },
+    "search": {
+      "email": {
+        "title": "Email",
+        "placeholder": "Email"
+      }
+    }
+  },
+  "edit": {
+    "title": "Edit User",
+    "crumbs": {
+      "admin": "Admin",
+      "users": "Users",
+      "edit": "Edit"
+    },
+    "buttons": {
+      "submit": "Update"
+    }
+  },
+  "edit_roles": {
+    "title": "Edit Roles",
+    "crumbs": {
+      "admin": "Admin",
+      "users": "Users",
+      "edit_roles": "Edit Roles"
+    },
+    "buttons": {
+      "submit": "Update"
+    }
+  },
+  "grant_credits": {
+    "title": "Grant Credits",
+    "crumbs": {
+      "admin": "Admin",
+      "users": "Users",
+      "grant_credits": "Grant Credits"
+    },
+    "buttons": {
+      "submit": "Grant"
+    },
+    "fields": {
+      "credits": "Credits Amount",
+      "valid_days": "Credits Valid Days",
+      "valid_days_tip": "0 means no expiration",
+      "description": "Credits Grant Description",
+      "description_placeholder": "Admin grant credits"
+    }
+  },
+  "detail": {
+    "title": "User details",
+    "profile": "Profile",
+    "summary": "Summary",
+    "copy_id": "Copy user ID",
+    "copied": "User ID copied",
+    "all_sources": "All sources",
+    "none": "(None)",
+    "filter": "Filter",
+    "yes": "Verified",
+    "no": "Not verified",
+    "orders": "Orders",
+    "generations": "Generations",
+    "success": "Success",
+    "failed": "Failed",
+    "paid_total": "Lifetime paid amount",
+    "paid_note": "Paid total includes only orders currently paid. Refunds are shown separately by currency.",
+    "timeline": "Activity timeline",
+    "unknown": "Unknown",
+    "privacy": "Text records only. All times use Beijing time (UTC+8).",
+    "verified_unknown": "Email verified — verification time was not recorded.",
+    "newest": "Newest first",
+    "oldest": "Oldest first",
+    "reference": "Record",
+    "amount": "Amount",
+    "status": "Status",
+    "credits": "Credits",
+    "charged": "Credits charged",
+    "returned": "Credits returned",
+    "estimated": "Time shown is the record’s last update; the exact refund time was not recorded.",
+    "empty": "No more activity.",
+    "pagination": "Activity pagination",
+    "first": "Back to first page",
+    "more": "Load next 20",
+    "events": {
+      "signup": "Signup",
+      "credit_grant": "Credits granted",
+      "credit_consume": "Credits consumed",
+      "credit_return": "Credits returned",
+      "order_created": "Order created",
+      "order_paid": "Order paid",
+      "order_refunded": "Order refunded",
+      "task": "Generation task",
+      "visit": "Visit",
+      "catalog_support_exposure": "Catalog support experiment viewed",
+      "email_verified": "Email verified",
+      "login": "Login",
+      "upload": "Upload",
+      "generate_start": "Generate start",
+      "generate_success": "Generate success",
+      "generate_failed": "Generate failed",
+      "download": "Download",
+      "delete": "Delete",
+      "paywall_hit": "Paywall hit",
+      "pricing_view": "Pricing view",
+      "plan_selected": "Plan selected",
+      "checkout_start": "Checkout start",
+      "checkout_cancel": "Checkout cancel",
+      "payment_success": "Payment success",
+      "payment_failed": "Payment failed",
+      "credits_granted": "Credits granted",
+      "refund": "Refund",
+      "rate_limited": "Rate limited",
+      "risk_flagged": "Risk flagged",
+      "purchase_entry_viewed": "Purchase entry viewed",
+      "purchase_entry_clicked": "Purchase entry clicked",
+      "restricted_standard_clicked": "Restricted Standard selected",
+      "insufficient_credits_viewed": "Insufficient credits shown",
+      "checkout_started": "Checkout started",
+      "payment_succeeded": "Payment succeeded"
+    },
+    "statuses": {
+      "created": "Created",
+      "pending": "Pending",
+      "paid": "Paid",
+      "failed": "Failed",
+      "refunded": "Refunded",
+      "canceled": "Canceled"
+    },
+    "refunded_total": "Refunded amount",
+    "landing": "Landing page",
+    "first_generation": "First generation",
+    "first_payment": "First payment",
+    "first_marker": "First",
+    "open_record": "Open record",
+    "values": {
+      "method": {
+        "google": "Google",
+        "github": "GitHub",
+        "email": "Email"
+      },
+      "scene": {
+        "trial": "Trial",
+        "purchase": "Purchase",
+        "admin": "Admin grant"
+      },
+      "scope": {
+        "single": "Single image",
+        "bundle": "Image bundle"
+      },
+      "mode": {
+        "basic": "Basic",
+        "standard": "Standard"
+      },
+      "background": {
+        "white": "White",
+        "lightgray": "Light gray",
+        "wood": "Wood",
+        "linen": "Linen"
+      },
+      "padding": {
+        "tight": "Tight spacing",
+        "standard": "Standard spacing",
+        "loose": "Loose spacing"
+      },
+      "inputType": {
+        "mannequin": "Mannequin",
+        "hanger": "Hanger",
+        "flatlay": "Flat lay",
+        "worn": "Worn garment"
+      },
+      "reason": {
+        "provider_error": "Provider error",
+        "timeout": "Timeout",
+        "invalid_image": "Invalid image",
+        "moderation": "Content moderation refusal",
+        "postprocess": "Post-processing failure",
+        "other": "Other / unknown",
+        "insufficient_credits": "Insufficient credits",
+        "repeated_generation_failures": "Repeated generation failures",
+        "multiple_signups_same_ip": "Multiple signups from the same IP"
+      }
+    }
+  }
+}

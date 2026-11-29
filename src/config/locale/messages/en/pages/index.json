@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "title": "AI Ghost Mannequin Tool: Hanger, Flat Lay or Mannequin Photos",
+    "description": "Turn hanger, flat lay or mannequin photos into ghost mannequin images. One-time packs from $2.99 for 10 Standard generations, with no subscription."
+  },
+  "hero": {
+    "title": "Turn Hanger, Flat Lay or Mannequin Photos Into Ghost Mannequin Images",
+    "subtitle": "Upload a hanger, flat lay or mannequin photo and get an AI ghost mannequin image, with one-time packs starting at [[pack1Price]] for [[pack1Images]] Standard generations. Check the garment details before publishing; each new version counts as another generation.",
+    "cta": "Create ghost mannequin photos",
+    "secondary": "Or make a flat lay"
+  },
+  "tools": {
+    "title": "Product Photos From the Clothing Shots You Have",
+    "items": [
+      {
+        "title": "Ghost Mannequin",
+        "body": "Upload a mannequin, hanger, flat lay or worn photo and get the garment as if worn by an invisible form, with the inner neck filled in. Pick a white or light gray background.",
+        "anchor": "AI ghost mannequin generator",
+        "url": "/ghost-mannequin",
+        "example": "D14G",
+        "icon": "Shirt"
+      },
+      {
+        "title": "Flat Lay",
+        "body": "Upload a mannequin, hanger or worn photo and get a neat top-down flat lay. Pick white, light gray, light wood or linen, with or without a soft shadow.",
+        "anchor": "AI flat lay generator",
+        "url": "/flat-lay",
+        "example": "D20F",
+        "icon": "LayoutGrid"
+      },
+      {
+        "title": "Color Change",
+        "body": "Start from a finished product image and show the same garment in up to six colors: from a swatch photo, a hex code or common colors.",
+        "anchor": "AI clothes color changer",
+        "url": "/clothes-color-changer",
+        "recolor": "R2",
+        "icon": "Palette"
+      },
+      {
+        "title": "On Model",
+        "body": "Put the same garment on women, men, plus-size or kids' models: up to four per run, with pose, framing and background.",
+        "anchor": "AI fashion model generator",
+        "url": "/ai-fashion-model",
+        "onmodel": "O1",
+        "icon": "UserRound"
+      }
+    ]
+  },
+  "examples": {
+    "title": "Before and After Examples",
+    "intro": "Compare original photos with ghost mannequin and flat lay results. Open an image to inspect the details.",
+    "ids": ["D13F", "D14F", "D20F"]
+  },
+  "how": {
+    "title": "How It Works",
+    "steps": [
+      {
+        "title": "Upload a photo",
+        "description": "One garment per photo, on a mannequin, a hanger, laid flat or worn. JPG, PNG or WEBP, up to 15 MB."
+      },
+      {
+        "title": "Pick the look",
+        "description": "Choose an invisible mannequin or a top-down flat lay, then set the background, aspect ratio and padding once for your whole catalog."
+      },
+      {
+        "title": "Download",
+        "description": "Compare before and after, check the garment details, then download a 2048 px image."
+      }
+    ]
+  },
+  "sellers": {
+    "title": "Built for Clothing Sellers",
+    "items": [
+      {
+        "title": "Consistent listings",
+        "description": "Every image comes out with the same background, aspect ratio and spacing, so your collection pages look like one shoot. Start with one clear hanger, mannequin or flat lay photo. Optional reference photos can help with hidden details.",
+        "icon": "LayoutGrid"
+      },
+      {
+        "title": "Start from photos you have",
+        "description": "Use the mannequin, hanger, flat lay or worn shots you already took. Check each result against the garment, and reshoot only what doesn't come out right. Try one garment first, then process up to 10 photos with the same settings. Check each result before adding it to your store.",
+        "icon": "Camera"
+      },
+      {
+        "title": "Clear limits",
+        "description": "We tell you what the AI draws and what it keeps, so you know what to check before you publish. Start with [[pack1Images]] Standard generations for [[pack1Price]]. One-time payment, no automatic renewal; credits last [[pack1Days]] days. Additional versions use more credits.",
+        "icon": "ShieldCheck"
+      }
+    ]
+  },
+  "limits": {
+    "title": "What the AI Changes and What It Keeps",
+    "paragraphs": [
+      "AI product photography for clothing only works if the garment stays true to what you sell. Both tools are told to keep the color, print, logo, text, stitching and shape you see in your photo, and to add nothing that isn't there. AI doesn't always follow that, so every result needs a quick check. On 3D results made from mannequin photos, the AI sometimes draws a neck label with made-up text.",
+      "What changes is everything around the garment: the mannequin, hanger or person is removed, and the background, framing and spacing are set for you. Some parts have to be drawn by AI: the inside of the neck on a 3D result, and the parts your photo doesn't show on a flat lay. Always compare the result with your product before you publish it."
+    ]
+  },
+  "pricing": {
+    "title": "Simple Credit Pricing",
+    "items": [
+      "Standard uses [[standardCredits]] credits per generation. Each new version uses another [[standardCredits]] credits. Failed generations return the full charge automatically.",
+      "Sign in with email or Google. New accounts can try 1 Standard image ([[trialCredits]] trial credits). Watermarked preview; unlock this already-generated image for [[unlockPrice]] via PayPal.",
+      "If an image fails, the credit goes back to your balance automatically."
+    ],
+    "link": "See pricing",
+    "trial_fallback": "Sign in with email or Google. New accounts can try 1 Standard image ([[trialCredits]] trial credits). Watermarked preview; unlock this already-generated image for [[unlockPrice]] via PayPal. Trial credits are granted after email verification; Google sign-in counts as verified."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "What can I try before buying?",
+        "answer": "Sign in with email or Google. New accounts can generate 1 Standard trial image and inspect its watermarked preview before deciding to buy."
+      },
+      {
+        "question": "Why does my trial preview have a watermark?",
+        "answer": "The trial lets you inspect the generated result. A single-image purchase unlocks that image without a watermark; a credit pack unlocks your trial image and adds more generations."
+      },
+      {
+        "question": "Can I download my original trial image after paying?",
+        "answer": "Standard uses 2 credits per generation, including retries.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "See billing answers"
+        }
+      },
+      {
+        "question": "What is the difference between one image and a pack?",
+        "answer": "A single-image purchase unlocks one existing image and adds no generation credits. Packs provide 10, 40, 150, 450 or 1,200 Standard generations and unlock your existing trial image."
+      },
+      {
+        "question": "Do these purchases renew automatically?",
+        "answer": "No. Single-image unlocks and the credit packs shown here are one-time purchases. They do not start a subscription or renew automatically."
+      },
+      {
+        "question": "What happens if generation fails?",
+        "answer": "Credits for failed generations are returned automatically. If a completed image has changed important garment details, compare it with the original before publishing and contact support for help."
+      },
+      {
+        "question": "Do I need to install anything?",
+        "answer": "No. Both tools run in your browser on a computer or phone. You upload a photo and download the result."
+      },
+      {
+        "question": "Do I need an account?",
+        "answer": "Yes. Sign in with email or Google to keep your photos and results private and save your balance. New accounts can try 1 Standard image."
+      },
+      {
+        "question": "Which photos can I use?",
+        "answer": "Photos of one garment on a mannequin, a hanger, laid flat, or worn (for flat lays). JPG, PNG or WEBP, up to 15 MB and at least 800 px on the shortest side."
+      },
+      {
+        "question": "Can I use the images commercially?",
+        "answer": "Yes. You can use the images you create in your store, on marketplaces and in ads, as long as you have the rights to the photo you uploaded."
+      },
+      {
+        "question": "Who can see my photos?",
+        "answer": "Only you. Uploads and results are stored privately and are not public links. We delete them automatically after the period stated in our privacy policy."
+      },
+      {
+        "question": "Is there a subscription?",
+        "answer": "Standard uses 2 credits per generation, including retries.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "See billing answers"
+        }
+      }
+    ]
+  },
+  "closing": {
+    "title": "Your next product photo is already on your phone",
+    "body": "Upload the mannequin, hanger, flat lay or worn shot you already have and compare the result before you download.",
+    "cta": "Upload a clothing photo"
+  },
+  "effect": {
+    "body": "A ghost mannequin photo shows a garment as if an invisible person were wearing it: the shape and the inside of the neck are there, but no mannequin, hanger or model. Here you make one from a single mannequin, hanger, flat lay or worn shot, or lay the same garment out as a top-down flat lay. Every result is AI-edited, so check it against the garment before you publish.",
+    "link": {
+      "label": "How the invisible mannequin effect works",
+      "url": "/ghost-mannequin"
+    }
+  },
+  "overview": {
+    "title": "Which clothing photo workflow do you need?",
+    "answer": "Ghost Mannequin Tool turns existing garment photos into ghost mannequin or flat lay product images. Choose the workflow for the photo you already have, check the result against your garment and download it for your store.",
+    "facts": [
+      {
+        "title": "Flat lay to ghost mannequin",
+        "body": "Generate a worn shape from an overhead clothing photo. Volume and hidden necklines are drawn by AI; it is not a measurement of fit."
+      },
+      {
+        "title": "Photos for your Shopify store",
+        "body": "Generate and inspect garment images here, then upload the downloaded JPG to Shopify. This is a browser workflow with no catalog sync."
+      },
+      {
+        "title": "Examples with limitations",
+        "body": "Compare the original and result, inspect the details and check them against your garment."
+      }
+    ],
+    "links": [
+      {
+        "title": "Flat lay conversion workflow",
+        "href": "/flat-lay-to-ghost-mannequin"
+      },
+      {
+        "title": "Shopify clothing photo workflow",
+        "href": "/shopify-clothing-photos"
+      },
+      {
+        "title": "Inspect before-and-after examples",
+        "href": "/examples"
+      }
+    ]
+  },
+  "entity_definition": "Ghost Mannequin Tool is an AI web app for clothing sellers that turns garment photos into ghost mannequin and flat lay product images, with clothing recoloring and preset fashion models on the same account."
+}

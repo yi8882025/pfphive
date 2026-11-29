@@ -1,0 +1,249 @@
+/*
+ * Ghost Mannequin Tool design tokens. The only place colour values are written; everything
+ * else references these variables. Warm editorial palette with a scoped dark studio.
+ */
+:root {
+  /*
+   * Warm paper, espresso ink and copper accents.
+   * Accent colours are reserved for actions and focus.
+   */
+  --bg: #f6f2eb;
+  --bg-sub: #eee7dd;
+  --card: #ffffff;
+  --text: #29231f;
+  --text-sub: #70645b;
+  --line: #dfd5c9;
+  --line-strong: #cbbcad;
+  --brand: #bb795e;
+  --primary: #a45238;
+  --primary-ink: #88422e;
+  --mint: #7cc5a3;
+  --mint-ink: #1d6b4a;
+  --warn: #e8a33d;
+  --warn-ink: #8a5a12;
+
+  /* the dark band (pricing, footer): same ink as body text */
+  --night: #1c1917;
+  --night-text: #f6f2eb;
+  --night-sub: #baaca0;
+  --night-line: rgba(244, 243, 238, 0.12);
+
+  /* three elevations: hairline, raised card, floating overlay */
+  --shadow-hair: 0 1px 2px rgba(31, 35, 40, 0.05);
+  --shadow:
+    0 1px 2px rgba(31, 35, 40, 0.04), 0 8px 24px -8px rgba(31, 35, 40, 0.1);
+  --shadow-float:
+    0 2px 4px rgba(31, 35, 40, 0.04), 0 24px 56px -16px rgba(31, 35, 40, 0.22);
+
+  /* one easing for everything, plus a slower one for large reveals */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-slow: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* template (shadcn) variables mapped onto the tokens */
+  --background: var(--bg);
+  --foreground: var(--text);
+  --card-foreground: var(--text);
+  --popover: var(--card);
+  --popover-foreground: var(--text);
+  --primary-foreground: var(--card);
+  --secondary: var(--bg-sub);
+  --secondary-foreground: var(--text);
+  --muted: var(--bg-sub);
+  --muted-foreground: var(--text-sub);
+  --accent: var(--bg-sub);
+  --accent-foreground: var(--text);
+  --destructive: var(--warn);
+  --destructive-foreground: var(--card);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--brand);
+  --chart-1: var(--primary);
+  --chart-2: var(--mint);
+  --chart-3: var(--warn);
+  --chart-4: var(--primary-ink);
+  --chart-5: var(--text-sub);
+  --sidebar: var(--bg-sub);
+  --sidebar-foreground: var(--text);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--card);
+  --sidebar-accent: var(--bg-sub);
+  --sidebar-accent-foreground: var(--text);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--brand);
+
+  /* Inter for text and UI, Fraunces for Latin display type; CJK
+     headings switch display to the sans stack (global.css) */
+  --font-sans:
+    var(--font-brand), system-ui, -apple-system, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans', 'Noto Sans CJK SC', sans-serif;
+  --font-display: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+  --font-serif: var(--font-display);
+  --font-mono: var(--font-mono-face), ui-monospace, 'SF Mono', monospace;
+
+  /* radii: 8 chips, 12 buttons and inputs, 16 cards, 24 media frames,
+     999 pills */
+  --radius-chip: 8px;
+  --radius: 12px;
+  --radius-card: 16px;
+  --radius-frame: 24px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+
+  --radius-xs: var(--radius-chip);
+  --radius-sm: var(--radius-chip);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius-card);
+  --radius-2xl: var(--radius-card);
+  --radius-3xl: var(--radius-frame);
+
+  /* three elevation levels */
+  --shadow-2xs: var(--shadow-hair);
+  --shadow-xs: var(--shadow-hair);
+  --shadow-sm: var(--shadow-hair);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow);
+  --shadow-lg: var(--shadow-float);
+  --shadow-xl: var(--shadow-float);
+  --shadow-2xl: var(--shadow-float);
+
+  --color-bg: var(--bg);
+  --color-bg-sub: var(--bg-sub);
+  --color-text: var(--text);
+  --color-text-sub: var(--text-sub);
+  --color-line: var(--line);
+  --color-primary-ink: var(--primary-ink);
+  --color-mint: var(--mint);
+  --color-warn: var(--warn);
+  --color-warn-ink: var(--warn-ink);
+  --color-mint-ink: var(--mint-ink);
+  --color-brand: var(--brand);
+  --color-line-strong: var(--line-strong);
+  --color-night: var(--night);
+  --color-night-text: var(--night-text);
+  --color-night-sub: var(--night-sub);
+  --color-night-line: var(--night-line);
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, Arial, sans-serif;
+  line-height: 1.6;
+}
+main {
+  max-width: 1280px;
+  margin: auto;
+  padding: 32px 24px;
+}
+h1 {
+  font-family: Fraunces, Georgia, serif;
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+h2 {
+  font-size: 1.125rem;
+}
+.eyebrow {
+  font-family: monospace;
+}
+.lede {
+  font-size: 1.25rem;
+}
+.costs,
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.costs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.costs article {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+figure {
+  margin: 0;
+}
+figcaption {
+  font-weight: 600;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+section {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+a {
+  color: var(--primary);
+}
+summary {
+  cursor: pointer;
+  margin: 16px 0;
+}
+footer {
+  padding: 24px 0;
+}
+@media (max-width: 600px) {
+  main {
+    padding: 20px 16px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  .costs {
+    grid-template-columns: 1fr;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "fields": {
+    "order_no": "Order No",
+    "user": "User",
+    "amount": "Amount",
+    "product": "Product",
+    "description": "Description",
+    "type": "Type",
+    "provider": "Provider",
+    "created_at": "Created At",
+    "status": "Status",
+    "action": "Action"
+  },
+  "list": {
+    "title": "Payments",
+    "crumbs": {
+      "admin": "Admin",
+      "payments": "Payments"
+    },
+    "tabs": {
+      "all": "All",
+      "subscription": "Subscription",
+      "one-time": "One-Time"
+    },
+    "filters": {
+      "status": {
+        "title": "Status",
+        "options": {
+          "all": "All",
+          "paid": "Paid",
+          "created": "Created",
+          "failed": "Failed",
+          "refunding": "Refunding",
+          "refunded": "Refunded"
+        }
+      },
+      "provider": {
+        "title": "Provider",
+        "options": {
+          "all": "All",
+          "stripe": "Stripe",
+          "creem": "Creem",
+          "lemonsqueezy": "Lemonsqueezy",
+          "paypal": "Paypal"
+        }
+      }
+    },
+    "search": {
+      "order_no": {
+        "title": "Order No",
+        "placeholder": "Order No"
+      }
+    }
+  },
+  "refund": {
+    "title": "Refund order",
+    "button": "Refund",
+    "manual_button": "Refund in {provider} dashboard",
+    "confirm": "Confirm refund",
+    "manual_confirm": "Cash refunded externally: reclaim credits and mark refunded",
+    "amount": "Cash refund",
+    "credits": "Unused order credits to reclaim",
+    "balance": "Current user balance",
+    "note": "Only unused credits from this order are reclaimed. Actual amount is calculated again on confirmation. This does not cancel a subscription.",
+    "manual_note": "Complete the full cash refund in the provider dashboard first. Confirming below only updates the local order and credits; it does not transfer money.",
+    "pending": "Refund in progress. Await provider confirmation; do not submit another refund.",
+    "success": "Refund completed. Actually reclaimed {credits} credits.",
+    "failure": "Refund rejected: {reason}. Credits were not changed. Check the provider configuration or payment, then retry.",
+    "unknown": "The refund response is uncertain or local reconciliation failed. The order remains in progress. Check the provider dashboard and verified webhook delivery before taking further action.",
+    "back": "Back to payments",
+    "refunded": "Refunded",
+    "refunding": "Refunding",
+    "actual": "Actually reclaimed credits",
+    "orders": "Orders",
+    "none": "No orders"
+  }
+}

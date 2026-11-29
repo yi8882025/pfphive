@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "title": "PFPHive",
+    "description": "オリジナルのアニメアイコン、ペアアイコン、おしゃれアイコン、ヘッダー画像を無料でダウンロード。X・Instagram・LINE・Discordにそのまま使えます。アイコンメーカーとAIアイコンメーカーも。"
+  },
+  "sign": {
+    "sign_in_title": "ログイン",
+    "sign_in_description": "おかえりなさい。クレジットとAIアイコンはここにあります。",
+    "sign_up_title": "新規登録",
+    "sign_up_description": "無料登録。メール確認後、AIアイコン生成を2回プレゼント。",
+    "email_title": "メールアドレス",
+    "email_placeholder": "メールアドレスを入力",
+    "password_title": "パスワード",
+    "password_placeholder": "パスワードを入力",
+    "forgot_password": "パスワードをお忘れですか？",
+    "or": "または",
+    "continue": "続ける",
+    "no_account": "アカウントをお持ちでないですか？",
+    "already_have_account": "すでにアカウントをお持ちですか？",
+    "email_sign_in": "メールアドレスでログイン",
+    "google_sign_in_title": "Googleでログイン",
+    "github_sign_in_title": "GitHubでログイン",
+    "close_title": "閉じる",
+    "cancel_title": "キャンセル",
+    "sign_out_title": "ログアウト",
+    "billing_title": "お支払い",
+    "name_title": "名前",
+    "name_placeholder": "名前を入力",
+    "email_verification_hint": "受信できるメールアドレスを使ってください。登録後にメールアドレスの確認が必要です。",
+    "admin_title": "管理画面",
+    "credits_title": "クレジット：{credits}",
+    "verification_delivery_failed": "確認メールを送信できませんでした。再送信してください。",
+    "verify_email_sent": "確認メールを送信しました。受信トレイをご確認ください。",
+    "verify_email_required": "ログインする前にメールアドレスを確認してください。",
+    "resend_verification": "確認メールを再送",
+    "resend_verification_sent": "確認メールを再送しました。受信トレイをご確認ください。",
+    "verify_email_page_title": "メールをご確認ください",
+    "verify_email_page_description": "続けるには、次のアドレスに送ったリンクをクリックしてください：",
+    "verify_email_continue": "続ける",
+    "verify_email_tip": "確認が終わったら「続ける」をクリックしてください。",
+    "verify_email_not_verified_yet": "まだ確認されていません。先にメール内のリンクをクリックしてください。",
+    "verify_email_account_mismatch": "{current} でログイン中です。このページは {expected} の確認を待っています。",
+    "resend_verification_countdown": "確認メールを再送（{seconds}秒）",
+    "resend_verification_wait": "再送まで{seconds}秒お待ちください。",
+    "back_to_sign_in": "ログインに戻る",
+    "remember_me": "ログイン状態を保持",
+    "popup_blocked": "ポップアップがブロックされました。リダイレクトを試しています…",
+    "sign_in_failed": "ログインできませんでした",
+    "trial_note": "新規アカウントはStandard画像を1枚試せます（試用[[trialCredits]]クレジット）。透かし付きプレビューはPayPalで1枚[[unlockPrice]]で解除できます。",
+    "admin_sign_in_title": "管理者ログイン",
+    "admin_sign_in_description": "既存の管理者メールアドレスとパスワードでログインしてください。",
+    "admin_sign_in_failed": "メールアドレス、パスワード、管理者権限を確認して再試行してください。",
+    "admin_rate_limited": "試行回数が多すぎます。1分待ってから再試行してください。"
+  },
+  "payment": {
+    "choose_payment_method": "お支払い方法を選択",
+    "choose_payment_method_description": "",
+    "cancel_title": "キャンセル",
+    "unavailable": "このプランで利用できる支払い方法はありません。",
+    "monthly_waffo_only": "月額プランはWaffoのみ対応しています。"
+  },
+  "locale_detector": {
+    "title": "ブラウザの言語は{locale}です。切り替えますか？",
+    "switch_to": "{locale}に切り替える"
+  },
+  "toast": {
+    "profile_updated": "プロフィールを更新しました",
+    "apikey_updated": "APIキーを更新しました",
+    "apikey_deleted": "APIキーを削除しました",
+    "apikey_created": "APIキーを作成しました",
+    "subscription_canceled": "サブスクリプションを解約しました",
+    "copied": "コピーしました"
+  },
+  "uploader": {
+    "upload": "アップロード",
+    "max": "最大{size}MB",
+    "uploading": "アップロード中…",
+    "failed": "アップロードに失敗しました",
+    "replace": "新しい画像をアップロードして差し替え"
+  },
+  "payment_result": {
+    "pending": {
+      "title": "支払いを確認中",
+      "description": "決済サービスからの確認を待っています。確認後にクレジットが付与されます。"
+    },
+    "paid": {
+      "title": "支払い確認済み",
+      "description": "支払いを確認し、アカウントにクレジットを付与しました。"
+    },
+    "failed": {
+      "title": "支払い未完了",
+      "description": "この注文の支払いは完了していません。再購入の前に注文履歴をご確認ください。"
+    },
+    "refunded": {
+      "title": "返金済み",
+      "description": "支払いは返金されました。更新後のクレジット残高をご確認ください。"
+    },
+    "manual_review": {
+      "title": "注文の確認が必要です",
+      "description": "この注文は担当者による確認が必要です。注文番号を添えてお問い合わせください。"
+    },
+    "error": {
+      "title": "支払いを確認できません",
+      "description": "注文を照会できませんでした。支払いの失敗を意味するものではありません。再度ご確認ください。"
+    },
+    "auth": {
+      "title": "ログインして注文を確認",
+      "description": "セッションの有効期限が切れました。購入に使用したアカウントでログインしてください。"
+    },
+    "still_pending": "確認に時間がかかっています。再確認するか、後ほど注文履歴をご確認ください。",
+    "order": "注文番号",
+    "amount": "注文金額",
+    "credits": "付与クレジット",
+    "retry": "再確認",
+    "sign_in": "ログイン",
+    "balance": "残高を見る",
+    "orders": "注文を見る",
+    "contact": "サポートに連絡",
+    "invalid_order": "注文番号が無効です。",
+    "image_unlocked": "元の画像を透かしなしでダウンロードできます。新しい生成クレジットは追加されません。",
+    "download_image": "画像を開く",
+    "back_photo": "元の写真に戻る",
+    "credited": "クレジットが追加されました。"
+  },
+  "purchase": {
+    "starter": "10枚を購入 · [[pack1Price]]",
+    "locked": "購入後に利用可能",
+    "taxes": "価格は米ドルで、適用税は含まれていません。税額と最終合計は決済画面に表示されます。支払い確認後にクレジットが付与されます。",
+    "summary": "{price} · {credits}クレジット · Standardは1枚[[standardCredits]]クレジット。税金は決済時に表示されます。",
+    "single_summary": "{price} · 作成済み画像1枚 · 生成クレジットなし"
+  },
+  "password_reset": {
+    "title": "パスワードをお忘れですか？",
+    "reset": "パスワードを再設定",
+    "email": "メールアドレス",
+    "password": "新しいパスワード（8〜128文字）",
+    "send": "再設定リンクを送信",
+    "sent": "このメールアドレスが登録されている場合は、手順を記載したメールが届きます。",
+    "success": "パスワードを更新しました。新しいパスワードでログインしてください。",
+    "invalid": "リンクが無効か、有効期限が切れています。新しいリンクをリクエストしてください。",
+    "retry": "少し時間をおいて、もう一度お試しください。",
+    "unavailable": "現在、パスワードの再設定はご利用いただけません。",
+    "sign_in": "ログインに戻る",
+    "email_body": "1時間以内にこのリンクからパスワードを再設定してください。リンクは1回のみ使用できます。",
+    "google_only": "このアカウントはGoogleログインを使用しています。Googleでログインしてください。パスワードは作成されていません。",
+    "ignore": "このメールに心当たりがない場合は、無視してください。"
+  }
+}

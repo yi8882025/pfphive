@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Fotos de roupa para Shopee: capa com manequim invisível",
+    "description": "Crie a foto de capa das suas roupas na Shopee: manequim invisível em fundo branco, formato 1:1, peça centralizada e o mesmo padrão em toda a loja."
+  },
+  "anchor": "Fotos de roupa para Shopee",
+  "breadcrumb": "Shopee",
+  "h1": "Fotos de roupa para a Shopee",
+  "subtitle": "Na Shopee a capa aparece pequena, ao lado de dezenas de outras. Envie uma foto da peça no cabide ou no manequim e receba uma capa 1:1 com manequim invisível em fundo branco, com a peça centralizada e grande no quadro.",
+  "generate_label": "Criar capa para Shopee",
+  "sections": [
+    {
+      "title": "O que faz uma capa se destacar",
+      "items": [
+        {
+          "title": "Formato quadrado",
+          "body": "A busca da Shopee mostra as capas quadradas. Em 1:1 a peça sai em 2048 × 2048, com resolução de sobra para o zoom."
+        },
+        {
+          "title": "Peça grande no quadro",
+          "body": "Na miniatura, cada pixel conta. Com margem Justo a peça ocupa cerca de 90% da imagem."
+        },
+        {
+          "title": "Fundo limpo",
+          "body": "Um fundo branco sem objetos faz o comprador entender na hora o que você vende, e deixa a sua loja com cara profissional."
+        }
+      ]
+    },
+    {
+      "title": "Por que manequim invisível na capa",
+      "paragraphs": [
+        "A foto no cabide é a mais fácil de tirar, mas o gancho aparece e os ombros ficam com o formato do cabide. A foto com modelo mostra o caimento, mas custa caro e muda de uma peça para outra. O manequim invisível fica no meio: mostra o formato da roupa vestida sem pessoa e sem cabide.",
+        "Tire a foto com a peça pendurada numa porta lisa, de frente, com luz de janela. A IA tira o cabide, arredonda os ombros e coloca a peça no fundo branco."
+      ]
+    },
+    {
+      "title": "Monte o anúncio completo",
+      "steps": [
+        {
+          "title": "Capa",
+          "body": "Manequim invisível, fundo branco, 1:1. A ferramenta lembra as configurações para as próximas peças."
+        },
+        {
+          "title": "Fotos seguintes",
+          "body": "Costas da peça, flat lay, detalhe do tecido e da etiqueta e a tabela de medidas."
+        },
+        {
+          "title": "Vídeo",
+          "body": "A Shopee valoriza vídeo no anúncio. Mostre a peça vestida no vídeo e deixe a capa limpa."
+        }
+      ]
+    },
+    {
+      "title": "Confira as regras atuais",
+      "paragraphs": [
+        "As regras de imagem da Shopee mudam com o tempo e algumas categorias têm exigências próprias. Confira a Central do Vendedor antes de publicar. A parte interna da gola é desenhada pela IA; compare o resultado com a peça."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Serve também para o Mercado Livre?",
+        "answer": "Serve. A mesma capa em fundo branco atende ao básico da foto principal do Mercado Livre na maioria das categorias."
+      },
+      {
+        "question": "Posso colocar texto ou selo de frete grátis na capa?",
+        "answer": "A ferramenta não adiciona texto, e muitas plataformas não aceitam texto na foto principal. Se quiser, use o selo em fotos secundárias."
+      },
+      {
+        "question": "E se a roupa estiver amassada?",
+        "answer": "Vincos leves podem ser suavizados, mas a ferramenta não passa a roupa. Use um vaporizador antes de fotografar para o melhor resultado."
+      },
+      {
+        "question": "Quanto custa cada capa?",
+        "answer": "O Padrão usa 2 créditos por geração. Gerações com falha devolvem os créditos; cada nova versão usa mais 2 créditos. Os pacotes são de pagamento único."
+      }
+    ]
+  },
+  "related_title": "Outras formas de usar",
+  "task_navigation": {
+    "label": "Escolha a foto de partida",
+    "links": [
+      {
+        "title": "Ver os exemplos",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Tenho foto no cabide",
+        "href": "/remover-cabide-foto-roupa#garment-upload"
+      },
+      {
+        "title": "Tenho foto vestida",
+        "href": "/tirar-pessoa-da-foto-de-roupa#garment-upload"
+      }
+    ]
+  }
+}

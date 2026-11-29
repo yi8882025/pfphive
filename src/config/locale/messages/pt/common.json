@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "title": "PFPHive",
+    "description": "Fotos de perfil de anime grátis, pfps estéticas, pfps combinando e banners para Discord — arte original, com criador de pfp grátis e gerador de pfp com IA."
+  },
+  "sign": {
+    "sign_in_title": "Entrar",
+    "sign_in_description": "Entre na sua conta",
+    "sign_up_title": "Criar conta",
+    "sign_up_description": "Crie uma conta",
+    "email_title": "E-mail",
+    "email_placeholder": "Digite seu e-mail",
+    "password_title": "Senha",
+    "password_placeholder": "Digite sua senha",
+    "forgot_password": "Esqueceu sua senha?",
+    "or": "Ou",
+    "continue": "Continuar",
+    "no_account": "Não tem uma conta?",
+    "already_have_account": "Já tem uma conta?",
+    "email_sign_in": "Entrar com e-mail",
+    "google_sign_in_title": "Entrar com o Google",
+    "github_sign_in_title": "Entrar com o GitHub",
+    "close_title": "Fechar",
+    "cancel_title": "Cancelar",
+    "sign_out_title": "Sair",
+    "billing_title": "Cobrança",
+    "name_title": "Nome",
+    "name_placeholder": "Digite seu nome",
+    "email_verification_hint": "Use um e-mail que você acessa. Você vai precisar confirmar o e-mail depois de criar a conta.",
+    "admin_title": "Painel administrativo",
+    "credits_title": "Créditos: {credits}",
+    "verification_delivery_failed": "Não foi possível enviar o e-mail de verificação. Tente reenviar.",
+    "verify_email_sent": "Enviamos um e-mail de confirmação. Confira sua caixa de entrada.",
+    "verify_email_required": "Confirme seu e-mail antes de entrar.",
+    "resend_verification": "Reenviar e-mail de confirmação",
+    "resend_verification_sent": "E-mail de confirmação reenviado. Confira sua caixa de entrada.",
+    "verify_email_page_title": "Confira seu e-mail",
+    "verify_email_page_description": "Para continuar, clique no link enviado para",
+    "verify_email_continue": "Continuar",
+    "verify_email_tip": "Depois de confirmar, clique em “Continuar”.",
+    "verify_email_not_verified_yet": "Ainda não confirmado. Clique primeiro no link do e-mail.",
+    "verify_email_account_mismatch": "Você entrou como {current}. Esta página está esperando {expected}.",
+    "resend_verification_countdown": "Reenviar e-mail de confirmação ({seconds} s)",
+    "resend_verification_wait": "Aguarde {seconds} s para reenviar.",
+    "back_to_sign_in": "Voltar para entrar",
+    "remember_me": "Lembrar de mim",
+    "popup_blocked": "Pop-up bloqueado. Tentando redirecionar…",
+    "sign_in_failed": "Não foi possível entrar",
+    "trial_note": "Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Prévia com marca d’água; desbloqueie uma imagem por [[unlockPrice]] via PayPal.",
+    "admin_sign_in_title": "Login de administrador",
+    "admin_sign_in_description": "Use seu e-mail e senha de administrador existentes.",
+    "admin_sign_in_failed": "Verifique o e-mail, a senha e o acesso de administrador e tente novamente.",
+    "admin_rate_limited": "Muitas tentativas. Aguarde um minuto e tente novamente."
+  },
+  "payment": {
+    "choose_payment_method": "Escolha a forma de pagamento",
+    "choose_payment_method_description": "",
+    "cancel_title": "Cancelar",
+    "unavailable": "Nenhum método de pagamento está disponível para este plano.",
+    "monthly_waffo_only": "Planos mensais estão disponíveis somente pelo Waffo."
+  },
+  "locale_detector": {
+    "title": "Seu navegador está em {locale}. Quer mudar o idioma?",
+    "switch_to": "Mudar para {locale}"
+  },
+  "toast": {
+    "profile_updated": "Perfil atualizado",
+    "apikey_updated": "Chave de API atualizada",
+    "apikey_deleted": "Chave de API excluída",
+    "apikey_created": "Chave de API criada",
+    "subscription_canceled": "Assinatura cancelada",
+    "copied": "Copiado"
+  },
+  "uploader": {
+    "upload": "Enviar",
+    "max": "Máx. {size} MB",
+    "uploading": "Enviando…",
+    "failed": "Falha no envio",
+    "replace": "Envie uma nova imagem para substituir"
+  },
+  "payment_result": {
+    "pending": {
+      "title": "Confirmando pagamento",
+      "description": "Aguardamos a confirmação do provedor de pagamento. Os créditos entram somente após a confirmação."
+    },
+    "paid": {
+      "title": "Pagamento confirmado",
+      "description": "Seu pagamento foi confirmado e os créditos foram adicionados à conta."
+    },
+    "failed": {
+      "title": "Pagamento não concluído",
+      "description": "Este pedido não foi pago. Confira seus pedidos antes de comprar novamente."
+    },
+    "refunded": {
+      "title": "Pagamento reembolsado",
+      "description": "O pagamento foi reembolsado. Confira seu saldo de créditos atualizado."
+    },
+    "manual_review": {
+      "title": "Pedido precisa de análise",
+      "description": "Este pedido precisa de análise manual. Entre em contato e informe o número do pedido."
+    },
+    "error": {
+      "title": "Não foi possível verificar o pagamento",
+      "description": "Não conseguimos consultar o pedido. Isso não significa que o pagamento falhou. Tente novamente."
+    },
+    "auth": {
+      "title": "Entre para consultar seu pedido",
+      "description": "Sua sessão expirou. Entre na conta usada nesta compra."
+    },
+    "still_pending": "A confirmação está demorando. Você pode consultar novamente ou voltar aos pedidos mais tarde.",
+    "order": "Pedido",
+    "amount": "Valor do pedido",
+    "credits": "Créditos adicionados",
+    "retry": "Consultar novamente",
+    "sign_in": "Entrar",
+    "balance": "Ver saldo",
+    "orders": "Ver pedidos",
+    "contact": "Falar com suporte",
+    "invalid_order": "Número de pedido inválido.",
+    "image_unlocked": "Sua imagem original está desbloqueada para baixar sem marca d’água. Não inclui novos créditos de geração.",
+    "download_image": "Abrir imagem",
+    "back_photo": "Voltar à sua foto",
+    "credited": "Seus créditos já estão disponíveis."
+  },
+  "purchase": {
+    "starter": "Comprar 10 imagens · [[pack1Price]]",
+    "locked": "Disponível após a compra",
+    "taxes": "Preços em dólares americanos, antes dos impostos aplicáveis. Impostos e total final são exibidos no checkout. Os créditos são adicionados após a confirmação do pagamento.",
+    "summary": "{price} · {credits} créditos · Standard usa [[standardCredits]] créditos por imagem. Impostos no checkout.",
+    "single_summary": "{price} · 1 imagem existente · sem créditos de geração"
+  },
+  "password_reset": {
+    "title": "Esqueceu sua senha?",
+    "reset": "Redefinir senha",
+    "email": "E-mail",
+    "password": "Nova senha (8–128 caracteres)",
+    "send": "Enviar link",
+    "sent": "Se este e-mail estiver cadastrado, você receberá as instruções em breve.",
+    "success": "Senha atualizada. Entre com sua nova senha.",
+    "invalid": "Este link é inválido ou expirou. Solicite outro.",
+    "retry": "Aguarde um momento e tente novamente.",
+    "unavailable": "A recuperação de senha está indisponível no momento.",
+    "sign_in": "Voltar para entrar",
+    "email_body": "Use este link em até uma hora para redefinir sua senha. Ele só pode ser usado uma vez.",
+    "google_only": "Esta conta usa o login do Google. Entre com o Google; nenhuma senha foi criada.",
+    "ignore": "Se você não solicitou este e-mail, pode ignorá-lo."
+  }
+}

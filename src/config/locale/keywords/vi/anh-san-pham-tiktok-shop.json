@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "title": "Ảnh sản phẩm quần áo cho TikTok Shop: ảnh chính nền trắng",
+    "description": "Tạo ảnh chính cho sản phẩm quần áo trên TikTok Shop: ảnh ma-nơ-canh vô hình nền trắng, tỷ lệ 1:1, sản phẩm căn giữa và đồng bộ cả gian hàng."
+  },
+  "anchor": "Ảnh sản phẩm TikTok Shop",
+  "breadcrumb": "TikTok Shop",
+  "h1": "Ảnh sản phẩm quần áo cho TikTok Shop",
+  "subtitle": "Trên TikTok Shop, ảnh chính hiện rất nhỏ trên thẻ sản phẩm. Tải ảnh áo treo móc hoặc trên ma-nơ-canh lên để nhận ảnh ma-nơ-canh vô hình 1:1 nền trắng, sản phẩm căn giữa và to rõ trong khung.",
+  "generate_label": "Tạo ảnh TikTok Shop",
+  "sections": [
+    {
+      "title": "Ảnh chính trên TikTok Shop cần gì",
+      "items": [
+        {
+          "title": "Ảnh vuông",
+          "body": "Ảnh chính thường yêu cầu tỷ lệ 1:1 và rõ nét. Ở đây 1:1 xuất ảnh 2048 × 2048."
+        },
+        {
+          "title": "Nền sạch",
+          "body": "Nền trắng hoặc nền sáng trơn, không watermark, mã QR, chữ quảng cáo hay ảnh ghép."
+        },
+        {
+          "title": "Sản phẩm rõ ràng",
+          "body": "Sản phẩm đầy đủ, ở giữa và chiếm phần lớn khung hình. Khoảng trống Vừa dùng khoảng 85% khung."
+        }
+      ]
+    },
+    {
+      "title": "Vì sao dùng ma-nơ-canh vô hình cho ảnh chính",
+      "paragraphs": [
+        "Video và livestream đã cho khách thấy lúc mặc lên người; ảnh chính cần giúp khách nhận ra mẫu ngay trên thẻ sản phẩm nhỏ. Ảnh ma-nơ-canh vô hình có dáng 3D như đang mặc mà không có người mẫu hay ma-nơ-canh gây rối mắt.",
+        "Ảnh treo móc dễ chụp nhất: treo áo lên cửa hoặc tường trắng, chụp chính diện. AI sẽ xóa móc, chỉnh vai áo tròn tự nhiên và đặt sản phẩm lên nền trắng tinh."
+      ]
+    },
+    {
+      "title": "Làm trọn bộ ảnh sản phẩm",
+      "steps": [
+        {
+          "title": "Ảnh chính",
+          "body": "Ma-nơ-canh vô hình, nền trắng, 1:1. Công cụ nhớ thiết lập cho các sản phẩm sau."
+        },
+        {
+          "title": "Ảnh phụ",
+          "body": "Mặt sau sản phẩm, ảnh flatlay, ảnh chụp thật chất liệu, nhãn mác và bảng size."
+        },
+        {
+          "title": "Video",
+          "body": "Để video ngắn và livestream thể hiện lúc mặc, ảnh chính giữ gọn gàng để khách dễ so sánh."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra quy định mới nhất",
+      "paragraphs": [
+        "Quy định hình ảnh của TikTok Shop thay đổi theo thời gian và mỗi ngành hàng có thể khác nhau. Trên đây là các yêu cầu phổ biến; hãy kiểm tra Trung tâm Người bán trước khi đăng. Mặt trong cổ áo do AI vẽ, nên hãy so với sản phẩm thật."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Ảnh này dùng cho Shopee được không?",
+        "answer": "Được. Ảnh 1:1 nền trắng cũng hợp làm ảnh bìa trên Shopee và Lazada."
+      },
+      {
+        "question": "Có chắc được duyệt không?",
+        "answer": "Chúng tôi không thể đảm bảo: sàn còn xét sản phẩm, ngành hàng và nội dung tin đăng. Nền, kích thước và việc không lộ ma-nơ-canh đáp ứng yêu cầu cơ bản của ảnh chính."
+      },
+      {
+        "question": "Áo bị nhăn thì sao?",
+        "answer": "Nếp nhăn nhẹ có thể được làm mịn, nhưng công cụ không phải để ủi đồ; nếp sâu có thể vẫn còn. Ủi hơi trước khi chụp cho kết quả tốt nhất."
+      },
+      {
+        "question": "Chèn chữ khuyến mãi lên ảnh được không?",
+        "answer": "Công cụ không thêm chữ, và ảnh chính thường không được có chữ quảng cáo. Nếu cần, hãy đặt chữ ở các ảnh phụ."
+      }
+    ]
+  },
+  "related_title": "Cách dùng khác"
+}

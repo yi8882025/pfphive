@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "realWalletOrPaymentTested": false,
+  "report": [
+    {
+      "device": "desktop",
+      "scenario": "eligible",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "desktop",
+      "scenario": "unsupported",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 0
+    },
+    {
+      "device": "desktop",
+      "scenario": "no_wallet",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "desktop",
+      "scenario": "load_error",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "ios",
+      "scenario": "eligible",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "ios",
+      "scenario": "unsupported",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 0
+    },
+    {
+      "device": "ios",
+      "scenario": "no_wallet",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "ios",
+      "scenario": "load_error",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "android",
+      "scenario": "eligible",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "android",
+      "scenario": "unsupported",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 0
+    },
+    {
+      "device": "android",
+      "scenario": "no_wallet",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    },
+    {
+      "device": "android",
+      "scenario": "load_error",
+      "passed": true,
+      "synthetic": true,
+      "sessionRequests": 1
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-24",
+  "coreSourceMetadata": {
+    "src/config/locale/messages/en/pages/index.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/en/pages/ghost-mannequin.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/en/pages/flat-lay.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/zh/pages/index.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/zh/pages/ghost-mannequin.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/zh/pages/flat-lay.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/es/pages/index.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/es/pages/ghost-mannequin.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/es/pages/flat-lay.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/pt/pages/index.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/pt/pages/ghost-mannequin.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/pt/pages/flat-lay.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/ja/pages/index.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/ja/pages/ghost-mannequin.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/ja/pages/flat-lay.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/vi/pages/index.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/vi/pages/ghost-mannequin.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/messages/vi/pages/flat-lay.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    },
+    "src/config/locale/keywords/en/clothing-photo-editor.json": {
+      "metadataAndCoreHeadingUnchanged": true
+    }
+  },
+  "allExistingCaseAssetsUnchanged": true,
+  "caseVideoAndHeroBehaviorUnchanged": true,
+  "newForeignImages": false,
+  "fabricatedReviews": false,
+  "paymentsChanged": false
+}

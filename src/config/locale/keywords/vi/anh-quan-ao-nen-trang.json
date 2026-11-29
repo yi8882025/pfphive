@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "Ảnh quần áo nền trắng cho Shopee, TikTok Shop, Lazada",
+    "description": "Tạo ảnh sản phẩm quần áo nền trắng tinh từ ảnh bạn đã chụp: nền #FFFFFF, sản phẩm căn giữa, khoảng trống đồng đều cho cả shop, ảnh 2048 px."
+  },
+  "anchor": "Ảnh quần áo nền trắng",
+  "breadcrumb": "Nền trắng",
+  "h1": "Ảnh sản phẩm quần áo nền trắng",
+  "subtitle": "AI tạo lại toàn bộ ảnh sản phẩm từ ảnh ma-nơ-canh, móc treo, ảnh trải phẳng hoặc ảnh người mặc. Công cụ không cắt tách áo và không chỉ thay nền. Màu, họa tiết, chữ, nút, nhãn và phom có thể thay đổi; hãy kiểm tra trước khi đăng.",
+  "generate_label": "Tạo ảnh nền trắng",
+  "sections": [
+    {
+      "title": "Nền trắng: màu mục tiêu #FFFFFF",
+      "paragraphs": [
+        "AI tạo lại toàn bộ ảnh sản phẩm từ ảnh ma-nơ-canh, móc treo, ảnh trải phẳng hoặc ảnh người mặc. Công cụ không cắt tách áo và không chỉ thay nền. Màu, họa tiết, chữ, nút, nhãn và phom có thể thay đổi; hãy kiểm tra trước khi đăng.",
+        "Hậu xử lý dùng khung nền #FFFFFF (RGB 255, 255, 255). Nếu các góc ảnh tạo ra không khớp, hệ thống giữ khung hình AI; bạn vẫn cần kiểm tra nền và quần áo.",
+        "Ảnh trải phẳng có sẵn được dựng lại thành hiệu ứng ma-nơ-canh vô hình ba chiều. Hiện chưa có cách giữ nguyên ảnh trải phẳng và chỉ đổi nền trắng."
+      ]
+    },
+    {
+      "title": "Áo trắng trên nền trắng",
+      "paragraphs": [
+        "Áo sơ mi trắng đặt trên nền trắng tinh dễ mất đường viền, nhất là ở vai và tay áo, nơi vải sáng nhất. Trong lưới sản phẩm, nó trông như chỉ còn cổ áo và hàng cúc lơ lửng.",
+        "Có hai cách. Nền xám nhạt (#F2F2F2) giữ đường viền rõ mà trang vẫn trông trắng. Hoặc giữ nền trắng tinh và làm ảnh trải phẳng: công cụ flat lay có thể thêm bóng đổ nhẹ dưới sản phẩm để tạo đường viền. Nếu sàn yêu cầu nền trắng tinh cho ảnh chính, hãy dùng nền trắng ở đó và xám nhạt cho website riêng."
+      ]
+    },
+    {
+      "title": "Những điều cơ bản trên từng sàn",
+      "items": [
+        {
+          "title": "Shopee",
+          "body": "Ảnh bìa hiện dạng hình vuông trong kết quả tìm kiếm. Ảnh 1:1 nền trắng, sản phẩm chiếm phần lớn khung hình sẽ dễ nổi bật hơn."
+        },
+        {
+          "title": "TikTok Shop",
+          "body": "Ảnh chính nên là ảnh vuông, rõ nét, nền sáng và sạch, không chèn chữ hay khung viền. Ảnh 2048 × 2048 dư độ phân giải cho màn hình điện thoại."
+        },
+        {
+          "title": "Lazada",
+          "body": "Ảnh đầu tiên thường được yêu cầu nền trắng hoặc nền trơn, chỉ có sản phẩm. Các ảnh sau có thể dùng ảnh chi tiết hoặc ảnh người mẫu."
+        }
+      ]
+    },
+    {
+      "title": "Cùng khoảng trống cho mọi sản phẩm",
+      "paragraphs": [
+        "Khoảng trống quyết định sản phẩm chiếm bao nhiêu khung hình: Sát dùng khoảng 90% khung, Vừa khoảng 85% và Rộng khoảng 75%. Chọn một lần là công cụ nhớ, nên áo thun và váy dài hiện cùng tỷ lệ trên gian hàng.",
+        "Quy định của các sàn thay đổi theo thời gian, và mỗi ngành hàng có thể có yêu cầu riêng. Hãy xem danh sách trên như điểm bắt đầu và kiểm tra quy định mới nhất trong Kênh Người Bán."
+      ]
+    },
+    {
+      "title": "Nguồn chính thức · kiểm tra ngày 2026-11-13",
+      "paragraphs": [
+        "Không bảo đảm được duyệt. Hãy kiểm tra quy định hiện hành của sàn, ngành hàng và từng chi tiết so với sản phẩm thật."
+      ],
+      "links": [
+        {
+          "title": "Amazon",
+          "href": "https://m.media-amazon.com/images/G/39/help/Clothing_Styleguide_EN_AE._CB1198675309_.pdf"
+        },
+        {
+          "title": "Etsy",
+          "href": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop"
+        },
+        {
+          "title": "Shopify",
+          "href": "https://help.shopify.com/en/manual/products/product-media/product-media-types"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Nền có thật sự trắng tinh không?",
+        "answer": "Hậu xử lý dùng khung nền #FFFFFF (RGB 255, 255, 255). Nếu các góc ảnh tạo ra không khớp, hệ thống giữ khung hình AI; bạn vẫn cần kiểm tra nền và quần áo. AI tạo lại toàn bộ ảnh sản phẩm từ ảnh ma-nơ-canh, móc treo, ảnh trải phẳng hoặc ảnh người mặc. Công cụ không cắt tách áo và không chỉ thay nền. Màu, họa tiết, chữ, nút, nhãn và phom có thể thay đổi; hãy kiểm tra trước khi đăng."
+      },
+      {
+        "question": "Ảnh có chắc được sàn duyệt không?",
+        "answer": "Chúng tôi không thể đảm bảo: sàn còn xét cả sản phẩm, ngành hàng và nội dung tin đăng. Nền trắng, không lộ ma-nơ-canh và kích thước ảnh đáp ứng yêu cầu cơ bản của ảnh chính."
+      },
+      {
+        "question": "Có thêm bóng đổ được không?",
+        "answer": "Ảnh ma-nơ-canh vô hình không có bóng, hợp làm ảnh chính. Nếu muốn bóng mờ nhẹ trên nền trắng, hãy dùng công cụ flatlay."
+      },
+      {
+        "question": "Muốn nền trong suốt thì sao?",
+        "answer": "Công cụ này không có: kết quả là JPG nền trắng hoặc xám nhạt, đúng loại nền mà các sàn yêu cầu. Nếu cần ảnh tách nền để ghép banner hay quảng cáo, hãy đưa ảnh nền trắng qua một công cụ xóa phông."
+      },
+      {
+        "question": "Tải được những kích thước nào?",
+        "answer": "2048 × 2048 với 1:1, 2048 × 2560 với 4:5 và 2048 × 2731 với 3:4."
+      }
+    ]
+  },
+  "related_title": "Cách dùng khác"
+}

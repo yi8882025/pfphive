@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "transaction_no": "交易編號",
+    "description": "說明",
+    "type": "類型",
+    "scene": "使用情境",
+    "credits": "點數",
+    "expires_at": "到期時間",
+    "created_at": "建立時間",
+    "action": "操作",
+    "trial_description": "試用點數",
+    "refund_description": "退款後扣回此訂單未使用的點數"
+  },
+  "list": {
+    "title": "點數紀錄",
+    "tabs": {
+      "all": "全部",
+      "grant": "發放",
+      "consume": "使用"
+    }
+  },
+  "view": {
+    "title": "點數餘額",
+    "buttons": {
+      "purchase": "購買點數"
+    }
+  }
+}

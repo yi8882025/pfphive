@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "title": "Etsy Clothing Photos: Flat Lays for Handmade and Vintage Shops",
+    "description": "Make consistent Etsy clothing photos from hanger or mannequin shots: flat lays on light wood, linen or white, 2048 px on the short edge, square or portrait."
+  },
+  "anchor": "Etsy clothing photos",
+  "breadcrumb": "Etsy photos",
+  "h1": "Clothing Photos for Your Etsy Shop",
+  "subtitle": "Etsy buyers shop with their eyes, and a shop where every thumbnail looks the same feels trustworthy. Upload a hanger or mannequin photo and get a flat lay on light wood, linen or a clean background, sized well above Etsy's recommended minimum.",
+  "generate_label": "Make an Etsy photo",
+  "sections": [
+    {
+      "title": "What Works on Etsy",
+      "paragraphs": [
+        "Use a clear first photo that represents the actual garment. Etsy recommends a landscape or square first image; this tool supports square 1:1, but no landscape ratio.",
+        "The light wood and linen backgrounds here were made for that look. White and light gray are there too if your shop is more minimal."
+      ]
+    },
+    {
+      "title": "Etsy Photo Basics",
+      "items": [
+        {
+          "title": "Size",
+          "body": "Etsy recommends listing photos at least 2000 px on the shortest side. Every download here is 2048 px on the short edge."
+        },
+        {
+          "title": "Thumbnail crop",
+          "body": "Search results show a cropped thumbnail. Standard or Loose padding keeps the whole garment visible when it's cropped."
+        },
+        {
+          "title": "More photos",
+          "body": "Include an unedited photograph of the actual item, plus close-ups of fabric, tags and condition. Use an AI flat lay only as a supplementary presentation after checking it against the garment."
+        }
+      ],
+      "links": [
+        {
+          "title": "Read Etsy’s current image requirements and exceptions",
+          "href": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop"
+        }
+      ],
+      "paragraphs": [
+        "Checked 2026-11-13. Etsy requires at least one unedited photograph of the actual item against a real-life background; listing-type exceptions apply."
+      ]
+    },
+    {
+      "title": "For Vintage Sellers",
+      "paragraphs": [
+        "Show the real condition with unedited photos of the garment, label, fabric and any wear or marks. An AI flat lay can supplement those photographs, but must not hide damage or change the item. Take measurements from the real garment.",
+        "Parts your photo doesn't show, like the back of the sleeves, are drawn by AI. Compare the result with the piece before you list it."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Etsy Photos FAQ",
+    "items": [
+      {
+        "question": "Which aspect ratio should I use for Etsy?",
+        "answer": "Choose 1:1 for the first image. Etsy recommends landscape or square first images; this tool has no landscape output ratio."
+      },
+      {
+        "question": "Can I use these images on Etsy?",
+        "answer": "Etsy requires an unedited actual-item photo, with exceptions for some listing types. An AI image must represent the item accurately and cannot hide flaws. Keep original detail and condition photos, check the current policy and exceptions, and only upload photographs you have permission to use."
+      },
+      {
+        "question": "Can I turn off the shadow?",
+        "answer": "Yes. Untick \"Soft shadow under the garment\" before you create the image."
+      },
+      {
+        "question": "Does it work for handmade knitwear?",
+        "answer": "Yes, but check the texture: the AI can smooth out a fine knit. Start from a sharp, well-lit photo at least 800 px on the short side, and add a close-up of the real knit to your listing."
+      }
+    ]
+  },
+  "related_title": "More ways to use it"
+}

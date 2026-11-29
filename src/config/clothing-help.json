@@ -1,0 +1,85 @@
+[
+  {
+    "slug": "supported-file-formats-and-sizes",
+    "question": "Which file formats and sizes are supported?",
+    "paragraphs": [
+      "Upload a JPG, PNG or WEBP of up to [[maxMB]] MB with a short side of at least [[minShortSide]] px. An image with a shorter side below [[minShortSide]] px will be rejected. Check the dimensions of the file you plan to send, especially if it is a cropped photo or a copy saved from a message.",
+      "The short side is whichever is smaller, the width or the height. For a portrait photo of a dress, check the width. For a landscape picture, check the height. A photo can be small enough in megabytes and still have too few pixels on its shorter side. If a cropped copy is too small, go back to the original garment photo.",
+      "On your computer, choose the saved file or copy the image and paste it into the uploader. If your photos are on your phone, open the phone upload option on the computer and scan the QR code with the phone. Select the clothing photos on your phone and check that they appear in the uploader on your computer.",
+      "In Batch processing, phone upload accepts up to [[batchFiles]] photos at a time. Keep one garment in each image. Check the file format, dimensions and size of each photo before sending the group."
+    ],
+    "description": "Upload JPEG, PNG or WebP files up to 15 MB, with a short edge of at least 800 px."
+  },
+  {
+    "slug": "edit-many-clothing-photos",
+    "question": "Can I edit many clothing photos at once?",
+    "paragraphs": [
+      "Yes. Batch processing accepts up to 10 photos at a time. Keep one garment per photo; each Standard generation uses 2 credits.",
+      "Prepare a separate image for each garment. Keep the entire item in the frame, photograph it from the front, and use even lighting and a plain background. For example, if you have several jackets on hangers, select a separate front view of each jacket instead of putting the jackets together in one picture.",
+      "Select the garment photos together in the batch uploader, choose the settings for the group and start processing. Each file must be a JPG, PNG or WEBP image of up to 15 MB. Check each photo against those requirements when choosing which files to include.",
+      "For a collection of hundreds of photos, use the batch guide to divide the collection into uploads. Standard generation uses two credits per image, so count the photos you plan to process when choosing a credit pack. If you need an enterprise arrangement for your collection, use the contact link in the guide to discuss your batch requirements."
+    ],
+    "description": "Batch processing accepts up to 10 clothing photos per upload, with each Standard generation using 2 credits."
+  },
+  {
+    "slug": "fix-inside-collar",
+    "question": "How do I fix the inside collar on a ghost mannequin image?",
+    "paragraphs": [
+      "Upload a separate photo of the inside collar as a reference when you generate the ghost mannequin image. Use the front garment photo as the main image and the inside neckline photo as the reference. Adding the collar reference to that generation costs no extra credits.",
+      "For a jacket photographed on a mannequin, look at the opening between the two sides of the collar. The mannequin may cover the lining, the back of the neckline or the area where a label sits. Photograph that area on the actual jacket so the reference shows what belongs inside the opening.",
+      "Use the same approach for a coat. A second front view with the mannequin still covering the neck does not show the missing area. Choose a reference in which you can see the inside of the collar, then use it alongside the full front view in Single item processing.",
+      "After generating the image, compare the inside neckline with your reference before publishing. Check whether the shape of the opening and any visible label agree with the garment. The AI infers details that the photos do not show. A reference gives it more information, and the generated collar still needs to be checked against the original."
+    ],
+    "description": "Add an inside-collar reference photo when generating, then compare the generated neckline and lettering with the garment."
+  },
+  {
+    "slug": "failed-generation",
+    "question": "What happens if a generation fails?",
+    "paragraphs": [
+      "Failed, timed-out and post-processing-failed generations return their credits when the tool or My images page checks their status. A failed Standard generation returns 2 credits.",
+      "In Batch processing, each photo is charged on its own. If one photo in a batch fails, only that photo's credits are returned, and you can upload it again on its own.",
+      "A failure is different from a result you do not like. Every new version of an image is a new generation and uses another [[standardCredits]] credits. If an image finished but is not usable, for example the print changed or part of the mannequin is still visible, contact us with the image and we will look at it. Credits used on images you downloaded and kept are not refunded.",
+      "To reduce failed or poor results, upload a JPG, PNG or WEBP of up to [[maxMB]] MB with a short side of at least [[minShortSide]] px. Show the whole garment from the front, use even light and a plain background, and keep one garment per photo.",
+      "If you are checking a batch, match each completed image to its original before deciding which garment to submit again. You can keep the completed photos and work on the one that needs another attempt in Single item processing."
+    ],
+    "description": "Failed generations return credits when their status is checked; generating another version costs 2 credits."
+  },
+  {
+    "slug": "credit-expiry-and-subscriptions",
+    "question": "Do credits expire? Is there a subscription?",
+    "paragraphs": [
+      "Credit packs are one-time purchases valid for 365 days, with no automatic renewal. New subscriptions are paused. Choose from the payment methods shown at checkout.",
+      "Check the expiry date and remaining balance of each credit grant in your account. Trial credits and purchased credits can have different expiry dates; buying a pack does not extend earlier grants.",
+      "To estimate what you need for a collection, count the images you plan to generate. Each Standard generation uses [[standardCredits]] credits. Generating a second version of the same garment uses credits again. For example, the Starter pack covers [[pack1Images]] Standard generations. If you spend some of those on another version of a coat, fewer generations remain for the other garments.",
+      "The single-image purchase on the pricing page serves a different purpose. It unlocks an existing trial image and adds no generation credits. Choose that option if you want that image, or review the one-time pack options if you also plan to generate photos of other garments."
+    ],
+    "description": "Credit packs are one-time purchases valid for 365 days; new subscriptions are paused."
+  },
+  {
+    "slug": "output-size",
+    "question": "What output size do I get?",
+    "paragraphs": [
+      "Every image is delivered with a [[outputShortEdge]] px short edge. Choose the shape before you generate: 1:1 gives [[squareSize]] px, 4:5 gives [[portrait45Size]] px and 3:4 gives [[portrait34Size]] px. All three sizes meet Etsy's recommendation of at least 2000 px in both dimensions. The square option also matches Shopify's guidance for square product images.",
+      "Pick 1:1 for stores and marketplaces that show square product grids. Pick 4:5 or 3:4 for taller garments such as dresses and coats, or for feeds that use portrait images.",
+      "You can also set how much space surrounds the garment: Tight, Standard or Loose. Ghost mannequin images use a white or light gray background; flat lays can also use light wood or linen.",
+      "The aspect ratio changes the shape of the image, not its sharpness. A small or blurry source photo will not become sharper because the output is [[outputShortEdge]] px, so upload a clear photo with a short side of at least [[minShortSide]] px. Trial previews have a watermark. With purchased credits you can download the full-size image without the trial watermark.",
+      "For example, if a listing template needs a square thumbnail of a long coat, start with the square canvas and check the space above the collar and below the hem. For a portrait listing, keep the same front view and choose the taller canvas before generating."
+    ],
+    "description": "Download JPGs with a 2048 px short edge; choose 1:1, 4:5 or 3:4 before generating."
+  },
+  {
+    "slug": "label-or-collar-changes",
+    "question": "Why might the AI change a label or collar?",
+    "paragraphs": [
+      "The AI infers parts of the garment that are hidden in the source photo. It may add a neck label, leave one out or redraw the inside collar. Before publishing, check each generated image against the actual garment and your source photos.",
+      "Consider a jacket photographed on a mannequin. You may be able to see the outside edge of its collar while the mannequin covers the inside neckline. Removing the mannequin leaves an area for which the front photo contains no detail. What appears in that area of the generated image is an inference about the missing part.",
+      "Compare both the label and its position with the garment. A label can go missing, or lettering can appear where the real lining is plain. Follow the collar edge from one shoulder to the other and look at where the lining meets the outer fabric. Check each garment separately when reviewing a batch.",
+      "If you still have the jacket, take a second photo looking directly into the neck opening. Add it as the inside-collar reference in Single item processing to give the AI more information about the lining and reduce guesswork. The reference costs no extra credits. Compare the new result with both photos, especially around any lettering, before publishing the listing."
+    ],
+    "related": {
+      "href": "/help/fix-inside-collar",
+      "label": "How to fix the inside collar with a reference photo"
+    },
+    "description": "AI regenerates garment details and may alter labels or collars, so compare every result with the actual item."
+  }
+]

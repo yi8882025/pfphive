@@ -1,0 +1,12 @@
+{
+  "legacyCasesUnchanged": 104,
+  "newCases": 8,
+  "providerCalls": 16,
+  "totalUsd": 0.308,
+  "allInputsFixed": true,
+  "allPromptsMatch": true,
+  "allStandard2K": true,
+  "allPostprocessedBytesMatch": true,
+  "allLocalesComplete": true,
+  "protectedFilesUnchanged": true
+}

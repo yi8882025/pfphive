@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "realSQLite": true,
+  "databaseProvider": "sqlite",
+  "protocolUrl": "file:isolated",
+  "serverVersion": "embedded libsql",
+  "clientTransport": "Sqlite3Client",
+  "clientVersion": "0.15.15",
+  "finalConcurrentReservedSlots": 20,
+  "rejectionCauseAsserted": "rate_limited",
+  "fulfilledBatches": 2,
+  "rejectedBatches": 1,
+  "adminFiltering": {
+    "generatedTasks": 4,
+    "internalReservationTasksVisible": 0,
+    "expiredAbandonedRowsRemaining": 0
+  },
+  "concurrentReservations": [
+    {
+      "request": 1,
+      "status": "fulfilled",
+      "slots": 10,
+      "error": null
+    },
+    {
+      "request": 2,
+      "status": "fulfilled",
+      "slots": 10,
+      "error": null
+    },
+    {
+      "request": 3,
+      "status": "rejected",
+      "slots": 0,
+      "error": "ApparelRateLimitError: rate_limited"
+    }
+  ],
+  "singleGeneration": {
+    "success": "success",
+    "creditsConsumed": 2,
+    "queryPassed": true
+  },
+  "quotaExhaustedSingle": {
+    "error": "rate_limited",
+    "creditsConsumed": 0,
+    "providerCalled": false
+  },
+  "realCreditLedger": true,
+  "lastCreditRace": {
+    "requests": 2,
+    "successful": 1,
+    "providerCalls": 1,
+    "remainingCredits": 0,
+    "subsequentRequest": "insufficient_credits"
+  },
+  "provider": "controlled mock",
+  "storage": "controlled memory; private R2 not verified",
+  "tests": [
+    "3 concurrent 10-slot requests admit exactly 2",
+    "expired abandoned reservations deleted; active/internal reservations absent from admin list/count",
+    "claimed leases cannot be client-deleted/reclaimed",
+    "other owner cannot claim lease",
+    "small upload rejected without charge",
+    "two tasks each charge the configured Standard image cost",
+    "single generate/createAITask/query succeeds; exhausted-quota single does not charge or call provider",
+    "provider failure refunds exactly once",
+    "ZIP streams 2 x 2MB owned files and cancels cleanly",
+    "live queued reservations renew across 10min; abandoned reservations expire",
+    "foreign and mixed-owner ZIP return 404 before any storage reads"
+  ],
+  "apiSpendUsd": 0
+}

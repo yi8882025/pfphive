@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "subscription_no": "訂閱編號",
+    "interval": "週期",
+    "provider": "金流服務商",
+    "current_period": "目前週期",
+    "plan": "方案",
+    "status": "狀態",
+    "amount": "金額",
+    "created_at": "建立時間",
+    "end_time": "結束時間",
+    "action": "操作"
+  },
+  "view": {
+    "title": "目前方案",
+    "tip": "你的訂閱將於 {date} 自動續訂",
+    "end_tip": "你的訂閱將於 {date} 自動取消",
+    "no_subscription": "尚未訂閱",
+    "buttons": {
+      "adjust": "調整方案",
+      "subscribe": "前往訂閱",
+      "manage": "管理訂閱",
+      "cancel": "取消訂閱"
+    },
+    "credit_terms": "月繳點數會在已付款週期結束時到期，不會累積到下期。取消訂閱後將停止續訂，目前已付款的週期與另外購買的一次性點數包仍然有效。",
+    "period_credits": "每個已付款週期 {credits} 點",
+    "monthly_cycle": "每月",
+    "past_due_tip": "本次續訂付款失敗。你仍然可以取消之後的續訂；先前已付款的點數只能在原本的有效期限內使用。"
+  },
+  "list": {
+    "title": "訂閱紀錄",
+    "tabs": {
+      "all": "全部",
+      "active": "使用中",
+      "pending_cancel": "待取消",
+      "canceled": "已取消",
+      "trialing": "試用中",
+      "paused": "已暫停",
+      "expired": "已過期",
+      "past_due": "續訂失敗"
+    }
+  },
+  "cancel": {
+    "title": "取消訂閱",
+    "description": "確定要取消之後的續訂嗎？已付款的週期會持續有效到期末，屆時剩餘的月繳點數會到期。此操作不會申請退款。",
+    "fields": {
+      "subscription_no": "訂閱編號",
+      "subscription_amount": "訂閱金額",
+      "interval_cycle": "付款週期",
+      "subscription_created_at": "訂閱建立時間",
+      "current_period": "目前週期",
+      "start_at": "開始時間",
+      "end_at": "結束時間"
+    },
+    "crumbs": {
+      "settings": "設定",
+      "billing": "帳單",
+      "cancel": "取消訂閱"
+    },
+    "buttons": {
+      "confirm_cancel": "確認取消"
+    },
+    "monthly_cycle": "每月"
+  }
+}

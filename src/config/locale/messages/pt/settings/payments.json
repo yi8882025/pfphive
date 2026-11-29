@@ -1,0 +1,41 @@
+{
+  "fields": {
+    "order_no": "Nº do pedido",
+    "user": "Usuário",
+    "amount": "Valor",
+    "product_name": "Produto",
+    "price": "Preço",
+    "paid_amount": "Valor pago",
+    "discount_amount": "Desconto",
+    "description": "Descrição",
+    "type": "Tipo",
+    "provider": "Provedor",
+    "created_at": "Criado em",
+    "status": "Status",
+    "action": "Ação",
+    "actions": {
+      "view_invoice": "Ver fatura",
+      "view_status": "Ver status do pagamento"
+    }
+  },
+  "list": {
+    "title": "Pagamentos",
+    "description": "Veja seus pagamentos",
+    "tabs": {
+      "all": "Todos",
+      "one-time": "Pagamento único",
+      "subscription": "Assinatura",
+      "renew": "Renovação"
+    }
+  },
+  "statuses": {
+    "pending": "Pendente",
+    "paid": "Pago",
+    "failed": "Falhou",
+    "canceled": "Cancelado",
+    "refunded": "Reembolsado",
+    "manual_review": "Em análise",
+    "created": "Pendente",
+    "completed": "Falhou"
+  }
+}

@@ -1,0 +1,754 @@
+{
+  "sitemapCount": 96,
+  "urlSetUnchanged": true,
+  "evidence": "URL generator and all URL-producing inputs equal base 6e88a9b; local production sitemap fetched and every loc crawled",
+  "failures": [],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 337949,
+      "rscBytes": 181217,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "bytes": 78596,
+      "rscBytes": 45472,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "status": 200,
+      "bytes": 86069,
+      "rscBytes": 49034,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ai-fashion-model",
+      "status": 200,
+      "bytes": 207433,
+      "rscBytes": 108999,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/batch-clothing-photo-editor",
+      "status": 200,
+      "bytes": 73979,
+      "rscBytes": 41750,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/clothes-color-changer",
+      "status": 200,
+      "bytes": 182236,
+      "rscBytes": 103459,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/clothing-photo-editor",
+      "status": 200,
+      "bytes": 311507,
+      "rscBytes": 168294,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/compare/claid",
+      "status": 200,
+      "bytes": 91619,
+      "rscBytes": 52175,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "bytes": 74082,
+      "rscBytes": 41728,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/es",
+      "status": 200,
+      "bytes": 336011,
+      "rscBytes": 182603,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/es/ai-fashion-model",
+      "status": 200,
+      "bytes": 207736,
+      "rscBytes": 109451,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/es/clothes-color-changer",
+      "status": 200,
+      "bytes": 184966,
+      "rscBytes": 105527,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/es/flat-lay",
+      "status": 200,
+      "bytes": 271911,
+      "rscBytes": 139689,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/es/ghost-mannequin",
+      "status": 200,
+      "bytes": 380189,
+      "rscBytes": 184771,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/es/pricing",
+      "status": 200,
+      "bytes": 141511,
+      "rscBytes": 76811,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/etsy-clothing-photos",
+      "status": 200,
+      "bytes": 210217,
+      "rscBytes": 103298,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/examples",
+      "status": 200,
+      "bytes": 780542,
+      "rscBytes": 156526,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/flat-lay",
+      "status": 200,
+      "bytes": 269438,
+      "rscBytes": 139135,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/flat-lay-to-ghost-mannequin",
+      "status": 200,
+      "bytes": 240204,
+      "rscBytes": 117892,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ghost-mannequin",
+      "status": 200,
+      "bytes": 400118,
+      "rscBytes": 194106,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides",
+      "status": 200,
+      "bytes": 108790,
+      "rscBytes": 63198,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/apparel-photography",
+      "status": 200,
+      "bytes": 138614,
+      "rscBytes": 80451,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "bytes": 118091,
+      "rscBytes": 68247,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/clothing-product-photography-cost",
+      "status": 200,
+      "bytes": 125659,
+      "rscBytes": 72417,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/flat-lay-clothing-photography-ideas",
+      "status": 200,
+      "bytes": 143147,
+      "rscBytes": 80227,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/ghost-mannequin-ai-prompt",
+      "status": 200,
+      "bytes": 138156,
+      "rscBytes": 79655,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/ghost-mannequin-photoshop",
+      "status": 200,
+      "bytes": 123382,
+      "rscBytes": 72145,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/ghost-mannequin-service-vs-ai",
+      "status": 200,
+      "bytes": 125906,
+      "rscBytes": 73893,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "bytes": 119001,
+      "rscBytes": 68529,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "bytes": 132678,
+      "rscBytes": 75225,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "bytes": 127163,
+      "rscBytes": 73241,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/how-to-take-pictures-of-clothes-to-sell",
+      "status": 200,
+      "bytes": 133395,
+      "rscBytes": 76859,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/mannequin-photography",
+      "status": 200,
+      "bytes": 131818,
+      "rscBytes": 76192,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/photoroom-ghost-mannequin-alternative",
+      "status": 200,
+      "bytes": 118952,
+      "rscBytes": 68500,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/guides/what-is-a-ghost-mannequin",
+      "status": 200,
+      "bytes": 137232,
+      "rscBytes": 78042,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help",
+      "status": 200,
+      "bytes": 78418,
+      "rscBytes": 44335,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/credit-expiry-and-subscriptions",
+      "status": 200,
+      "bytes": 78378,
+      "rscBytes": 44625,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/edit-many-clothing-photos",
+      "status": 200,
+      "bytes": 78876,
+      "rscBytes": 44909,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/failed-generation",
+      "status": 200,
+      "bytes": 79209,
+      "rscBytes": 45124,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/fix-inside-collar",
+      "status": 200,
+      "bytes": 79612,
+      "rscBytes": 45318,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/label-or-collar-changes",
+      "status": 200,
+      "bytes": 79915,
+      "rscBytes": 45523,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/output-size",
+      "status": 200,
+      "bytes": 79581,
+      "rscBytes": 45372,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/help/supported-file-formats-and-sizes",
+      "status": 200,
+      "bytes": 78789,
+      "rscBytes": 44869,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ja",
+      "status": 200,
+      "bytes": 348776,
+      "rscBytes": 191635,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ja/ai-fashion-model",
+      "status": 200,
+      "bytes": 216068,
+      "rscBytes": 114875,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ja/clothes-color-changer",
+      "status": 200,
+      "bytes": 191703,
+      "rscBytes": 110353,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ja/flat-lay",
+      "status": 200,
+      "bytes": 283064,
+      "rscBytes": 146935,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ja/ghost-mannequin",
+      "status": 200,
+      "bytes": 393161,
+      "rscBytes": 192759,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/ja/pricing",
+      "status": 200,
+      "bytes": 149194,
+      "rscBytes": 81383,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pricing",
+      "status": 200,
+      "bytes": 143014,
+      "rscBytes": 77301,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/privacy-policy",
+      "status": 200,
+      "bytes": 100240,
+      "rscBytes": 57440,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pt",
+      "status": 200,
+      "bytes": 341404,
+      "rscBytes": 184108,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pt/ai-fashion-model",
+      "status": 200,
+      "bytes": 207723,
+      "rscBytes": 109133,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pt/clothes-color-changer",
+      "status": 200,
+      "bytes": 184024,
+      "rscBytes": 104646,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pt/flat-lay",
+      "status": 200,
+      "bytes": 273280,
+      "rscBytes": 140362,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pt/ghost-mannequin",
+      "status": 200,
+      "bytes": 385458,
+      "rscBytes": 186640,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/pt/pricing",
+      "status": 200,
+      "bytes": 144485,
+      "rscBytes": 78147,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/remove-hanger-from-photo",
+      "status": 200,
+      "bytes": 280888,
+      "rscBytes": 142184,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/remove-mannequin-from-photo",
+      "status": 200,
+      "bytes": 237391,
+      "rscBytes": 115619,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/remove-person-from-clothing-photo",
+      "status": 200,
+      "bytes": 232467,
+      "rscBytes": 116237,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/shopify-clothing-photos",
+      "status": 200,
+      "bytes": 238007,
+      "rscBytes": 116327,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/terms-of-service",
+      "status": 200,
+      "bytes": 108293,
+      "rscBytes": 61936,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/use-cases",
+      "status": 200,
+      "bytes": 145449,
+      "rscBytes": 78241,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/vi",
+      "status": 200,
+      "bytes": 341587,
+      "rscBytes": 185944,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/vi/ai-fashion-model",
+      "status": 200,
+      "bytes": 215142,
+      "rscBytes": 114405,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/vi/clothes-color-changer",
+      "status": 200,
+      "bytes": 188751,
+      "rscBytes": 108459,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/vi/flat-lay",
+      "status": 200,
+      "bytes": 274173,
+      "rscBytes": 142663,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/vi/ghost-mannequin",
+      "status": 200,
+      "bytes": 394338,
+      "rscBytes": 192266,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/vi/pricing",
+      "status": 200,
+      "bytes": 149361,
+      "rscBytes": 80500,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/white-background-clothing-photos",
+      "status": 200,
+      "bytes": 231790,
+      "rscBytes": 112794,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh",
+      "status": 200,
+      "bytes": 322167,
+      "rscBytes": 172175,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/about",
+      "status": 200,
+      "bytes": 77321,
+      "rscBytes": 44941,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/acceptable-use-policy",
+      "status": 200,
+      "bytes": 84404,
+      "rscBytes": 48351,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/ai-fashion-model",
+      "status": 200,
+      "bytes": 201799,
+      "rscBytes": 105455,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/amazon-clothing-main-image",
+      "status": 200,
+      "bytes": 228042,
+      "rscBytes": 111681,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/clothes-color-changer",
+      "status": 200,
+      "bytes": 178090,
+      "rscBytes": 101122,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/contact",
+      "status": 200,
+      "bytes": 72998,
+      "rscBytes": 41373,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/examples",
+      "status": 200,
+      "bytes": 769411,
+      "rscBytes": 151280,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/flat-lay",
+      "status": 200,
+      "bytes": 258646,
+      "rscBytes": 133050,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/flat-lay-to-3d-ghost-mannequin",
+      "status": 200,
+      "bytes": 216800,
+      "rscBytes": 104820,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/ghost-mannequin",
+      "status": 200,
+      "bytes": 374028,
+      "rscBytes": 180417,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/guides",
+      "status": 200,
+      "bytes": 84659,
+      "rscBytes": 48609,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/guides/clothing-product-photo-requirements",
+      "status": 200,
+      "bytes": 108238,
+      "rscBytes": 62201,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/guides/clothing-product-photography-cost",
+      "status": 200,
+      "bytes": 115026,
+      "rscBytes": 65953,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/guides/ghost-mannequin-vs-flat-lay",
+      "status": 200,
+      "bytes": 111612,
+      "rscBytes": 63842,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/guides/how-to-photograph-clothes-for-ghost-mannequin",
+      "status": 200,
+      "bytes": 123349,
+      "rscBytes": 69455,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/guides/how-to-shoot-clothing-flat-lay",
+      "status": 200,
+      "bytes": 113509,
+      "rscBytes": 65104,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/pricing",
+      "status": 200,
+      "bytes": 136450,
+      "rscBytes": 73906,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/privacy-policy",
+      "status": 200,
+      "bytes": 99060,
+      "rscBytes": 57038,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/remove-hanger",
+      "status": 200,
+      "bytes": 249072,
+      "rscBytes": 124341,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/remove-mannequin",
+      "status": 200,
+      "bytes": 225696,
+      "rscBytes": 110143,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/remove-model-from-photo",
+      "status": 200,
+      "bytes": 211333,
+      "rscBytes": 105275,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/shopify-clothing-photos",
+      "status": 200,
+      "bytes": 204439,
+      "rscBytes": 101240,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/terms-of-service",
+      "status": 200,
+      "bytes": 105769,
+      "rscBytes": 60886,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/tiktok-shop-clothing-photos",
+      "status": 200,
+      "bytes": 214767,
+      "rscBytes": 103492,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    },
+    {
+      "path": "/zh/use-cases",
+      "status": 200,
+      "bytes": 126373,
+      "rscBytes": 69340,
+      "cache": "public, s-maxage=3600, stale-while-revalidate=14400"
+    }
+  ],
+  "auth": [
+    {
+      "path": "/forgot-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/reset-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/zh/forgot-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/zh/reset-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/es/forgot-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/es/reset-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/pt/forgot-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/pt/reset-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/vi/forgot-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/vi/reset-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/ja/forgot-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    },
+    {
+      "path": "/ja/reset-password",
+      "status": 200,
+      "noindex": true,
+      "cache": "private, no-store"
+    }
+  ]
+}

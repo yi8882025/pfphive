@@ -1,0 +1,233 @@
+{
+  "base": "http://localhost:3226",
+  "results": [
+    {
+      "device": "desktop",
+      "path": "/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/zh/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/zh/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/es/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/es/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/pt/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/pt/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/ja/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/ja/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/vi/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "path": "/vi/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "pricingModalGoogleOnly": true
+    },
+    {
+      "device": "android",
+      "path": "/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/zh/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/zh/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/es/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/es/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/pt/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/pt/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/ja/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/ja/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/vi/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "path": "/vi/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "pricingModalGoogleOnly": true
+    },
+    {
+      "device": "ios",
+      "path": "/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/zh/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/zh/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/es/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/es/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/pt/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/pt/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/ja/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/ja/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/vi/sign-in",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "path": "/vi/sign-up",
+      "googleOnly": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "pricingModalGoogleOnly": true
+    }
+  ]
+}

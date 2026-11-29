@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Sobre nós",
+    "description": "Quem somos e por que criamos ferramentas de IA que transformam fotos de roupa que você já tem em fotos de produto com manequim invisível e flat lay."
+  },
+  "h1": "Sobre nós",
+  "intro": "Ghost Mannequin Tool é um aplicativo web de IA para vendedores de roupas que transforma fotos de peças em imagens de produto com manequim invisível e em flat lay, com troca de cores e modelos de moda predefinidos na mesma conta.",
+  "blocks": [
+    {
+      "title": "Por que criamos isso",
+      "paragraphs": [
+        "A maioria das pequenas lojas de roupa já tem fotos dos produtos: no manequim, no cabide, em cima da cama ou vestidas. O que falta é tempo ou orçamento para transformar essas fotos nas imagens limpas e padronizadas que lojas virtuais e marketplaces valorizam.",
+        "Uma foto com manequim invisível normalmente exige um manequim desmontável, duas fotos por peça e uma edição cuidadosa. Um flat lay exige espaço, câmera fixa por cima e paciência. Queríamos um jeito de ter os dois a partir das fotos que você já tem."
+      ]
+    },
+    {
+      "title": "No que acreditamos",
+      "paragraphs": [
+        "A peça precisa continuar fiel ao que você vende. Nossas ferramentas foram feitas para manter a cor, a estampa, a logo e o formato do produto, e deixamos claro quais partes a IA precisa desenhar.",
+        "Suas fotos são suas. Envios e resultados ficam guardados de forma privada, só você pode ver ou baixar, e eles são apagados automaticamente depois do prazo da nossa política de privacidade.",
+        "Os pacotes de créditos são avulsos. O Padrão usa 2 créditos por geração e devolve os créditos se falhar. Desbloquear uma imagem remove a marca-d’água de um resultado existente, sem acrescentar gerações."
+      ]
+    }
+  ],
+  "next": "Experimente a ferramenta de <ghost>manequim invisível</ghost> ou de <flat>flat lay</flat>, ou <contact>fale com a gente</contact>."
+}

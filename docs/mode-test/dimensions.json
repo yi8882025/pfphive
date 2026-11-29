@@ -1,0 +1,146 @@
+[
+  {
+    "id": "p1",
+    "kind": "input",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p1",
+    "kind": "basic",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "id": "p1",
+    "kind": "standard",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "p1",
+    "kind": "advanced",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p2",
+    "kind": "input",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p2",
+    "kind": "basic",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "id": "p2",
+    "kind": "standard",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "p2",
+    "kind": "advanced",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p3",
+    "kind": "input",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p3",
+    "kind": "basic",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "id": "p3",
+    "kind": "standard",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "p3",
+    "kind": "advanced",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p4",
+    "kind": "input",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p4",
+    "kind": "basic",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "id": "p4",
+    "kind": "standard",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "p4",
+    "kind": "advanced",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p5",
+    "kind": "input",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p5",
+    "kind": "basic",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p5",
+    "kind": "standard",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "p5",
+    "kind": "advanced",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p6",
+    "kind": "input",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "p6",
+    "kind": "basic",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "id": "p6",
+    "kind": "standard",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "p6",
+    "kind": "advanced",
+    "width": 1024,
+    "height": 1024
+  }
+]

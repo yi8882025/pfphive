@@ -1,0 +1,293 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>批量二维码卡片状态预览</title><style>:root{--bg:#1c1917;--bg-sub:#25211e;--card:#302923;--text:#f6f2eb;--text-sub:#c3b5a9;--line:#453a32;--brand:#d49573}*{box-sizing:border-box}body{font-family:system-ui;background:var(--bg);color:var(--text);margin:0;padding:32px}h1{font-size:24px}h2{font-size:14px;font-weight:500}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:1300px;margin:auto}header{max-width:1300px;margin:0 auto 28px}p{margin:0}button{font:inherit}/* finesse · component: phone-photo-transfer · register=product
+ * states: default · hover · focus-visible · active · disabled · loading · error · success
+ * tokens: inherited from the existing apparel studio */
+.card {
+  display: none;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 20px;
+  background: color-mix(in srgb, var(--card) 94%, var(--brand) 6%);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--text) 3%, transparent);
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 13%, transparent);
+}
+.title {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 650;
+}
+.description {
+  margin-top: 3px;
+  color: var(--text-sub);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 208px);
+  aspect-ratio: 1;
+  margin: 22px auto 18px;
+  border-radius: 14px;
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--text) 8%, transparent);
+}
+.frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.corner {
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  border: 2px solid var(--brand);
+}
+.corner:nth-of-type(1) {
+  top: -5px;
+  left: -5px;
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 7px 0 0;
+}
+.corner:nth-of-type(2) {
+  top: -5px;
+  right: -5px;
+  border-left: 0;
+  border-bottom: 0;
+  border-radius: 0 7px 0 0;
+}
+.corner:nth-of-type(3) {
+  bottom: -5px;
+  right: -5px;
+  border-left: 0;
+  border-top: 0;
+  border-radius: 0 0 7px;
+}
+.corner:nth-of-type(4) {
+  bottom: -5px;
+  left: -5px;
+  border-right: 0;
+  border-top: 0;
+  border-radius: 0 0 0 7px;
+}
+.placeholder {
+  background: var(--bg-sub);
+  box-shadow: none;
+  color: var(--text-sub);
+}
+.success {
+  color: var(--brand);
+}
+.status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  color: var(--text-sub);
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--brand);
+}
+.limit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 9px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--text-sub);
+  font-size: 12px;
+}
+.action {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  font-size: 13px;
+  white-space: nowrap;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--card);
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+}
+.action:focus-visible,
+.picker:has(input:focus-visible) {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+.action:active {
+  transform: translateY(1px);
+}
+.action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.spinner {
+  animation: turn 1s linear infinite;
+}
+.phoneCard {
+  margin-top: 28px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--card);
+  box-shadow: 0 8px 32px color-mix(in srgb, var(--text) 4%, transparent);
+}
+.picker {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  min-height: 220px;
+  margin-top: 24px;
+  padding: 24px 16px;
+  border: 1px dashed color-mix(in srgb, var(--brand) 45%, var(--line));
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--brand) 3%, var(--card));
+  cursor: pointer;
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+}
+.picker:active {
+  background: color-mix(in srgb, var(--brand) 7%, var(--card));
+}
+.picker:has(input:disabled) {
+  cursor: not-allowed;
+}
+.pickerIcon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--brand) 11%, var(--card));
+  color: var(--brand);
+}
+.pickerAction {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: var(--text);
+  color: var(--card);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.photoGrid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.thumb {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-sub);
+}
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.fileBadge {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 50%;
+  background: var(--text);
+  color: var(--card);
+  font-size: 10px;
+}
+.progress {
+  width: 100%;
+  height: 6px;
+  margin-top: 12px;
+  accent-color: var(--brand);
+  border-radius: 10px;
+  overflow: hidden;
+}
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (min-width: 768px) {
+  .card {
+    display: block;
+  }
+}
+@media (hover: hover) {
+  .action:not(:disabled):hover {
+    background: var(--bg-sub);
+    border-color: var(--brand);
+  }
+  .picker:not(:has(input:disabled)):hover {
+    border-color: var(--brand);
+    background: color-mix(in srgb, var(--brand) 5%, var(--card));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+
+.progress {
+  appearance: none;
+  border: 0;
+  background: var(--line);
+}
+.progress::-webkit-progress-bar {
+  background: var(--line);
+  border-radius: 10px;
+}
+.progress::-webkit-progress-value {
+  background: var(--brand);
+  border-radius: 10px;
+}
+.progress::-moz-progress-bar {
+  background: var(--brand);
+  border-radius: 10px;
+}
+.card{display:block}.is-hover{background:var(--bg-sub);border-color:var(--brand)}.is-focus{outline:2px solid var(--brand);outline-offset:3px}.is-active{transform:translateY(1px)}</style><header><h1>批量二维码卡片 · 八种状态</h1><p>开发检查用静态预览；实际传图请打开本地工具页。</p></header><main><section><h2>默认</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame "><img src="data:image/png;base64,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" alt="状态预览二维码"><span class="corner"></span><span class="corner"></span><span class="corner"></span><span class="corner"></span></div><p class="status">用手机相机扫码即可上传。</p><button class="action is-default" >继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>悬停</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame "><img src="data:image/png;base64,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" alt="状态预览二维码"><span class="corner"></span><span class="corner"></span><span class="corner"></span><span class="corner"></span></div><p class="status">用手机相机扫码即可上传。</p><button class="action is-hover" >继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>键盘聚焦</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame "><img src="data:image/png;base64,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" alt="状态预览二维码"><span class="corner"></span><span class="corner"></span><span class="corner"></span><span class="corner"></span></div><p class="status">用手机相机扫码即可上传。</p><button class="action is-focus" >继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>按下</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame "><img src="data:image/png;base64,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" alt="状态预览二维码"><span class="corner"></span><span class="corner"></span><span class="corner"></span><span class="corner"></span></div><p class="status">用手机相机扫码即可上传。</p><button class="action is-active" >继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>不可操作</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame placeholder"><span>▣</span></div><p class="status">用手机相机扫码即可上传。</p><button class="action is-disabled" disabled>继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>正在连接</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame placeholder"><span class="spinner">◌</span></div><p class="status">正在连接…</p><button class="action is-loading" >继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>连接失败</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame placeholder"><span>▣</span></div><p class="status">暂时无法连接，请稍后重试。</p><button class="action is-error" >重试</button><p class="limit">一次最多选择 10 张</p></aside></section><section><h2>接收完成</h2><aside class="card"><div class="header"><span class="icon">▣</span><div><div class="title">手机照片，扫码上传</div><p class="description">支持多选，自动传到电脑。</p></div></div><div class="frame placeholder"><span class="success" style="font-size:40px">✓</span></div><p class="status">已收到 3 张照片</p><button class="action is-success" >继续上传照片</button><p class="limit">一次最多选择 10 张</p></aside></section></main></html>

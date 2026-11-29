@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-24",
+  "environment": "isolated SQLite; controlled auth/storage; real routes, entitlement and sharp processing",
+  "productionModified": false,
+  "checks": [
+    "unpaid preview burns a visible watermark into pixels and retains private original",
+    "trial single and bundle downloads reject before reading storage; URL flags cannot unlock",
+    "query, history and follow-up sources never issue a clean signed output URL",
+    "unauthenticated and other-account access cannot read preview or download bytes",
+    "created order and zero-value receipt do not unlock downloads",
+    "successful purchase unlocks the same existing trial image without regeneration or extra credit charge",
+    "deleted, incomplete and invalid-key results fail closed even for a paid owner",
+    "watermark failure never falls back to a clean file"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "title": "Ghost Mannequin App: Works in Your Phone Browser, No Install",
+    "description": "Use a ghost mannequin app in your iPhone or Android browser. Upload a clothing photo, review the AI result and buy one-time packs from $2.99 for 10 generations."
+  },
+  "h1": "Ghost Mannequin App: Works in Your Phone Browser, No Install",
+  "intro": "Turn a hanger, flat lay or mannequin photo into a ghost mannequin image in your phone browser. Ghost Mannequin Tool works on iPhone and Android without installing an app. One-time packs start at [[pack1Price]] for [[pack1Images]] Standard generations, with no subscription.",
+  "cta": "Upload a clothing photo",
+  "examples": "See real before-and-after examples",
+  "workflow_title": "From a phone photo to a clothing product image",
+  "steps": [
+    {
+      "title": "Photograph one garment",
+      "body": "Keep the full garment in frame, with even light and a plain background. Use a front-facing hanger or mannequin photo, or shoot a flat lay from directly above."
+    },
+    {
+      "title": "Open the tool in your browser",
+      "body": "Use Safari on iPhone or Chrome on Android and sign in with email or Google. Upload a JPG, PNG or WEBP, up to 15 MB and at least 800 px on its short side. Export HEIC photos to a supported format before uploading."
+    },
+    {
+      "title": "Choose the output",
+      "body": "Select the input type, background and framing. The ghost mannequin output shows a hollow, dimensional garment; choose the flat lay tool if you want a top-down image instead."
+    },
+    {
+      "title": "Review before downloading",
+      "body": "Compare the neckline, logo, print, color and hem with the original. AI regenerates the garment and may change details. Downloads are JPG images with a 2048 px short edge; this is not a pixel-preserving cutout."
+    }
+  ],
+  "pricing_title": "One-time purchase, no subscription",
+  "pricing": "Start with [[pack1Images]] Standard generations for [[pack1Price]], or [[pack2Images]] for [[pack2Price]]. Each new version counts as another generation, so a pack does not guarantee that many approved listing photos. A generation marked as failed returns its charge. Packs are valid for [[pack1Days]] days after purchase and do not renew automatically.",
+  "trial": "After email verification (Google sign-in counts), new accounts can try 1 Standard generation and inspect a watermarked preview. Unlock that already-generated image for [[unlockPrice]] via PayPal, with no new generations, or buy a pack to add generations and unlock the trial image.",
+  "pricing_link": "See all packs and budget examples",
+  "faq_title": "Ghost mannequin app FAQ",
+  "faq": [
+    {
+      "question": "Do I need to install an iPhone or Android app?",
+      "answer": "No. This is a web app: open the website in your iPhone or Android browser, sign in and upload your photo. There is no app-store installation step."
+    },
+    {
+      "question": "Can I upload a photo taken on my phone?",
+      "answer": "Yes. Take the photo first, then choose it in the uploader. JPG, PNG and WEBP are supported, up to 15 MB and at least 800 px on the short side. Convert HEIC files to a supported format before uploading.",
+      "link": {
+        "url": "/help/supported-file-formats-and-sizes",
+        "label": "See supported formats and upload limits"
+      }
+    },
+    {
+      "question": "Can I turn hanger photos into ghost mannequin images?",
+      "answer": "Yes. Select Hanger as the input type in the ghost mannequin tool. The AI removes the hanger and generates a dimensional garment. Inspect hidden neckline areas and garment details before publishing."
+    },
+    {
+      "question": "Can I make a flat lay instead?",
+      "answer": "Yes. The flat lay tool accepts hanger, mannequin or worn clothing photos and creates a top-down garment image. Both tools use the same account balance."
+    },
+    {
+      "question": "Does the app require a subscription?",
+      "answer": "No subscription is required for the one-time packs shown here. Start with [[pack1Images]] Standard generations for [[pack1Price]]. Packs expire after [[pack1Days]] days, and making another version uses another generation."
+    },
+    {
+      "question": "Is the trial image watermarked?",
+      "answer": "Yes. New verified accounts can inspect one Standard trial result with a watermark. Unlock that existing image for [[unlockPrice]] via PayPal or buy a pack to unlock it and add more generations."
+    }
+  ],
+  "flat_lay_link": "Open the flat lay tool",
+  "sample_title": "Hanger and flat lay inputs → ghost mannequin results",
+  "sample_note": "These public examples simulate phone-style clothing photos. The source garments are AI-generated samples, not real customer uploads or verified smartphone photographs. Compare the original and result, including the disclosed detail changes."
+}

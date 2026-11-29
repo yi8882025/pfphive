@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "new_password": "新しいパスワード",
+    "confirm_password": "パスワード（確認）"
+  },
+  "reset_password": {
+    "title": "パスワードを再設定",
+    "description": "パスワードを再設定します",
+    "tip": "パスワード再設定用のメールをお送りします。",
+    "crumbs": {
+      "settings": "設定",
+      "security": "セキュリティ"
+    },
+    "buttons": {
+      "submit": "保存"
+    }
+  },
+  "delete_account": {
+    "title": "アカウントを削除",
+    "description": "アカウントを削除します",
+    "tip": "アカウントを削除しますか？元に戻せません。",
+    "crumbs": {
+      "settings": "設定",
+      "security": "セキュリティ"
+    },
+    "buttons": {
+      "submit": "削除"
+    }
+  }
+}

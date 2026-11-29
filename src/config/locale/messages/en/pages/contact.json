@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "title": "Contact",
+    "description": "Questions about an image, credits, a payment or your data? Contact us by email and we'll reply within two business days."
+  },
+  "h1": "Contact",
+  "intro": "Email us and we'll reply within two business days. Please send it from the email address you signed in with.",
+  "blocks": [
+    {
+      "title": "A result isn't usable",
+      "body": "Tell us which image it is (the date and tool are shown in My images) and what went wrong, for example a changed print or a visible mannequin. Attaching the original photo helps."
+    },
+    {
+      "title": "Credits and payments",
+      "body": "Include the PayPal transaction ID or the date and amount of the payment. You can find your orders under Billing in your account."
+    },
+    {
+      "title": "Your data",
+      "body": "To delete your images or your account, email us from the address on your account and we'll confirm when it's done."
+    }
+  ]
+}

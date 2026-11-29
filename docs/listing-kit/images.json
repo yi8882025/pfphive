@@ -1,0 +1,57 @@
+[
+  {
+    "file": "images/01-v1.png",
+    "case": "V1",
+    "source": "/examples/v3/v1-input.webp",
+    "result": "/examples/v3/v1-ghost.webp",
+    "note": "The hanger is removed. The hood opening is wider and its inner folds are reconstructed. Drawstring knots look larger; pocket shape, cuffs and creases shift. The green looks slightly brighter and the fabric texture softer. No readable label or lettering is visible in either image.",
+    "disclosure": "AI-generated sample original; not a customer result.",
+    "alt": "Sage pullover hoodie: AI sample input and generated ghost mannequin. The hanger is removed. The hood opening is wider and its inner folds are reconstructed. Drawstring knots look larger; pocket shape, cuffs and creases shift. The green looks slightly brighter and the fabric texture softer. No readable label or lettering is visible in either image.",
+    "dimensions": "1600x1200",
+    "changes": "Resized with contain; no retouching or garment changes applied during layout."
+  },
+  {
+    "file": "images/02-v2.png",
+    "case": "V2",
+    "source": "/examples/v3/v2-input.webp",
+    "result": "/examples/v3/v2-ghost.webp",
+    "note": "The white hanger is removed and the shirt looks cooler and brighter. The collar is more open; the blank inner-neck patch changes size. The chest pocket, hem curve and sleeve creases shift. Six visible front buttons remain, but their spacing changes. Fine weave fidelity cannot be confirmed from these images.",
+    "disclosure": "AI-generated sample original; not a customer result.",
+    "alt": "White cotton shirt: AI sample input and generated ghost mannequin. The white hanger is removed and the shirt looks cooler and brighter. The collar is more open; the blank inner-neck patch changes size. The chest pocket, hem curve and sleeve creases shift. Six visible front buttons remain, but their spacing changes. Fine weave fidelity cannot be confirmed from these images.",
+    "dimensions": "1600x1200",
+    "changes": "Resized with contain; no retouching or garment changes applied during layout."
+  },
+  {
+    "file": "images/03-v4.png",
+    "case": "V4",
+    "source": "/examples/v3/v4-input.webp",
+    "result": "/examples/v3/v4-ghost.webp",
+    "note": "The three shapes remain in the same left-to-right order, but their spacing, proportions and position on the chest shift; the rectangle edge bends slightly. The print looks more saturated. The collar opening is reconstructed, the body narrows, and sleeves, hem and wrinkles change. Fabric texture is smoother; there is no lettering to assess.",
+    "disclosure": "AI-generated sample original; not a customer result.",
+    "alt": "Geometric-print T-shirt: AI sample input and generated ghost mannequin. The three shapes remain in the same left-to-right order, but their spacing, proportions and position on the chest shift; the rectangle edge bends slightly. The print looks more saturated. The collar opening is reconstructed, the body narrows, and sleeves, hem and wrinkles change. Fabric texture is smoother; there is no lettering to assess.",
+    "dimensions": "1600x1200",
+    "changes": "Resized with contain; no retouching or garment changes applied during layout."
+  },
+  {
+    "file": "images/04-d14g.png",
+    "case": "D14G",
+    "source": "/examples/d14-input.jpg",
+    "result": "/examples/d14-ghost.jpg",
+    "note": "The silk looks warmer and glossier; the bow loops are rebalanced, folds smoother and shoulders rounder. The six visible front buttons in the input and one button on each cuff remain, with some front buttons behind the bow.",
+    "disclosure": "AI-generated sample original; not a customer result.",
+    "alt": "Champagne silk tie-neck blouse: AI sample input and generated ghost mannequin. The silk looks warmer and glossier; the bow loops are rebalanced, folds smoother and shoulders rounder. The six visible front buttons in the input and one button on each cuff remain, with some front buttons behind the bow.",
+    "dimensions": "1600x1200",
+    "changes": "Resized with contain; no retouching or garment changes applied during layout."
+  },
+  {
+    "file": "images/05-d15g.png",
+    "case": "D15G",
+    "source": "/examples/d15-input.jpg",
+    "result": "/examples/d15-ghost.jpg",
+    "note": "The leather is brighter and redder, with redrawn grain and creases, a slimmer waist and slightly changed hip-zip angles. Four lapel snaps and six zippers remain. The inner collar is inferred by AI.",
+    "disclosure": "AI-generated sample original; not a customer result.",
+    "alt": "Oxblood leather biker jacket: AI sample input and generated ghost mannequin. The leather is brighter and redder, with redrawn grain and creases, a slimmer waist and slightly changed hip-zip angles. Four lapel snaps and six zippers remain. The inner collar is inferred by AI.",
+    "dimensions": "1600x1200",
+    "changes": "Resized with contain; no retouching or garment changes applied during layout."
+  }
+]

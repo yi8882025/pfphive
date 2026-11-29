@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "Fotos de ropa con fondo blanco para Mercado Libre y Amazon",
+    "description": "Crea fotos de ropa con fondo blanco puro a partir de las fotos que ya tienes: blanco #FFFFFF, prenda centrada, mismo margen en todo el catálogo y 2048 px."
+  },
+  "anchor": "Fotos de ropa con fondo blanco",
+  "breadcrumb": "Fondo blanco",
+  "h1": "Fotos de ropa con fondo blanco",
+  "subtitle": "La IA regenera toda la foto del producto a partir de una foto en maniquí, percha, plano o con una persona. No recorta la prenda ni cambia solo el fondo. Pueden cambiar colores, estampados, letras, botones, etiquetas y forma; revísalos antes de publicar.",
+  "generate_label": "Crear foto con fondo blanco",
+  "sections": [
+    {
+      "title": "Fondo blanco: objetivo #FFFFFF",
+      "paragraphs": [
+        "La IA regenera toda la foto del producto a partir de una foto en maniquí, percha, plano o con una persona. No recorta la prenda ni cambia solo el fondo. Pueden cambiar colores, estampados, letras, botones, etiquetas y forma; revísalos antes de publicar.",
+        "El posprocesado usa un lienzo #FFFFFF (RGB 255, 255, 255). Si las esquinas generadas no coinciden, conserva el encuadre de la IA: revisa el fondo y la prenda.",
+        "Una foto plana existente se reconstruye como un maniquí invisible tridimensional. No hay una opción para conservar la foto plana y cambiar solo su fondo."
+      ]
+    },
+    {
+      "title": "Prendas blancas sobre fondo blanco",
+      "paragraphs": [
+        "Una camisa blanca sobre blanco puro puede perder el contorno, sobre todo en hombros y mangas, donde la tela es más clara. En una cuadrícula de productos acaba pareciendo un cuello y unos botones flotando.",
+        "Hay dos salidas. El gris claro (#F2F2F2) mantiene el borde visible y la página sigue viéndose blanca. O deja el blanco puro y haz un flat lay: la herramienta de flat lay puede añadir una sombra suave bajo la prenda que marca el contorno. Si una plataforma exige blanco puro en la foto principal, úsalo ahí y el gris claro en tu propia tienda."
+      ]
+    },
+    {
+      "title": "Lo básico en cada plataforma",
+      "items": [
+        {
+          "title": "Mercado Libre",
+          "body": "En muchas categorías la primera foto debe tener fondo blanco puro, sin textos, logos ni marcos, y con el producto solo. Recomienda imágenes de al menos 1200 px; aquí salen a 2048 px."
+        },
+        {
+          "title": "Amazon",
+          "body": "La imagen principal necesita fondo blanco puro, y en ropa no debe verse el maniquí ni la percha. Lo habitual es maniquí invisible, flat lay o foto con modelo."
+        },
+        {
+          "title": "Shopify y tiendas propias",
+          "body": "No hay una norma única, pero una sola proporción y el mismo fondo en toda la colección hacen que la cuadrícula de productos se vea ordenada."
+        }
+      ]
+    },
+    {
+      "title": "El mismo margen en todos los productos",
+      "paragraphs": [
+        "El margen decide cuánto espacio ocupa la prenda: Ajustado usa alrededor del 90 % del lienzo, Normal un 85 % y Amplio un 75 %. Elige uno y la herramienta lo recuerda, así una camiseta y un vestido largo quedan a la misma escala en tus publicaciones.",
+        "Las reglas de cada plataforma cambian y algunas categorías tienen las suyas. Usa esta lista como punto de partida y revisa los requisitos actuales del sitio donde vendes."
+      ]
+    },
+    {
+      "title": "Fuentes oficiales · comprobadas el 2026-11-13",
+      "paragraphs": [
+        "No se garantiza la aprobación. Comprueba las normas actuales del mercado y la categoría y compara cada detalle con la prenda real."
+      ],
+      "links": [
+        {
+          "title": "Amazon",
+          "href": "https://m.media-amazon.com/images/G/39/help/Clothing_Styleguide_EN_AE._CB1198675309_.pdf"
+        },
+        {
+          "title": "Etsy",
+          "href": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop"
+        },
+        {
+          "title": "Shopify",
+          "href": "https://help.shopify.com/en/manual/products/product-media/product-media-types"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿El fondo es blanco puro de verdad?",
+        "answer": "El posprocesado usa un lienzo #FFFFFF (RGB 255, 255, 255). Si las esquinas generadas no coinciden, conserva el encuadre de la IA: revisa el fondo y la prenda. La IA regenera toda la foto del producto a partir de una foto en maniquí, percha, plano o con una persona. No recorta la prenda ni cambia solo el fondo. Pueden cambiar colores, estampados, letras, botones, etiquetas y forma; revísalos antes de publicar."
+      },
+      {
+        "question": "¿Mi foto pasará la revisión de Mercado Libre o Amazon?",
+        "answer": "No se garantiza la aprobación. Comprueba las normas actuales del mercado y la categoría y compara cada detalle con la prenda real."
+      },
+      {
+        "question": "¿Puedo añadir sombra?",
+        "answer": "Las imágenes con maniquí invisible no llevan sombra, lo que va bien para la foto principal. Si quieres una sombra suave sobre blanco, usa la herramienta de flat lay."
+      },
+      {
+        "question": "¿Y si quiero fondo transparente?",
+        "answer": "Esta herramienta no lo ofrece: entrega JPG con fondo blanco o gris claro, que es lo que piden los marketplaces. Si necesitas la prenda recortada para un anuncio, pasa el resultado en blanco por un quitafondos."
+      },
+      {
+        "question": "¿Qué tamaños puedo descargar?",
+        "answer": "2048 × 2048 en 1:1, 2048 × 2560 en 4:5 y 2048 × 2731 en 3:4."
+      }
+    ]
+  },
+  "related_title": "Más formas de usarlo"
+}

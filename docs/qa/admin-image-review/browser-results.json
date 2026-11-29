@@ -1,0 +1,66 @@
+[
+  {
+    "width": 1440,
+    "overflow": false,
+    "gridColumns": "527px 527px",
+    "imagesLoaded": 3,
+    "failedState": true,
+    "expiredState": true,
+    "deletedDenied": true,
+    "popup": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "gridColumns": "324px",
+    "imagesLoaded": 3,
+    "failedState": true,
+    "expiredState": true,
+    "deletedDenied": true,
+    "popup": true,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "overflow": false,
+    "gridColumns": "254px",
+    "imagesLoaded": 3,
+    "failedState": true,
+    "expiredState": true,
+    "deletedDenied": true,
+    "popup": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "overflow": false,
+    "gridColumns": "191px 191px",
+    "imagesLoaded": 3,
+    "failedState": true,
+    "expiredState": true,
+    "deletedDenied": true,
+    "popup": true,
+    "errors": []
+  },
+  {
+    "identity": "review-reader",
+    "imageStatus": 403
+  },
+  {
+    "identity": "review-customer",
+    "imageStatus": 403
+  },
+  {
+    "identity": "anonymous",
+    "imageStatus": 401
+  },
+  {
+    "locale": "en",
+    "translated": true
+  },
+  {
+    "locale": "zh",
+    "translated": true
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "fields": {
+    "order_no": "注文番号",
+    "user": "ユーザー",
+    "amount": "金額",
+    "product_name": "商品名",
+    "price": "価格",
+    "paid_amount": "支払額",
+    "discount_amount": "割引額",
+    "description": "説明",
+    "type": "種類",
+    "provider": "決済サービス",
+    "created_at": "作成日",
+    "status": "状態",
+    "action": "操作",
+    "actions": {
+      "view_invoice": "請求書を見る",
+      "view_status": "支払い状況を見る"
+    }
+  },
+  "list": {
+    "title": "支払い履歴",
+    "description": "お支払いを確認できます",
+    "tabs": {
+      "all": "すべて",
+      "one-time": "買い切り",
+      "subscription": "サブスクリプション",
+      "renew": "更新"
+    }
+  },
+  "statuses": {
+    "pending": "確認待ち",
+    "paid": "支払い済み",
+    "failed": "失敗",
+    "canceled": "キャンセル済み",
+    "refunded": "返金済み",
+    "manual_review": "確認が必要",
+    "created": "確認待ち",
+    "completed": "失敗"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "base": "http://localhost:3226",
+  "mode": "isolated local real password + DB",
+  "results": [
+    {
+      "device": "desktop",
+      "locale": "en",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "locale": "zh",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "locale": "pt",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "locale": "ja",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "locale": "vi",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "desktop",
+      "publicGoogleOnly": true
+    },
+    {
+      "device": "desktop",
+      "wrongPasswordRejected": true,
+      "ordinaryUserRejected": true,
+      "realLocalPasswordToAdmin": true,
+      "standardSession": true
+    },
+    {
+      "device": "android",
+      "locale": "en",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "locale": "zh",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "locale": "es",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "locale": "pt",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "locale": "ja",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "locale": "vi",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "android",
+      "publicGoogleOnly": true
+    },
+    {
+      "device": "android",
+      "wrongPasswordRejected": true,
+      "ordinaryUserRejected": true,
+      "realLocalPasswordToAdmin": true,
+      "standardSession": true
+    },
+    {
+      "device": "ios",
+      "locale": "en",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "locale": "zh",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "locale": "es",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "locale": "pt",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "locale": "ja",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "locale": "vi",
+      "adminForm": true,
+      "noOverflow": true
+    },
+    {
+      "device": "ios",
+      "publicGoogleOnly": true
+    },
+    {
+      "device": "ios",
+      "wrongPasswordRejected": true,
+      "ordinaryUserRejected": true,
+      "realLocalPasswordToAdmin": true,
+      "standardSession": true
+    }
+  ]
+}

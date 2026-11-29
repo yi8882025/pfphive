@@ -1,0 +1,120 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { useTranslations } from 'next-intl';
+
+import { Button } from '@/shared/components/ui/button';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/shared/components/ui/dialog';
+import {
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerTitle,
+} from '@/shared/components/ui/drawer';
+import { useAppContext } from '@/shared/contexts/app';
+import { useMediaQuery } from '@/shared/hooks/use-media-query';
+
+import { SignInForm } from './sign-in-form';
+import { SignUpForm } from './sign-up-form';
+import { safeAuthReturn } from '@/shared/lib/auth-return';
+
+export function SignModal({ callbackUrl = '/' }: { callbackUrl?: string }) {
+  const t = useTranslations('common.sign');
+  const { isShowSignModal, setIsShowSignModal } = useAppContext();
+  const [mode, setMode] = useState<'sign-in' | 'sign-up'>('sign-in');
+
+  const isDesktop = useMediaQuery('(min-width: 768px)');
+
+  const handleOpenChange = (open: boolean) => {
+    setIsShowSignModal(open);
+    if (!open) {
+      setMode('sign-in');
+    }
+  };
+
+  const [returnUrl, setReturnUrl] = useState(callbackUrl);
+  useEffect(() => {
+    if (isShowSignModal)
+      setReturnUrl(
+        safeAuthReturn(
+          window.location.pathname +
+            window.location.search +
+            window.location.hash,
+          callbackUrl
+        )
+      );
+  }, [isShowSignModal]);
+
+  const title = mode === 'sign-in' ? t('sign_in_title') : t('sign_up_title');
+  const description =
+    mode === 'sign-in' ? t('sign_in_description') : t('sign_up_description');
+
+  const formContent =
+    mode === 'sign-in' ? (
+      <SignInForm
+        callbackUrl={returnUrl}
+        onSwitchToSignUp={() => setMode('sign-up')}
+      />
+    ) : (
+      <SignUpForm
+        callbackUrl={returnUrl}
+        onSwitchToSignIn={() => setMode('sign-in')}
+      />
+    );
+
+  if (isDesktop) {
+    return (
+      <Dialog open={isShowSignModal} onOpenChange={handleOpenChange}>
+        <DialogContent className="border-line gap-6 rounded-3xl p-8 shadow-lg sm:max-w-[440px]">
+          <DialogHeader className="gap-3">
+            <DialogTitle className="display-sm">{title}</DialogTitle>
+            <DialogDescription className="text-text-sub">
+              {description}
+            </DialogDescription>
+          </DialogHeader>
+          {formContent}
+        </DialogContent>
+      </Dialog>
+    );
+  }
+
+  return (
+    <Drawer open={isShowSignModal} onOpenChange={handleOpenChange}>
+      <DrawerContent>
+        <DrawerHeader className="text-left">
+          <DrawerTitle className="display-sm">{title}</DrawerTitle>
+          <DrawerDescription>{description}</DrawerDescription>
+        </DrawerHeader>
+        {mode === 'sign-in' ? (
+          <SignInForm
+            callbackUrl={returnUrl}
+            className="mt-8 px-4"
+            onSwitchToSignUp={() => setMode('sign-up')}
+          />
+        ) : (
+          <SignUpForm
+            callbackUrl={returnUrl}
+            className="mt-8 px-4"
+            onSwitchToSignIn={() => setMode('sign-in')}
+          />
+        )}
+        <DrawerFooter className="pt-4">
+          <DrawerClose asChild>
+            <Button variant="ghost" className="h-12 rounded-full">
+              {t('cancel_title')}
+            </Button>
+          </DrawerClose>
+        </DrawerFooter>
+      </DrawerContent>
+    </Drawer>
+  );
+}

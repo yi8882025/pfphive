@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "title": "服の商品写真ガイド",
+    "description": "ゴーストマネキンや平置きの撮影方法、使い分け、Shopify・Etsy・Amazonの画像要件を解説します。"
+  },
+  "h1": "服の商品写真ガイド",
+  "intro": "元写真の撮り方、スタイルの選び方、販売先の規定を確認しましょう。",
+  "read": "ガイドを読む",
+  "breadcrumb": "ガイド",
+  "updated": "最終更新：",
+  "more": "ほかのガイド",
+  "related": "関連する活用シーン",
+  "tools": {
+    "ghost": "ゴーストマネキンツールを試す",
+    "flatlay": "平置きツールを試す"
+  },
+  "items": {
+    "ghost-mannequin-vs-flat-lay": {
+      "title": "ゴーストマネキンと平置き、商品写真はどちら？",
+      "ctaTitle": "手元の写真から両方作れます",
+      "ctaBody": "1着の写真をアップロードし、同じ背景・比率・余白でゴーストマネキンや平置きを作れます。"
+    },
+    "how-to-photograph-clothes-for-ghost-mannequin": {
+      "title": "ゴーストマネキン用の服の写真を撮るには",
+      "ctaTitle": "写真を試してみませんか？",
+      "ctaBody": "マネキン、ハンガー、平置き写真をアップロードし、結果と元写真を比較してください。"
+    },
+    "clothing-product-photo-requirements": {
+      "title": "服の商品画像要件：Shopify・Etsy・Amazon",
+      "ctaTitle": "ショップに必要なサイズで出力",
+      "ctaBody": "背景・比率・余白をそろえ、カタログ全体で統一した2048 pxの画像を作れます。"
+    },
+    "how-to-shoot-clothing-flat-lay": {
+      "title": "自宅で服の平置き写真を撮る方法",
+      "ctaTitle": "服がうまく平らにならない？",
+      "ctaBody": "マネキン、ハンガー、着用写真から、きれいな背景の真上から見た平置きを作れます。"
+    },
+    "clothing-product-photography-cost": {
+      "title": "服の商品撮影はいくらかかる？",
+      "ctaTitle": "まずは手元の写真で確認",
+      "ctaBody": "マネキン、ハンガー、平置き写真で結果を見てから、撮影を手配するか判断できます。"
+    }
+  }
+}

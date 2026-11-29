@@ -1,0 +1,28 @@
+--- a/src/app/[locale]/(landing)/settings/billing/cancel/page.tsx
++++ b/src/app/[locale]/(landing)/settings/billing/cancel/page.tsx
+@@ -10,6 +10,7 @@
+   updateSubscriptionBySubscriptionNo,
+ } from '@/shared/models/subscription';
+ import { getUserInfo } from '@/shared/models/user';
++import { cancelWaffoSubscription } from '@/shared/models/waffo-payment';
+ import { getPaymentService } from '@/shared/services/payment';
+ import { Crumb } from '@/shared/types/blocks/common';
+ import { Form } from '@/shared/types/blocks/form';
+@@ -105,9 +106,14 @@
+     );
+
+     if (subscription.paymentProvider === 'waffo') {
+-      // PR #55 owns atomic reconciliation. Apply the handoff patch only after
+-      // its helper is present; never fall back to an unversioned local write.
+-      throw new Error('Waffo cancellation backend integration is required');
++      if (!paymentProvider) {
++        throw new Error('Waffo payment provider not found');
++      }
++      await cancelWaffoSubscription({
++        subscriptionNo: subscription.subscriptionNo,
++        userId: user.id,
++        provider: paymentProvider,
++      });
+     } else {
+       const result = await paymentProvider?.cancelSubscription?.({
+         subscriptionId: subscription.subscriptionId,

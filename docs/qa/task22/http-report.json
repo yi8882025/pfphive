@@ -1,0 +1,10 @@
+{
+  "localOnly": true,
+  "realHttpAndAuth": true,
+  "signupPolicyCannotBeOverridden": true,
+  "initialCredits": 2,
+  "trialLimit": 1,
+  "insufficientRequestBlockedBeforeProvider": true,
+  "monthlyCreationBlocked": true,
+  "standardUsesBalanceOnly": true
+}

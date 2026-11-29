@@ -1,0 +1,32 @@
+{
+  "/": {
+    "status": 200,
+    "title": "Ghost Mannequin Photos With AI | Ghost Mannequin Tool",
+    "h1": "AI ghost mannequin product photos from your own shots",
+    "description": "Turn mannequin, hanger or flat lay photos into ghost mannequin (invisible mannequin) product photos with AI. Then make flat lays, new colors or on-model shots."
+  },
+  "/ghost-mannequin": {
+    "status": 200,
+    "title": "AI Ghost Mannequin Generator | Ghost Mannequin Tool",
+    "h1": "Ghost Mannequin Generator",
+    "description": "Create the ghost mannequin effect from mannequin, hanger or flat lay clothing photos with AI, right in your browser, then review garment details."
+  },
+  "/flat-lay": {
+    "status": 200,
+    "title": "AI Flat Lay Clothing Generator | Ghost Mannequin Tool",
+    "h1": "AI Flat Lay Clothing Generator",
+    "description": "Turn mannequin, hanger or worn clothing photos into top-down flat lay images. Check garment details and download product photos with a consistent layout."
+  },
+  "/clothing-photo-editor": {
+    "status": 200,
+    "title": "AI Clothing Photo Editor for Store Photos | Ghost Mannequin Tool",
+    "h1": "Clothing Photo Editor",
+    "description": "Edit clothing photos with AI: remove mannequins or hangers, create ghost mannequin or flat lay images, and get consistent product photos for your store."
+  },
+  "/guides/mannequin-photography": {
+    "status": 200,
+    "title": "Mannequin Photography: Shoot Clothes Without Models",
+    "h1": "Mannequin Photography for Ecommerce: How to Shoot Clothes Without Models",
+    "description": "How to photograph clothing on a mannequin for an online store: choosing a mannequin, styling the garment, light, camera position, the shot list and turning the photos into ghost mannequin images."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "APIMart balance",
+  "admin": "Admin",
+  "users": "Manage users",
+  "description": "Account balance fetched live from APIMart. Refresh to request the latest amounts.",
+  "refresh": "Refresh",
+  "loading": "Loading balance…",
+  "low": "Balance below $5. Top up APIMart to keep image generation available.",
+  "usd": "USD balance",
+  "cny": "Approx. CNY (USD × 7.1)",
+  "credits": "APIMart credits",
+  "used": "Amount used (USD)",
+  "basic": "Basic estimate (${cost}/image)",
+  "standard": "Standard estimate (${cost}/image)",
+  "images": "{count, number} images",
+  "estimate_note": "Estimated capacity uses USD balance and per-image cost. Standard is a cost comparison; this does not enable a processing mode. Actual billing may vary.",
+  "checked": "Last checked: {time}",
+  "errors": {
+    "missing_key": "APIMart API key is missing in admin AI settings.",
+    "authentication": "APIMart rejected the API key. Check admin AI settings.",
+    "rate_limit": "APIMart rate limit reached. Try refreshing later.",
+    "provider": "APIMart could not retrieve the account balance.",
+    "invalid_response": "APIMart returned missing or invalid balance data.",
+    "network": "Balance request timed out or could not reach the server.",
+    "settings": "Could not read the saved APIMart setting.",
+    "not_found": "Administrator access is required."
+  }
+}

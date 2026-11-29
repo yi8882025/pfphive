@@ -1,0 +1,41 @@
+{
+  "fields": {
+    "order_no": "訂單編號",
+    "user": "使用者",
+    "amount": "金額",
+    "product_name": "商品名稱",
+    "price": "定價",
+    "paid_amount": "付款金額",
+    "discount_amount": "折扣金額",
+    "description": "說明",
+    "type": "類型",
+    "provider": "金流服務商",
+    "created_at": "建立時間",
+    "status": "狀態",
+    "action": "操作",
+    "actions": {
+      "view_invoice": "查看發票",
+      "view_status": "查看付款狀態"
+    }
+  },
+  "list": {
+    "title": "付款紀錄",
+    "description": "查看你的付款紀錄",
+    "tabs": {
+      "all": "全部",
+      "one-time": "單次購買",
+      "subscription": "訂閱",
+      "renew": "續訂"
+    }
+  },
+  "statuses": {
+    "pending": "待確認",
+    "paid": "已付款",
+    "failed": "失敗",
+    "canceled": "已取消",
+    "refunded": "已退款",
+    "manual_review": "待人工審核",
+    "created": "待確認",
+    "completed": "失敗"
+  }
+}

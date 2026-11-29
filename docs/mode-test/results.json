@@ -1,0 +1,164 @@
+[
+  {
+    "id": "p1",
+    "mode": "basic",
+    "taskId": "task_01M3XZNJFQK30STV141G0NAMDX",
+    "status": "completed",
+    "reserved": 0.02,
+    "cost": 0.0085,
+    "seconds": 27.978
+  },
+  {
+    "id": "p1",
+    "mode": "standard",
+    "taskId": "task_01M3XZPHWNTKV1Q90BXGQW39YJ",
+    "status": "completed",
+    "reserved": 0.025,
+    "cost": 0.014,
+    "seconds": 38.661
+  },
+  {
+    "id": "p1",
+    "mode": "advanced",
+    "taskId": "task_01M3XZQY470WP4T99GDFPZAM96",
+    "status": "completed",
+    "reserved": 0.08,
+    "cost": 0.049866,
+    "seconds": 39.608
+  },
+  {
+    "id": "p2",
+    "mode": "basic",
+    "taskId": "task_01M3XZSB6GDMY69S6XVG7GY4MB",
+    "status": "completed",
+    "reserved": 0.02,
+    "cost": 0.0085,
+    "seconds": 2.127
+  },
+  {
+    "id": "p2",
+    "mode": "standard",
+    "taskId": "task_01M3XZZAJCXXPE42CBTCV7VK9Y",
+    "status": "completed",
+    "reserved": 0.025,
+    "cost": 0.014,
+    "seconds": 88.514
+  },
+  {
+    "id": "p2",
+    "mode": "advanced",
+    "taskId": "task_01M3Y0223WY20M437RAPCKCAD0",
+    "status": "completed",
+    "reserved": 0.08,
+    "cost": 0.049866,
+    "seconds": 37.515
+  },
+  {
+    "id": "p3",
+    "mode": "basic",
+    "taskId": "task_01M3Y03F5MYR5YAZ5AB9JY4CX2",
+    "status": "completed",
+    "reserved": 0.02,
+    "cost": 0.0085,
+    "seconds": 41.162
+  },
+  {
+    "id": "p3",
+    "mode": "standard",
+    "taskId": "task_01M3Y04TQ2NZMT96W5518F1SA2",
+    "status": "completed",
+    "reserved": 0.025,
+    "cost": 0.014,
+    "seconds": 39.979
+  },
+  {
+    "id": "p3",
+    "mode": "advanced",
+    "taskId": "task_01M3Y066XBZBFMJP51G5171JMM",
+    "status": "completed",
+    "reserved": 0.08,
+    "cost": 0.049866,
+    "seconds": 39.318
+  },
+  {
+    "id": "p4",
+    "mode": "basic",
+    "taskId": "task_01M3Y07FWV7QWQPEX6VH5SK1RE",
+    "status": "completed",
+    "reserved": 0.02,
+    "cost": 0.0085,
+    "seconds": 50.218
+  },
+  {
+    "id": "p4",
+    "mode": "standard",
+    "taskId": "task_01M3Y09386NAFZTYAJDB9PF4XN",
+    "status": "completed",
+    "reserved": 0.025,
+    "cost": 0.014,
+    "seconds": 36.596
+  },
+  {
+    "id": "p4",
+    "mode": "advanced",
+    "taskId": "task_01M3Y0ADGEDW9050E32W69EC2Q",
+    "status": "completed",
+    "reserved": 0.08,
+    "cost": 0.049866,
+    "seconds": 39.763
+  },
+  {
+    "id": "p5",
+    "mode": "basic",
+    "taskId": "task_01M3Y0BT79SA3WRMBPNA5P2EZ9",
+    "status": "completed",
+    "reserved": 0.02,
+    "cost": 0.0085,
+    "seconds": 244.978
+  },
+  {
+    "id": "p5",
+    "mode": "standard",
+    "taskId": "task_01M3Y0KDGYXE71HG51THSD0SE5",
+    "status": "completed",
+    "reserved": 0.025,
+    "cost": 0.014,
+    "seconds": 38.608
+  },
+  {
+    "id": "p5",
+    "mode": "advanced",
+    "taskId": "task_01M3Y0MQ66FPXRWZEG6HZW7ZGF",
+    "status": "completed",
+    "reserved": 0.08,
+    "cost": 0.049866,
+    "seconds": 38.13
+  },
+  {
+    "id": "p6",
+    "mode": "basic",
+    "taskId": "task_01M3Y0P01XQBWE3YBPMC5HC7FX",
+    "status": "completed",
+    "reserved": 0.02,
+    "cost": 0.0085,
+    "seconds": 62.367
+  },
+  {
+    "id": "p6",
+    "mode": "standard",
+    "taskId": "task_01M3Y0QZ44VJ5ZAK4P76VW8SH7",
+    "status": "completed",
+    "reserved": 0.025,
+    "cost": 0.014,
+    "seconds": 37.713
+  },
+  {
+    "id": "p6",
+    "mode": "advanced",
+    "taskId": "task_01M3Y0SAW57XYBB4V6EJDFRQNA",
+    "status": "completed",
+    "reserved": 0.08,
+    "cost": 0.049866,
+    "seconds": 38.81
+  }
+]

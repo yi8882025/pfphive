@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "title": "Contato",
+    "description": "Dúvidas sobre uma imagem, créditos, um pagamento ou seus dados? Mande um e-mail e respondemos em até dois dias úteis."
+  },
+  "h1": "Contato",
+  "intro": "Mande um e-mail e respondemos em até dois dias úteis. Envie a partir do e-mail que você usa para entrar.",
+  "blocks": [
+    {
+      "title": "Um resultado não serve",
+      "body": "Diga qual é a imagem (a data e a ferramenta aparecem em Minhas imagens) e o que deu errado, por exemplo uma estampa diferente ou o manequim aparecendo. Anexar a foto original ajuda."
+    },
+    {
+      "title": "Créditos e pagamentos",
+      "body": "Inclua o ID da transação do PayPal ou a data e o valor do pagamento. Seus pedidos ficam em Cobrança na sua conta."
+    },
+    {
+      "title": "Seus dados",
+      "body": "Para apagar suas imagens ou sua conta, mande um e-mail a partir do endereço da conta e avisamos quando estiver feito."
+    }
+  ]
+}

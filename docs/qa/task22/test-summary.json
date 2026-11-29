@@ -1,0 +1,13 @@
+{
+  "integrationTests": 81,
+  "passed": 81,
+  "failed": 0,
+  "productionWebpackBuild": "passed",
+  "typescript": "passed",
+  "productionDeployment": "authorized_in_progress",
+  "realPayments": "not_performed",
+  "physicalMobileDevices": "not_tested_browser_engine_emulation_only",
+  "standardOnly": true,
+  "trialCredits": 2,
+  "checkoutProviderPackCombinationsPerBrowser": 9
+}

@@ -1,0 +1,41 @@
+{
+  "fields": {
+    "order_no": "订单号",
+    "user": "用户",
+    "amount": "金额",
+    "product_name": "产品名称",
+    "price": "标价",
+    "paid_amount": "支付金额",
+    "discount_amount": "优惠金额",
+    "description": "描述",
+    "type": "类型",
+    "provider": "提供商",
+    "created_at": "创建时间",
+    "status": "状态",
+    "action": "操作",
+    "actions": {
+      "view_invoice": "查看发票",
+      "view_status": "查看付款状态"
+    }
+  },
+  "list": {
+    "title": "支付",
+    "description": "查看你的支付",
+    "tabs": {
+      "all": "全部",
+      "one-time": "一次性",
+      "subscription": "订阅",
+      "renew": "续费"
+    }
+  },
+  "statuses": {
+    "pending": "待确认",
+    "paid": "已付款",
+    "failed": "失败",
+    "canceled": "已取消",
+    "refunded": "已退款",
+    "manual_review": "待人工核查",
+    "created": "待确认",
+    "completed": "失败"
+  }
+}

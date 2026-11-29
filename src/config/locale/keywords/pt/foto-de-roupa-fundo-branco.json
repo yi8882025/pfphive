@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "Foto de roupa com fundo branco para Mercado Livre e Shopee",
+    "description": "Crie fotos de roupa com fundo branco puro a partir das fotos que você já tem: branco #FFFFFF, peça centralizada, mesma margem no catálogo inteiro e 2048 px."
+  },
+  "anchor": "Foto de roupa com fundo branco",
+  "breadcrumb": "Fundo branco",
+  "h1": "Foto de roupa com fundo branco",
+  "subtitle": "A IA gera novamente a imagem inteira a partir de uma foto no manequim, cabide, em superfície plana ou vestida por uma pessoa. Não recorta a peça nem troca apenas o fundo. Cores, estampas, letras, botões, etiquetas e formato podem mudar; confira antes de publicar.",
+  "generate_label": "Criar foto com fundo branco",
+  "sections": [
+    {
+      "title": "Fundo branco: alvo #FFFFFF",
+      "paragraphs": [
+        "A IA gera novamente a imagem inteira a partir de uma foto no manequim, cabide, em superfície plana ou vestida por uma pessoa. Não recorta a peça nem troca apenas o fundo. Cores, estampas, letras, botões, etiquetas e formato podem mudar; confira antes de publicar.",
+        "O pós-processamento usa uma tela #FFFFFF (RGB 255, 255, 255). Se os cantos gerados não corresponderem, mantém o enquadramento da IA: confira o fundo e a peça.",
+        "Uma foto flat lay existente é reconstruída como manequim invisível tridimensional. Não há opção para manter a foto plana original e trocar apenas o fundo."
+      ]
+    },
+    {
+      "title": "Roupa branca no fundo branco",
+      "paragraphs": [
+        "Uma camisa branca no branco puro pode perder o contorno, principalmente nos ombros e nas mangas, onde o tecido é mais claro. Na vitrine da loja ela vira uma gola e uns botões flutuando.",
+        "Dá para resolver de dois jeitos. O cinza-claro (#F2F2F2) deixa a borda visível e a página continua parecendo branca. Ou mantenha o branco puro e faça um flat lay: a ferramenta de flat lay pode colocar uma sombra suave embaixo da peça, que marca o contorno. Se o marketplace exige branco puro na foto principal, use lá e o cinza-claro na sua loja própria."
+      ]
+    },
+    {
+      "title": "O básico de cada plataforma",
+      "items": [
+        {
+          "title": "Mercado Livre",
+          "body": "Em muitas categorias a foto principal precisa ter fundo branco puro, sem textos, logos ou bordas, e só o produto. O recomendado é pelo menos 1200 px; aqui as fotos saem com 2048 px."
+        },
+        {
+          "title": "Shopee",
+          "body": "A primeira foto aparece como miniatura quadrada na busca. Uma foto 1:1 em fundo branco, com a peça ocupando boa parte do quadro, se destaca melhor."
+        },
+        {
+          "title": "Amazon e Nuvemshop",
+          "body": "Na Amazon, a imagem principal pede fundo branco puro, sem manequim ou cabide visível. Na sua loja Nuvemshop, o que importa é usar a mesma proporção e o mesmo fundo em toda a coleção."
+        }
+      ]
+    },
+    {
+      "title": "A mesma margem em todos os produtos",
+      "paragraphs": [
+        "A margem define quanto do quadro a peça ocupa: Justo usa cerca de 90% da tela, Padrão uns 85% e Folgado uns 75%. Escolha uma e a ferramenta lembra, assim uma camiseta e um vestido longo ficam na mesma escala nos seus anúncios.",
+        "As regras das plataformas mudam, e algumas categorias têm regras próprias. Use esta lista como ponto de partida e confira os requisitos atuais do marketplace onde você vende."
+      ]
+    },
+    {
+      "title": "Fontes oficiais · verificadas em 2026-11-13",
+      "paragraphs": [
+        "A aprovação não é garantida. Confira as regras atuais do marketplace e da categoria e compare cada detalhe com a peça real."
+      ],
+      "links": [
+        {
+          "title": "Amazon",
+          "href": "https://m.media-amazon.com/images/G/39/help/Clothing_Styleguide_EN_AE._CB1198675309_.pdf"
+        },
+        {
+          "title": "Etsy",
+          "href": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop"
+        },
+        {
+          "title": "Shopify",
+          "href": "https://help.shopify.com/en/manual/products/product-media/product-media-types"
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "O fundo é branco puro mesmo?",
+        "answer": "O pós-processamento usa uma tela #FFFFFF (RGB 255, 255, 255). Se os cantos gerados não corresponderem, mantém o enquadramento da IA: confira o fundo e a peça. A IA gera novamente a imagem inteira a partir de uma foto no manequim, cabide, em superfície plana ou vestida por uma pessoa. Não recorta a peça nem troca apenas o fundo. Cores, estampas, letras, botões, etiquetas e formato podem mudar; confira antes de publicar."
+      },
+      {
+        "question": "Minha foto vai ser aprovada no Mercado Livre?",
+        "answer": "Não dá para garantir: a moderação também olha o produto, a categoria e o resto do anúncio. O fundo, a ausência de manequim e o tamanho atendem ao básico de uma foto principal."
+      },
+      {
+        "question": "Dá para colocar sombra?",
+        "answer": "As imagens com manequim invisível não têm sombra, o que funciona bem na foto principal. Se quiser uma sombra suave no branco, use a ferramenta de flat lay."
+      },
+      {
+        "question": "E se eu quiser fundo transparente?",
+        "answer": "Esta ferramenta não oferece: ela entrega JPG com fundo branco ou cinza-claro, que é o que os marketplaces pedem. Se precisar da peça recortada para um anúncio, passe o resultado em branco por um removedor de fundo."
+      },
+      {
+        "question": "Quais tamanhos posso baixar?",
+        "answer": "2048 × 2048 em 1:1, 2048 × 2560 em 4:5 e 2048 × 2731 em 3:4."
+      }
+    ]
+  },
+  "related_title": "Outras formas de usar"
+}

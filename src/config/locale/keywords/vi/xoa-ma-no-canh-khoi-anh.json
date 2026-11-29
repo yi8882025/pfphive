@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "title": "Xóa ma-nơ-canh khỏi ảnh quần áo bằng AI",
+    "description": "Xóa ma-nơ-canh khỏi ảnh quần áo, gồm cả cổ, tay và chân đế. AI vẽ bù mặt trong cổ áo để sản phẩm có hiệu ứng ma-nơ-canh vô hình để đăng bán."
+  },
+  "anchor": "Xóa ma-nơ-canh khỏi ảnh",
+  "breadcrumb": "Xóa ma-nơ-canh",
+  "h1": "Xóa ma-nơ-canh khỏi ảnh quần áo",
+  "subtitle": "Tải lên ảnh sản phẩm mặc trên ma-nơ-canh hoặc manocanh bán thân. AI xóa ma-nơ-canh, phần cổ, tay và chân đế, vẽ bù mặt trong cổ áo và trả về ảnh sản phẩm sạch trên nền trắng hoặc xám nhạt.",
+  "generate_label": "Xóa ma-nơ-canh",
+  "sections": [
+    {
+      "title": "Vì sao tách nền thôi là chưa đủ",
+      "paragraphs": [
+        "Các app tách nền giữ lại mọi thứ ở phía trước, mà ma-nơ-canh thì nằm ngay phía trước. Áo được cắt ra, nhưng cổ ma-nơ-canh vẫn lộ ở cổ áo, hoặc để lại một khoảng trống ở chỗ ma-nơ-canh đứng.",
+        "Xóa ma-nơ-canh cho đúng gồm hai việc: xóa sạch mọi phần của ma-nơ-canh, và vẽ lại phần bị nó che, như mặt lưng trong cổ áo, lót mũ hoodie hay cổ trong của áo sơ mi. Đây là phần tốn thời gian nhất khi chỉnh bằng Photoshop, và công cụ này làm thay bạn."
+      ]
+    },
+    {
+      "title": "Ảnh của bạn được xử lý thế nào",
+      "steps": [
+        {
+          "title": "Xóa ma-nơ-canh",
+          "body": "Thân, cổ, tay và chân đế đều được xóa, kể cả phần lộ ra ở nách áo và dưới gấu áo."
+        },
+        {
+          "title": "Vẽ bù cổ áo",
+          "body": "Mặt lưng trong cổ áo được vẽ thêm để tạo chiều sâu, như có một cơ thể vô hình đang mặc. Ảnh mặt sau không vẽ phần này vì nhìn từ sau sẽ không thấy."
+        },
+        {
+          "title": "Căn khung hình",
+          "body": "Sản phẩm được đặt giữa nền bạn chọn, theo tỷ lệ và khoảng trống bạn muốn, xuất ảnh cạnh ngắn 2048 px."
+        }
+      ]
+    },
+    {
+      "title": "Loại ma-nơ-canh nào cho kết quả tốt",
+      "items": [
+        {
+          "title": "Kết quả tốt",
+          "body": "Ma-nơ-canh màu trắng, xám nhạt hoặc trong suốt, chụp chính diện, ánh sáng đều và lọt hết sản phẩm từ cổ đến gấu."
+        },
+        {
+          "title": "Dùng được, nhưng nên kiểm tra",
+          "body": "Ma-nơ-canh có tay hoặc có đầu cũng xóa được, nhưng tay áo mặc trên tay ma-nơ-canh cứng có thể trông hơi cứng."
+        },
+        {
+          "title": "Nên tránh",
+          "body": "Ma-nơ-canh màu đen hoặc có họa tiết dễ lẫn với áo tối màu, bóng đổ đậm phía sau và ảnh bị cắt gấu hoặc tay áo."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra gì trước khi đăng",
+      "items": [
+        {
+          "title": "Phần trong cổ áo",
+          "body": "Ma-nơ-canh che mất phần này trong ảnh gốc, nên AI phải vẽ thêm. Xem có xuất hiện mác cổ hay dòng chữ mà áo thật không có không, và màu lót có đúng không. Nếu mác thật quan trọng, hãy chụp cận một ảnh riêng."
+        },
+        {
+          "title": "Tay áo và nách áo",
+          "body": "Với ma-nơ-canh có tay, kiểm tra hai tay áo dài bằng nhau và trong nách áo không còn mảng trắng hay màu da."
+        },
+        {
+          "title": "Gấu áo và chân đế",
+          "body": "Chỗ chân đế chạm vào sản phẩm, gấu áo phải là một đường viền liền, gọn. Váy dài mặc trên ma-nơ-canh may đo là trường hợp cần xem kỹ nhất."
+        },
+        {
+          "title": "Màu sắc",
+          "body": "Đặt ảnh kết quả cạnh sản phẩm thật dưới ánh sáng ban ngày. Ảnh chụp dưới đèn vàng trong nhà sẽ mang theo sắc vàng vào kết quả; cách sửa là chụp lại với ánh sáng tốt hơn, không phải chỉnh thêm."
+        }
+      ]
+    },
+    {
+      "title": "Những gì được giữ nguyên",
+      "paragraphs": [
+        "AI được yêu cầu giữ màu sắc, họa tiết, logo, chữ, đường may và dáng áo như trong ảnh của bạn, chỉ thay đổi ma-nơ-canh và nền. Mặt trong cổ áo do AI vẽ nên có thể không giống lớp lót thật, đôi khi còn có nhãn với chữ tự bịa, vì vậy hãy so với sản phẩm trước khi đăng lên Shopee, TikTok Shop hay fanpage."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Chân đế và cây chống của ma-nơ-canh có xóa được không?",
+        "answer": "Được. Chân đế, cây chống và đế tròn đều được xóa cùng phần thân. Nếu váy dài che mất chân đế thì không cần xóa gì ở đó, gấu váy giữ nguyên."
+      },
+      {
+        "question": "Dùng với manocanh bán thân may đo được không?",
+        "answer": "Được. Chọn Ma-nơ-canh ở mục “Ảnh của bạn chụp kiểu gì?”. Manocanh bọc vải vẫn cho kết quả tốt, miễn là màu vải bọc khác màu sản phẩm."
+      },
+      {
+        "question": "Giữ ma-nơ-canh, chỉ đổi nền được không?",
+        "answer": "Không. Công cụ này luôn xóa ma-nơ-canh. Nếu muốn giữ ma-nơ-canh, bạn nên dùng app tách nền thông thường."
+      },
+      {
+        "question": "Làm cả loạt ảnh giống nhau được không?",
+        "answer": "Được. Công cụ nhớ nền, tỷ lệ và khoảng trống bạn chọn, nên những ảnh tải lên sau sẽ có cùng bố cục."
+      },
+      {
+        "question": "Kết quả vẫn còn một phần ma-nơ-canh thì sao?",
+        "answer": "Bấm Tạo lại để có phiên bản mới. Nếu ảnh đã xong mà không dùng được, hãy gửi cho chúng tôi để xem lại."
+      }
+    ]
+  },
+  "related_title": "Cách dùng khác"
+}

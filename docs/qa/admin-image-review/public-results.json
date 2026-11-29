@@ -1,0 +1,72 @@
+[
+  {
+    "width": 1440,
+    "route": "/ghost-mannequin",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "route": "/flat-lay",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "route": "/clothes-color-changer",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "route": "/ai-fashion-model",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "route": "/zh/ghost-mannequin",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "route": "/ghost-mannequin",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "route": "/flat-lay",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "route": "/clothes-color-changer",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "route": "/ai-fashion-model",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "route": "/zh/ghost-mannequin",
+    "status": 200,
+    "generationNoticeAbsent": true,
+    "noOverflow": true
+  }
+]

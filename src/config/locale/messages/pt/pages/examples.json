@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "title": "Exemplos de antes e depois: manequim invisível e flat lay",
+    "description": "Resultados sem retoque: fotos no manequim, cabide, flat lay e vestidas transformadas em manequim invisível e flat lay."
+  },
+  "breadcrumb": "Exemplos",
+  "h1": "Exemplos de antes e depois",
+  "intro": "Compare as fotos originais com os resultados de manequim invisível e flat lay. Abra uma imagem para conferir os detalhes.",
+  "filter_tool": "Resultado",
+  "filter_input": "Foto original",
+  "all": "Todos",
+  "count": "{count} exemplos",
+  "empty": "Ainda não há exemplos com essa combinação.",
+  "try": "Testar esta ferramenta",
+  "known_issue": {
+    "title": "Confira a gola antes de publicar",
+    "body": "Quando um manequim ou uma pessoa esconde a parte interna da gola, a IA a reconstrói. Ela pode inventar uma etiqueta, remover a original ou alterar as letras. As notas de cada imagem indicam as diferenças observadas. Adicione uma foto da parte interna da gola como referência extra e compare cada resultado com a sua peça."
+  },
+  "filter_category": "Tipo de peça",
+  "categories": {
+    "t-shirt": "Camiseta",
+    "hoodie": "Moletom com capuz",
+    "denim-jacket": "Jaqueta jeans",
+    "dress": "Vestido",
+    "jeans": "Calça jeans",
+    "knit-sweater": "Suéter de tricô",
+    "polo": "Polo",
+    "button-down-shirt": "Camisa de botões",
+    "other": "Outras peças",
+    "puffer-jacket": "Jaqueta acolchoada",
+    "trench-coat": "Trench coat",
+    "cardigan": "Cardigã",
+    "shorts": "Shorts",
+    "skirt": "Saia",
+    "romper": "Macacão de bebê",
+    "tank-top": "Regata",
+    "joggers": "Calça jogger",
+    "sweatshirt": "Moletom",
+    "blazer": "Blazers",
+    "silk-blouse": "Blusas de seda",
+    "leather-jacket": "Jaquetas de couro",
+    "knit-dress": "Vestidos de tricô",
+    "waistcoat": "Coletes",
+    "jumpsuit": "Macacões",
+    "track-top": "Blusas esportivas",
+    "tunic": "Túnicas"
+  },
+  "interaction": {
+    "original": "Original",
+    "ghost": "Manequim invisível",
+    "flatlay": "Flat lay",
+    "angle": "Vista de 45°",
+    "result": "Resultado",
+    "choose_garment": "Escolher peça",
+    "same_garment": "Comparar a mesma peça",
+    "stages": "Etapas da imagem",
+    "open": "Ver {id} em tela cheia",
+    "close": "Fechar visualizador",
+    "previous": "Exemplo anterior",
+    "next": "Próximo exemplo",
+    "zoom_in": "Ampliar",
+    "zoom_out": "Reduzir",
+    "zoom_hint": "Clique duas vezes para ampliar. Mova o cursor sobre a imagem para ver os detalhes.",
+    "back": "Vista de costas"
+  },
+  "filter_background": "Fundo do resultado",
+  "comparison": {
+    "title": "Compare básico e padrão",
+    "body": "Cada par usa a mesma foto, prompt e configurações; apenas a resolução solicitada muda de 1K para 2K. São gerações de IA independentes, então os detalhes podem variar. As imagens na página são reduzidas a no máximo 1024 px; o padrão nem sempre apresenta uma melhora visível."
+  },
+  "backgrounds": {
+    "white": "Branco",
+    "lightgray": "Cinza-claro",
+    "wood": "Madeira clara",
+    "linen": "Linho"
+  },
+  "v3": {
+    "title": "Comparações de manequim invisível · V1–V8",
+    "intro": "Compare cada foto original com seu resultado de manequim invisível em Standard 2K. Abra a imagem completa ou confira os detalhes ampliados.",
+    "disclosure": "",
+    "settings": "Manequim invisível · Frente · Fundo branco · 1:1 · Margem padrão",
+    "view_all": "Ver todos os exemplos",
+    "filter": "Lote",
+    "v3": "Exemplos recentes · V1–V8",
+    "historical": "Exemplos anteriores",
+    "original_detail": "Detalhe do original",
+    "result_detail": "Detalhe do resultado",
+    "cases": {
+      "V1": {
+        "garment": "Moletom verde-sálvia com capuz",
+        "detail": "Abertura do capuz e cordões",
+        "note": "O cabide foi removido. A abertura do capuz ficou mais larga e as dobras internas foram reconstruídas. Os nós do cordão parecem maiores; bolso, punhos e vincos mudaram. O verde ficou um pouco mais claro e a textura, mais suave. Nenhuma das imagens mostra etiqueta ou texto legível."
+      },
+      "V2": {
+        "garment": "Camisa branca de algodão",
+        "detail": "Gola e retângulo interno sem texto",
+        "note": "O cabide branco foi removido e a camisa ficou mais clara, com um branco mais frio. A gola abriu mais e o retângulo sem texto na parte interna mudou de tamanho. Bolso, curva da barra e vincos das mangas também mudaram. Os seis botões frontais visíveis continuam presentes, com espaçamento diferente. Não é possível confirmar a fidelidade da trama fina."
+      },
+      "V3": {
+        "garment": "Calça jeans azul reta",
+        "detail": "Cós e costuras dos bolsos",
+        "note": "A calça ficou mais estreita e alinhada, principalmente no quadril e na parte inferior das pernas. A abertura do cós foi reconstruída; curvas dos bolsos, passantes, costuras e áreas desbotadas mudaram. O botão metálico ficou mais simples e a textura do jeans mudou. Não há marca legível para avaliar a preservação de etiquetas."
+      },
+      "V4": {
+        "garment": "Camiseta com estampa geométrica",
+        "detail": "Estampa com três formas",
+        "note": "As três formas mantêm a ordem da esquerda para a direita, mas mudam de espaçamento, proporção e posição no peito; a borda do retângulo fica levemente curva. A estampa ganha saturação. A gola é reconstruída, o corpo fica mais estreito e mangas, barra e vincos mudam. A textura fica mais lisa; não há texto para avaliar."
+      },
+      "V5": {
+        "garment": "Suéter de tricô com tranças",
+        "detail": "Textura do tricô com tranças",
+        "note": "O manequim e a base foram removidos. O padrão de tranças continua reconhecível, mas mudam o formato das tranças, o espaçamento dos pontos, o volume das mangas e as dobras acima da barra. O creme fica mais claro e o tricô, mais marcado. A parte interna da gola foi reconstruída sem etiqueta visível; não é possível conferir o que estava escondido."
+      },
+      "V6": {
+        "garment": "Vestido terracota com faixa",
+        "detail": "Laço e franzidos da cintura",
+        "note": "O manequim e a base foram removidos. A IA preenche com tecido a parte de trás do decote que estava escondida e altera o contorno em V. Laço, pontas da faixa, franzidos e curva da barra mudam. O terracota fica mais claro e alaranjado; a textura do linho é recriada. A foto original não permite confirmar se havia etiqueta na gola."
+      },
+      "V7": {
+        "garment": "Blusa de renda semitransparente",
+        "detail": "Vazados e transparência da renda",
+        "note": "Caso difícil: o cabide sai, mas flores, aberturas da trama e bordas onduladas são redesenhadas. Gola, mangas, cintura e dobras mudam. O marfim fica mais claro e parte da renda parece mais densa; os fundos diferentes impedem uma comparação confiável da transparência. Não use o resultado como referência exata do desenho ou da transparência da renda. Não há etiqueta ou texto visível."
+      },
+      "V8": {
+        "garment": "Saia plissada vinho",
+        "detail": "Cós e pregas",
+        "note": "O cós plano vira uma cintura aberta e arredondada. O espaçamento e a direção das pregas ficam mais regulares, algumas dobras grandes somem e a silhueta e a barra mudam. O vinho parece mais intenso; brilho e textura do tecido também mudam. O interior do cós é reconstruído; etiquetas ou fechos escondidos não podem ser conferidos nesta foto."
+      }
+    },
+    "attempt": "Tentativa {n} · {total} no total"
+  }
+}

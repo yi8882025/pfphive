@@ -1,0 +1,260 @@
+{
+  "fields": {
+    "app_name": {
+      "title": "网站名称",
+      "placeholder": "你的品牌名"
+    },
+    "app_description": {
+      "title": "网站描述",
+      "placeholder": "用一句话介绍你的网站"
+    },
+    "app_logo": {
+      "title": "网站 Logo"
+    },
+    "app_preview_image": {
+      "title": "网站预览图"
+    },
+    "initial_role_enabled": {
+      "title": "新用户默认角色",
+      "tip": "是否给新注册用户分配一个初始角色"
+    },
+    "initial_role_name": {
+      "title": "初始角色",
+      "tip": "新用户注册后获得的角色",
+      "options": {
+        "viewer": "查看者",
+        "editor": "编辑",
+        "admin": "管理员",
+        "super_admin": "超级管理员"
+      }
+    },
+    "initial_credits_enabled": {
+      "title": "新用户试用积分",
+      "tip": "是否给新用户发放试用积分（验证邮箱后发放）"
+    },
+    "initial_credits_amount": {
+      "title": "试用积分数量",
+      "tip": "每个新用户获得的试用积分数"
+    },
+    "initial_credits_valid_days": {
+      "title": "试用积分有效天数",
+      "tip": "试用积分在这么多天后过期"
+    },
+    "initial_credits_description": {
+      "title": "试用积分说明",
+      "placeholder": "试用积分",
+      "tip": "显示在积分记录里的说明文字"
+    },
+    "email_auth_enabled": {
+      "title": "启用"
+    },
+    "email_verification_enabled": {
+      "title": "必须验证邮箱",
+      "tip": "用户必须先验证邮箱才能登录。需要先配置好邮件服务（例如 Resend）。"
+    },
+    "google_auth_enabled": {
+      "title": "启用登录"
+    },
+    "google_one_tap_enabled": {
+      "title": "启用 One Tap 一键登录"
+    },
+    "github_auth_enabled": {
+      "title": "启用登录"
+    },
+    "select_payment_enabled": {
+      "title": "允许用户选择支付方式",
+      "tip": "是否让用户自己选择支付方式；关闭时直接使用默认支付方式"
+    },
+    "default_payment_provider": {
+      "title": "默认支付方式",
+      "tip": "选择默认使用的支付服务商"
+    },
+    "stripe_enabled": {
+      "title": "启用 Stripe"
+    },
+    "stripe_signing_secret": {
+      "tip": "Stripe Signing Secret 用于校验 Stripe 发来的 Webhook 通知"
+    },
+    "stripe_payment_methods": {
+      "title": "Stripe 支付方式",
+      "tip": "不设置时只启用银行卡支付。",
+      "options": {
+        "card": "银行卡",
+        "wechat_pay": "微信支付",
+        "alipay": "支付宝"
+      }
+    },
+    "stripe_promotion_codes": {
+      "title": "Stripe 优惠码",
+      "tip": "把价格表里的 product_id 对应到在 Stripe 创建的 <a href=\"https://dashboard.stripe.com/coupons\" class=\"text-primary\" target=\"_blank\">promotion_code</a>，必须是合法的 JSON 对象。"
+    },
+    "stripe_allow_promotion_codes": {
+      "title": "允许用户输入优惠码",
+      "tip": "是否允许用户自己输入优惠码，只在没有预设优惠码时生效"
+    },
+    "creem_enabled": {
+      "title": "启用 Creem"
+    },
+    "creem_environment": {
+      "title": "Creem 环境",
+      "options": {
+        "sandbox": "沙盒（测试）",
+        "production": "正式"
+      }
+    },
+    "creem_signing_secret": {
+      "tip": "Creem Signing Secret 用于校验 Creem 发来的 Webhook 通知"
+    },
+    "creem_product_ids": {
+      "title": "Creem 产品 ID 对应",
+      "tip": "把价格表里的 product_id 对应到在 Creem 创建的 <a href=\"https://www.creem.io/dashboard/products\" class=\"text-primary\" target=\"_blank\">payment_product_id</a>，必须是合法的 JSON 对象。"
+    },
+    "paypal_enabled": {
+      "title": "启用 PayPal"
+    },
+    "paypal_environment": {
+      "title": "PayPal 环境",
+      "options": {
+        "sandbox": "沙盒（测试）",
+        "production": "正式"
+      }
+    },
+    "paypal_webhook_id": {
+      "tip": "PayPal Webhook ID 用于校验 PayPal 发来的 Webhook 通知。在 PayPal Developer 后台 > Webhooks 里可以找到。"
+    },
+    "plausible_domain": {
+      "title": "Plausible 域名"
+    },
+    "plausible_src": {
+      "title": "Plausible 脚本地址"
+    },
+    "vercel_analytics_enabled": {
+      "title": "启用"
+    },
+    "resend_sender_email": {
+      "title": "Resend 发件人邮箱"
+    },
+    "r2_access_key": {
+      "title": "Cloudflare Access Key"
+    },
+    "r2_secret_key": {
+      "title": "Cloudflare Secret Key"
+    },
+    "r2_bucket_name": {
+      "title": "公开桶名称"
+    },
+    "r2_upload_path": {
+      "title": "上传路径",
+      "tip": "文件上传到的路径，留空使用默认路径。例如：uploads/foo/bar"
+    },
+    "r2_endpoint": {
+      "title": "Endpoint（接入地址）",
+      "tip": "填 https://你的AccountID.r2.cloudflarestorage.com。后台没有单独的 Account ID 设置，所以这里必填"
+    },
+    "r2_domain": {
+      "title": "公开桶访问域名"
+    },
+    "r2_private_bucket": {
+      "title": "私有桶名称",
+      "placeholder": "不公开访问的桶，存放客户照片",
+      "tip": "生图工具必填：客户上传的照片和生成结果都存在这里，只通过有时效的签名链接访问"
+    },
+    "apimart_api_key": {
+      "title": "APIMart API Key",
+      "tip": "隐形模特和平铺图工具用它生图（GPT Image 2.5）"
+    },
+    "openrouter_base_url": {
+      "title": "OpenRouter 接口地址",
+      "tip": "可以填任何兼容 OpenAI 的接口地址，留空使用 OpenRouter 默认地址"
+    },
+    "replicate_custom_storage": {
+      "title": "Replicate 自定义存储",
+      "tip": "把 Replicate 生成的文件保存到自己的存储"
+    },
+    "fal_api_key": {
+      "tip": "用于调用 Fal 接口的 API Key"
+    },
+    "fal_custom_storage": {
+      "title": "Fal 自定义存储",
+      "tip": "把 Fal 生成的文件保存到公开存储。生图工具请保持关闭：结果会由我们自己转存到私有桶"
+    },
+    "gemini_api_key": {
+      "tip": "Google Gemini API Key"
+    },
+    "kie_api_key": {
+      "tip": "用于调用 Kie 接口的 API Key"
+    },
+    "kie_custom_storage": {
+      "title": "Kie 自定义存储",
+      "tip": "把 Kie 生成的文件保存到自己的存储"
+    },
+    "adsense_code": {
+      "title": "Adsense 代码"
+    },
+    "affonso_enabled": {
+      "title": "启用 Affonso"
+    },
+    "affonso_id": {
+      "tip": "Affonso 推广计划 ID"
+    },
+    "affonso_cookie_duration": {
+      "title": "Affonso Cookie 有效期",
+      "tip": "Affonso Cookie 有效天数，默认 30 天"
+    },
+    "promotekit_enabled": {
+      "title": "启用 PromoteKit"
+    },
+    "promotekit_id": {
+      "tip": "PromoteKit 推广计划 ID"
+    },
+    "crisp_enabled": {
+      "title": "启用 Crisp"
+    },
+    "tawk_enabled": {
+      "title": "启用 Tawk"
+    },
+    "tawk_property_id": {
+      "tip": "Tawk Property ID 与你的 Tawk 账号关联"
+    },
+    "apimart_balance_alert_threshold": {
+      "title": "余额提醒阈值（美元）",
+      "placeholder": "5",
+      "tip": "每天北京时间上午 9 点附近检查，余额低于此金额时提醒；默认 $5。"
+    },
+    "apimart_balance_alert_email": {
+      "title": "余额提醒收件邮箱",
+      "placeholder": "owner@example.com",
+      "tip": "留空不发送提醒。低余额和查询失败每天共享一次发送名额，请先配置 Resend。"
+    }
+  },
+  "group_descriptions": {
+    "appinfo": "网站基本信息",
+    "user_role": "新用户角色设置",
+    "credit": "积分设置",
+    "email_auth": "邮箱登录设置",
+    "google_auth": "Google 登录设置",
+    "github_auth": "GitHub 登录设置",
+    "basic_payment": "基础支付设置",
+    "stripe": "Stripe 支付设置",
+    "creem": "Creem 支付设置",
+    "paypal": "PayPal 支付设置",
+    "google_analytics": "Google Analytics 统计设置",
+    "clarity": "Microsoft Clarity 统计设置",
+    "plausible": "Plausible 统计设置",
+    "openpanel": "OpenPanel 统计设置",
+    "vercel_analytics": "Vercel Analytics 统计设置",
+    "resend": "Resend 邮件设置",
+    "r2": "Cloudflare R2 存储设置",
+    "apimart": "<a href=\"https://apimart.ai\" class=\"text-primary\" target=\"_blank\">APIMart</a> 设置（生图工具使用）",
+    "openrouter": "<a href=\"https://openrouter.ai\" class=\"text-primary\" target=\"_blank\">OpenRouter</a> 设置",
+    "replicate": "<a href=\"https://replicate.com\" class=\"text-primary\" target=\"_blank\">Replicate</a> 设置",
+    "fal": "<a href=\"https://fal.ai\" class=\"text-primary\" target=\"_blank\">Fal</a> 设置（生图工具已不再使用）",
+    "gemini": "<a href=\"https://aistudio.google.com/api-keys\" class=\"text-primary\" target=\"_blank\">Gemini</a> 设置",
+    "kie": "<a href=\"https://kie.ai\" class=\"text-primary\" target=\"_blank\">Kie</a> 设置",
+    "adsense": "Google Adsense 广告设置",
+    "affonso": "Affonso 推广分佣设置",
+    "promotekit": "PromoteKit 推广分佣设置",
+    "crisp": "Crisp 在线客服设置",
+    "tawk": "Tawk 在线客服设置"
+  }
+}

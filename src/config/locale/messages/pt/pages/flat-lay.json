@@ -1,0 +1,232 @@
+{
+  "metadata": {
+    "title": "Flat lay com IA: transforme fotos no cabide, manequim ou modelo",
+    "description": "Transforme fotos no cabide, manequim ou com modelo em fotos de roupas estendidas vistas de cima. Confira os detalhes antes de publicar no anúncio."
+  },
+  "breadcrumb": "Flat lay",
+  "h1": "Gerador de foto flat lay de roupa com IA",
+  "subtitle": "Transforme fotos no cabide, manequim ou com modelo em imagens flat lay com IA. Envie uma peça, escolha o tipo de foto de entrada e gere uma vista de cima. Confira cada resultado com a roupa real antes de anunciar.",
+  "generate_label": "Criar foto flat lay",
+  "sign_in": "Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste). Os créditos de teste são liberados após verificar o e-mail; o login com Google conta como verificado.",
+  "limit_note": "O que a sua foto não mostra, como a parte de trás das mangas, é desenhado pela IA, então compare o resultado com o produto antes de publicar.",
+  "input_notes": {
+    "worn": "Só a roupa é mantida. A pessoa da sua foto não aparece no resultado. Com fotos da roupa vestida, funciona melhor uma foto de frente com a peça inteira visível."
+  },
+  "examples": {
+    "title": "Exemplos de flat lay",
+    "items": [
+      {
+        "title": "Foto no manequim para flat lay de roupa",
+        "body": "Fotos em manequim viram flat lays completos vistos de cima. Compare a cor, a estampa e os pequenos detalhes com o original.",
+        "ids": ["D15F"]
+      },
+      {
+        "title": "Foto no cabide para flat lay de roupa",
+        "body": "Este exemplo existente transforma uma blusa de seda no cabide em flat lay sobre linho. Escolha Cabide no gerador. Compare laço, botões, brilho e barra com a foto original: a IA pode alterar esses detalhes.",
+        "ids": ["D14F"],
+        "id": "hanger-flat-lay"
+      },
+      {
+        "title": "Foto com modelo para flat lay de roupa",
+        "body": "Estes exemplos usam fotos da roupa vestida para criar imagens da peça estendida. Escolha Vestida. Confira mangas, gola e áreas cobertas pela pose: a IA reconstrói o que não aparece, sem medir o caimento real.",
+        "ids": ["D20F", "D12F"],
+        "id": "worn-flat-lay"
+      }
+    ]
+  },
+  "best": {
+    "title": "Quais fotos funcionam melhor",
+    "intro": "Uma peça por foto, inteira no enquadramento e com luz uniforme. Uma foto nítida com pelo menos 800 px no lado menor dá um resultado nítido.",
+    "items": [
+      {
+        "title": "Fotos no manequim",
+        "body": "Fotografe de frente com a peça inteira visível, incluindo a barra e as duas mangas."
+      },
+      {
+        "title": "Fotos no cabide",
+        "body": "Pendure a peça contra um fundo liso e fotografe de frente, sem nada na frente."
+      },
+      {
+        "title": "Fotos da roupa vestida",
+        "body": "Funciona melhor uma foto de frente com a peça inteira visível. Evite braços cruzados, bolsa ou cabelo cobrindo a roupa, e poses de lado ou de costas."
+      }
+    ]
+  },
+  "how": {
+    "title": "Como fazer uma foto flat lay",
+    "steps": [
+      {
+        "title": "Envie sua foto",
+        "description": "Escolha uma foto de uma única peça no manequim, no cabide ou vestida. JPG, PNG ou WEBP, até 15 MB."
+      },
+      {
+        "title": "Opcional: envie a gola ou outro ângulo",
+        "description": "Envie até duas referências da mesma peça: a parte interna da gola e outro ângulo. Elas não gastam créditos extras. Para usar fotos de referência, escolha o processamento individual."
+      },
+      {
+        "title": "Escolha as configurações",
+        "description": "Diga o que a foto mostra e escolha fundo, proporção, margem e se quer uma sombra suave."
+      },
+      {
+        "title": "Baixe",
+        "description": "Compare o antes e o depois com o controle deslizante, confira os detalhes e baixe uma imagem de 2048 px."
+      }
+    ]
+  },
+  "limits": {
+    "title": "O que a IA muda e o que ela mantém",
+    "paragraphs": [
+      "A IA coloca a peça estendida e a fotografa de cima. Ela é instruída a manter a cor, a estampa, a logo e os detalhes da sua foto.",
+      "Estender uma peça exige redesenhar partes que a sua foto não mostra, como a parte de trás das mangas e o caimento do tecido. Essas partes são geradas pela IA, então compare sempre o resultado com o produto antes de publicar.",
+      "A etiqueta visível ou uma foto da parte interna da gola serve de referência, mas as letras pequenas podem mudar ou sumir. O resultado é ampliado para 2048 px no lado menor; use uma foto nítida e bem iluminada."
+    ]
+  },
+  "check": {
+    "title": "Confira antes de publicar",
+    "intro": "Coloque o resultado ao lado da peça ou da foto original e confira estes seis pontos.",
+    "items": [
+      {
+        "title": "Cor",
+        "body": "Compare o tom na mesma luz. Azul-marinho, preto e tons pastel mudam com mais facilidade."
+      },
+      {
+        "title": "Estampa e texto",
+        "body": "Logos, letras e estampas repetidas devem ser iguais às da peça. Texto pequeno é o que mais muda."
+      },
+      {
+        "title": "Etiqueta da gola",
+        "body": "As letras pequenas da etiqueta podem não ser preservadas. Confira a etiqueta real e inclua uma foto de perto no anúncio quando essa informação for importante."
+      },
+      {
+        "title": "Comprimento e mangas",
+        "body": "Ao estender a peça, ela é redesenhada. Confira o comprimento, o comprimento da manga e os punhos com a peça real."
+      },
+      {
+        "title": "Botões e bolsos",
+        "body": "Conte os botões e confira se bolsos, zíperes e costuras estão no lugar certo."
+      },
+      {
+        "title": "Partes escondidas",
+        "body": "O que a sua foto não mostra, como a parte de trás das mangas, é desenhado pela IA. Compare com a peça."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Preços",
+    "body": "Standard usa [[standardCredits]] créditos por imagem. Cada nova versão usa mais [[standardCredits]] créditos. Gerações com falha devolvem toda a cobrança automaticamente. Entre com e-mail ou Google. Novas contas podem testar 1 imagem Standard ([[trialCredits]] créditos de teste).",
+    "link": "Ver preços"
+  },
+  "faq": {
+    "title": "Perguntas frequentes sobre flat lay",
+    "items": [
+      {
+        "question": "O que é uma foto flat lay?",
+        "answer": "É a foto de uma peça estendida e fotografada bem de cima. Mostra o formato inteiro da roupa de uma vez e é muito comum em marketplaces, no Instagram e em brechós online."
+      },
+      {
+        "question": "Posso usar uma foto de alguém vestindo a peça?",
+        "answer": "Sim. Escolha Vestida. A pessoa é removida e só a roupa é mantida. Funciona melhor uma foto de frente com a peça inteira visível, e os resultados variam mais do que com fotos no manequim ou no cabide."
+      },
+      {
+        "question": "Por que não tem fundo transparente?",
+        "answer": "A sombra suave e a superfície fazem parte do que deixa o flat lay com cara de real, por isso a ferramenta oferece branco, cinza-claro, madeira clara ou linho."
+      },
+      {
+        "question": "Dá para tirar a sombra?",
+        "answer": "Sim. Desmarque “Sombra suave sob a peça” antes de criar a imagem."
+      },
+      {
+        "question": "A estampa ou a logo vão mudar?",
+        "answer": "A IA é instruída a manter a cor, a estampa, a logo e o texto como estão. As partes que a sua foto não mostra são geradas, então confira o resultado antes de publicar."
+      },
+      {
+        "question": "A etiqueta é preservada? As referências gastam mais créditos?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      },
+      {
+        "question": "O que posso experimentar antes de comprar?",
+        "answer": "Entre com e-mail ou Google. As novas contas podem gerar 1 imagem Standard de teste e ver a prévia com marca d’água antes de decidir comprar."
+      },
+      {
+        "question": "Por que a prévia de teste tem marca d’água?",
+        "answer": "O teste permite avaliar o resultado. A compra de uma imagem desbloqueia essa imagem sem marca d’água; um pacote desbloqueia a imagem de teste e acrescenta gerações."
+      },
+      {
+        "question": "Posso baixar a imagem de teste original depois de pagar?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      },
+      {
+        "question": "Qual é a diferença entre uma imagem e um pacote?",
+        "answer": "A compra individual desbloqueia uma imagem existente sem novas gerações. Os pacotes oferecem 10, 40, 150, 450 ou 1.200 gerações Standard e desbloqueiam sua imagem de teste."
+      },
+      {
+        "question": "Estas compras renovam automaticamente?",
+        "answer": "Não. O desbloqueio individual e os pacotes aqui apresentados são compras únicas. Não iniciam uma subscrição nem renovam automaticamente."
+      },
+      {
+        "question": "O que acontece se uma geração falhar?",
+        "answer": "Os créditos das gerações falhadas são devolvidos automaticamente. Se uma imagem concluída alterar detalhes importantes da peça, compare com o original antes de publicar e contacte o suporte."
+      },
+      {
+        "question": "Qual o tamanho das imagens?",
+        "answer": "O lado menor tem 2048 px: 1:1 sai em 2048 × 2048, 4:5 em 2048 × 2560 e 3:4 em 2048 × 2731. Os flat lays saem em JPG."
+      },
+      {
+        "question": "Quem pode ver minhas fotos?",
+        "answer": "Só você. Seus envios e resultados ficam guardados de forma privada, as prévias usam links que expiram em poucos minutos e os downloads conferem se você entrou na conta que criou a imagem."
+      },
+      {
+        "question": "Como os créditos são cobrados em lote?",
+        "answer": "Cada geração Standard usa 2 créditos, inclusive novas tentativas.",
+        "link": {
+          "url": "/pricing#faq",
+          "label": "Veja as dúvidas sobre cobrança"
+        }
+      }
+    ]
+  },
+  "cross": {
+    "title": "Prefere manequim invisível?",
+    "before": "Para mostrar a peça com formato 3D, como se estivesse vestida, experimente o ",
+    "anchor": "gerador de manequim invisível",
+    "after": " com a mesma foto e os mesmos créditos.",
+    "url": "/ghost-mannequin"
+  },
+  "supplementary": {
+    "title": "Quando enviar fotos de referência",
+    "paragraphs": [
+      "Para preservar a etiqueta da peça, fotografe a parte interna da gola com nitidez e envie no campo opcional. A etiqueta visível na foto principal também serve de referência. As letras pequenas podem se perder.",
+      "Outra foto da mesma peça ajuda a mostrar costuras, tecido e caimento. Use iluminação parecida: ela serve de referência, não gera uma segunda peça."
+    ]
+  },
+  "start_tasks": {
+    "title": "Comece pela sua tarefa"
+  },
+  "batch_note": "Cada lote aceita até 10 fotos. Os créditos são cobrados por imagem, e os de cada imagem que falhar são devolvidos. Para enviar referências, use o processamento individual.",
+  "task_navigation": {
+    "label": "Prepare sua foto de produto",
+    "links": [
+      {
+        "title": "Exemplo no cabide",
+        "href": "#hanger-flat-lay"
+      },
+      {
+        "title": "Exemplos com roupa vestida",
+        "href": "#worn-flat-lay"
+      },
+      {
+        "title": "Teste e custos",
+        "href": "#task-pricing"
+      }
+    ]
+  },
+  "best_for": "Para obter fotos de roupas vistas de cima sem montar uma sessão aérea, use uma foto nítida no manequim, no cabide ou no corpo. A ferramenta gera uma apresentação em flat lay com controles de fundo e espaçamento. Compare costuras, proporções e etiquetas com o original; detalhes gerados podem mudar."
+}

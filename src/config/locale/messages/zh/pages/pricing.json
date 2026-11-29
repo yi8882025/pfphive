@@ -1,0 +1,332 @@
+{
+  "prices_updated": "价格最后更新：{date}",
+  "metadata": {
+    "title": "价格 – 单图解锁与一次性积分包",
+    "description": "AI 服装商品图按生成次数付费，一次性购买、无需订阅。$2.99 起含 10 次 Standard 生成，查看 10、40、200 和 1000 张的预算买法。"
+  },
+  "h1": "价格",
+  "subtitle": "从 [[pack1Price]]／[[pack1Images]] 次 Standard 生成开始。几件商品或一批上新都可按需购买，不自动续费。",
+  "page": {
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "items": [
+          {
+            "title": "单张图片",
+            "description": "解锁当前已有图片的无水印版本，不包含新的生成次数。",
+            "interval": "one-time",
+            "amount": 50,
+            "currency": "USD",
+            "price": "[[unlockPrice]]",
+            "is_featured": false,
+            "features": ["解锁当前已有图片的无水印版本，不包含新的生成次数。"],
+            "button": {
+              "title": "解锁 1 张图片"
+            },
+            "product_id": "single-image",
+            "product_name": "Unlock 1 existing Standard image (no generation credits)",
+            "credits": 0,
+            "valid_days": 0,
+            "group": "image-unlock",
+            "payment_providers": ["paypal"]
+          },
+          {
+            "title": "入门",
+            "description": "适合先在几件商品上试试。",
+            "interval": "one-time",
+            "amount": 299,
+            "currency": "USD",
+            "price": "[[pack1Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack1Images]] 次 Standard 生成",
+              "有效期 [[pack1Days]] 天",
+              "隐形模特图和平铺图通用"
+            ],
+            "button": {
+              "title": "购买 [[pack1Images]] 次生成"
+            },
+            "product_id": "credits-20",
+            "product_name": "[[pack1Images]] 张 Standard 图片（[[pack1Credits]] 积分）",
+            "credits": 20,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "店铺",
+            "description": "适合一个新系列或小店铺。",
+            "interval": "one-time",
+            "amount": 699,
+            "currency": "USD",
+            "price": "[[pack2Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack2Images]] 次 Standard 生成",
+              "有效期 [[pack1Days]] 天",
+              "隐形模特图和平铺图通用"
+            ],
+            "button": {
+              "title": "购买 [[pack2Images]] 次生成"
+            },
+            "product_id": "credits-60",
+            "product_name": "[[pack2Images]] 张 Standard 图片（[[pack2Credits]] 积分）",
+            "credits": 80,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "商品库",
+            "description": "适合商品多、经常上新的店铺。",
+            "interval": "one-time",
+            "amount": 1499,
+            "currency": "USD",
+            "price": "[[pack3Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack3Images]] 次 Standard 生成",
+              "有效期 [[pack1Days]] 天",
+              "隐形模特图和平铺图通用"
+            ],
+            "button": {
+              "title": "购买 [[pack3Images]] 次生成"
+            },
+            "product_id": "credits-150",
+            "product_name": "[[pack3Images]] 张 Standard 图片（[[pack3Credits]] 积分）",
+            "credits": 300,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "工作室",
+            "description": "适合持续上新和不断扩大的商品库。",
+            "interval": "one-time",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "",
+            "is_featured": true,
+            "features": [
+              "[[pack4Images]] 次 Standard 生成",
+              "有效期 [[pack1Days]] 天",
+              "隐形模特图和平铺图通用"
+            ],
+            "button": {
+              "title": "购买 [[pack4Images]] 次生成"
+            },
+            "product_id": "credits-900",
+            "product_name": "[[pack4Images]] Standard images ([[pack4Credits]] credits)",
+            "credits": 900,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "批量推荐"
+          },
+          {
+            "title": "企业",
+            "description": "适合大批量出图和整店商品图更新。",
+            "interval": "one-time",
+            "amount": 9999,
+            "currency": "USD",
+            "price": "[[pack5Price]]",
+            "unit": "",
+            "is_featured": false,
+            "features": [
+              "[[pack5Images]] 次 Standard 生成",
+              "有效期 [[pack1Days]] 天",
+              "隐形模特图和平铺图通用"
+            ],
+            "button": {
+              "title": "购买 [[pack5Images]] 次生成"
+            },
+            "product_id": "credits-2400",
+            "product_name": "[[pack5Images]] Standard images ([[pack5Credits]] credits)",
+            "credits": 2400,
+            "valid_days": 365,
+            "group": "one-time",
+            "label": "每张单价最低"
+          },
+          {
+            "title": "Starter",
+            "description": "适合每月少量上新。",
+            "interval": "month",
+            "amount": 999,
+            "currency": "USD",
+            "price": "$9.99",
+            "unit": "/月",
+            "is_featured": false,
+            "features": [
+              "最多 60 张基础图，或 30 张标准图",
+              "幽灵模特与平铺工具通用",
+              "积分在每个已付周期结束时到期",
+              "基础每图 1 积分 · 标准每图 [[standardCredits]] 积分"
+            ],
+            "button": {
+              "title": "订阅"
+            },
+            "product_id": "starter-monthly",
+            "product_name": "Starter Monthly",
+            "plan_name": "Starter",
+            "credits": 60,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          },
+          {
+            "title": "Store",
+            "description": "适合持续上新的店铺。",
+            "interval": "month",
+            "amount": 1999,
+            "currency": "USD",
+            "price": "$19.99",
+            "unit": "/月",
+            "is_featured": true,
+            "features": [
+              "最多 160 张基础图，或 80 张标准图",
+              "幽灵模特与平铺工具通用",
+              "积分在每个已付周期结束时到期",
+              "基础每图 1 积分 · 标准每图 [[standardCredits]] 积分"
+            ],
+            "button": {
+              "title": "订阅"
+            },
+            "product_id": "store-monthly",
+            "product_name": "Store Monthly",
+            "plan_name": "Store",
+            "credits": 160,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"],
+            "label": "推荐"
+          },
+          {
+            "title": "Catalog",
+            "description": "适合产品更新频繁的店铺。",
+            "interval": "month",
+            "amount": 3999,
+            "currency": "USD",
+            "price": "[[pack4Price]]",
+            "unit": "/月",
+            "is_featured": false,
+            "features": [
+              "最多 400 张基础图，或 200 张标准图",
+              "幽灵模特与平铺工具通用",
+              "积分在每个已付周期结束时到期",
+              "基础每图 1 积分 · 标准每图 [[standardCredits]] 积分"
+            ],
+            "button": {
+              "title": "订阅"
+            },
+            "product_id": "catalog-monthly",
+            "product_name": "Catalog Monthly",
+            "plan_name": "Catalog",
+            "credits": 400,
+            "valid_days": 31,
+            "group": "month",
+            "payment_providers": ["waffo"]
+          }
+        ]
+      }
+    }
+  },
+  "credits": {
+    "title": "计费说明",
+    "paragraphs": [
+      "账号以积分记录余额：每次 Standard 生成使用 [[standardCredits]] 积分，重做另扣 [[standardCredits]] 积分，生成失败退回全部扣费。每次购买的套餐在 [[pack1Days]] 天后到期。采用新规则的试用账号先用试用积分，再用购买积分；已有账号规则不变。"
+    ]
+  },
+  "trial": {
+    "title": "试用积分",
+    "paragraphs": [
+      "使用邮箱或 Google 登录，新账号可试用 1 次 Standard 生成。邮箱验证后发放试用次数，Google 登录视为已验证。预览带水印，可使用 PayPal 以 [[unlockPrice]] 解锁一张已有图片。",
+      "试用图片使用 Standard 画质并带水印。可花 [[unlockPrice]] 单独解锁一张已有图片，或购买套餐，解锁账号内图片（含试用图）的无水印预览及短边 2048 px 下载。"
+    ],
+    "trial_fallback": "使用邮箱或 Google 登录，新账号可试用 1 次 Standard 生成。邮箱验证后发放试用次数，Google 登录视为已验证。预览带水印，可使用 PayPal 以 [[unlockPrice]] 解锁一张已有图片。"
+  },
+  "refunds": {
+    "title": "生成失败与退款",
+    "paragraphs": [
+      "如果系统标记图片生成失败或无法处理，消耗的生成次数会自动退回，不需要申请。",
+      "如果图片已生成但不能用，比如印花改变或仍能看到假人，请联系客服协助查看。已下载并保留的图片所用生成次数不予退还。"
+    ]
+  },
+  "payment": {
+    "title": "支付方式",
+    "paragraphs": [
+      "结账时选择可用的支付方式。积分包均为一次性购买，不自动续费。",
+      "价格以美元计，不含适用税费。适用税费及最终总额将在结账时显示。确认付款后积分到账。"
+    ]
+  },
+  "faq": {
+    "title": "价格常见问题",
+    "items": [
+      {
+        "question": "购买前可以试用什么？",
+        "answer": "使用邮箱或 Google 登录。新账号可生成 1 张 Standard 试用图，先查看带水印的预览，再决定是否购买。"
+      },
+      {
+        "question": "为什么试用预览有水印？",
+        "answer": "试用供你检查生成效果。单张购买可解锁这张无水印图片；积分包会解锁试用图，并增加生成次数。"
+      },
+      {
+        "question": "付款后能直接下载原来的试用图吗？",
+        "answer": "可以。付款确认后，在“我的图片”打开原来的图片即可下载无水印原图，无需重新生成。"
+      },
+      {
+        "question": "单张解锁和套餐有什么区别？",
+        "answer": "单张解锁只解锁一张已有图片，不增加生成次数。套餐分别包含 10、40、150、450 或 1,200 次 Standard 生成，并解锁已有试用图。"
+      },
+      {
+        "question": "这些购买会自动续费吗？",
+        "answer": "不会。单张解锁和这里展示的积分包都是一次性购买，不会开通订阅或自动续费。"
+      },
+      {
+        "question": "购买的生成次数什么时候到期？",
+        "answer": "每个套餐自购买起 [[pack1Days]] 天内有效。再次购买可增加余额，但不会延长之前套餐的有效期。试用次数的到期时间请在账号内查看。"
+      },
+      {
+        "question": "重新生成会再消耗一次吗？",
+        "answer": "会。已生成的图片如果选择重做，需要再用一次生成次数。系统标记为生成失败的任务会自动退回消耗的次数。"
+      },
+      {
+        "question": "一批最多能处理多少张照片？",
+        "answer": "一批最多 10 张，共用一套设置。200 张需分成 20 批，重做另计。需要补充参考照片时请使用单张处理。"
+      },
+      {
+        "question": "200 张服装照片推荐怎么买？",
+        "answer": "建议在同一账号分别购买商品库套餐（150 次）、店铺套餐（40 次）和入门套餐（10 次），共 200 次 Standard 生成，税前合计 {budget200Price}。每批 10 张，共 20 批；重做需另留预算。"
+      },
+      {
+        "question": "在哪里查看付款与收据？",
+        "answer": "在账户的付款记录中查看购买和可用的发票链接。若确认延迟，请先重查付款结果，再决定是否重新下单。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "积分包对比",
+    "pack": "积分包",
+    "standard": "Standard 生成次数",
+    "modes": "模式",
+    "validity": "有效期",
+    "scenario": "适用场景",
+    "expiry": "{days} 天",
+    "both": "Standard",
+    "starter": "日常商品图",
+    "store": "上新系列",
+    "catalog": "较大商品目录"
+  },
+  "value": {
+    "saving": "每次生成比 [[pack3Price]] 套餐约省 {percent}%",
+    "same": "所有套餐均为相同的 Standard 画质，大套餐仅降低每次生成的单价。"
+  },
+  "generation_note": "每次重做另计一次生成。系统标记为失败的生成会自动退回次数。",
+  "budget": {
+    "title": "服装商品图预算算例",
+    "photos": "待生成图片数（每张生成一次）",
+    "purchase": "推荐购买组合",
+    "included": "包含生成次数",
+    "total": "合计（美元，税前）",
+    "note": "以下按每张图片生成一次 Standard 计算。重做需要另计次数，生成次数不等于可直接上架的合格图片数。请在同一账号分别购买各套餐，余额可叠加；每次购买保留各自的到期时间。"
+  }
+}

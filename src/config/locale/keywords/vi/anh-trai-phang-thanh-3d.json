@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "title": "Biến ảnh quần áo trải phẳng thành ảnh 3D bằng AI",
+    "description": "Biến ảnh quần áo trải phẳng thành ảnh ma-nơ-canh vô hình 3D. AI tạo dáng như đang mặc và vẽ bù cổ áo, lấy họa tiết và chất liệu từ ảnh của bạn."
+  },
+  "anchor": "Biến ảnh trải phẳng thành 3D",
+  "breadcrumb": "Phẳng sang 3D",
+  "h1": "Biến ảnh trải phẳng thành ảnh 3D",
+  "subtitle": "Chỉ có ảnh quần áo trải phẳng? Tải lên, AI sẽ tạo dáng 3D như đang được một cơ thể vô hình mặc, vẽ bù mặt trong cổ áo, trên nền trắng hoặc xám nhạt.",
+  "generate_label": "Tạo ảnh 3D",
+  "sections": [
+    {
+      "title": "Vì sao nên có bản 3D",
+      "paragraphs": [
+        "Ảnh flatlay cho thấy toàn bộ sản phẩm nhưng không cho thấy lúc mặc trông thế nào. Ảnh ma-nơ-canh vô hình cho thấy dáng áo trên người: vai áo, độ rủ, độ sâu cổ áo. Nhiều shop dùng cả hai, lấy ảnh ma-nơ-canh vô hình làm ảnh bìa.",
+        "Chụp ma-nơ-canh vô hình thật cần ma-nơ-canh tháo rời và hai lần chụp cho mỗi sản phẩm. Nếu bạn đã chụp hàng trải phẳng hết rồi, cách này cho bạn hiệu ứng 3D mà không phải chụp lại."
+      ]
+    },
+    {
+      "title": "Cái gì thay đổi, cái gì giữ nguyên",
+      "items": [
+        {
+          "title": "Lấy từ ảnh của bạn",
+          "body": "Màu, họa tiết, logo, chữ, đường may và chất liệu. AI được yêu cầu không thêm hay thiết kế lại chi tiết nào, nhưng chi tiết nhỏ vẫn có thể thay đổi, hãy kiểm tra lại."
+        },
+        {
+          "title": "Do AI vẽ",
+          "body": "Độ phồng 3D và mặt trong cổ áo. Ảnh trải phẳng không có thông tin này nên phải tạo ra."
+        },
+        {
+          "title": "Do bạn chọn",
+          "body": "Nền, tỷ lệ và khoảng trống, giống nhau cho mọi sản phẩm trong shop."
+        }
+      ]
+    },
+    {
+      "title": "Chỗ nào AI phải đoán nhiều nhất",
+      "paragraphs": [
+        "Ảnh trải phẳng chỉ cho thấy đường viền và mặt trước. Mọi thứ khiến bản 3D trông như đang được mặc đều phải vẽ thêm: độ phồng của thân, độ cong của tay áo, mặt trong cổ sau và cách gấu áo rủ xuống.",
+        "Vì vậy áo thun, áo nỉ và đồ len, vốn có dáng đơn giản và vải mềm, cho kết quả ổn định nhất. Áo vest, áo khoác có đệm vai hay váy ôm phụ thuộc vào đường cắt mà ảnh phẳng không thể hiện được. Với những món này, ảnh mặc trên ma-nơ-canh hoặc treo móc sẽ cho kết quả sát thật hơn nhiều, và bạn tải lên ngay trong cùng công cụ."
+      ]
+    },
+    {
+      "title": "Ảnh trải phẳng nào cho kết quả tốt",
+      "steps": [
+        {
+          "title": "Phẳng và cân đối",
+          "body": "Trải sản phẩm không nếp nhăn, tay áo duỗi thẳng hoặc để dọc hai bên, chụp thẳng từ trên xuống."
+        },
+        {
+          "title": "Mặt nền trơn",
+          "body": "Mặt nền sáng, trơn và khác màu sản phẩm. Tránh ga giường hoa văn và sàn nhà nhiều vân."
+        },
+        {
+          "title": "Áo cho kết quả tốt nhất",
+          "body": "Áo thun, sơ mi, áo len và hoodie có dáng đơn giản nhất để tạo 3D. Đồ ôm sát hoặc kiểu dáng lạ cần kiểm tra kỹ."
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Dáng 3D có đúng như khi mặc thật không?",
+        "answer": "Đó là một dáng chân thực, không phải số đo. AI không biết chính xác sản phẩm của bạn rủ thế nào, nên hãy so với hàng thật trước khi đăng."
+      },
+      {
+        "question": "Họa tiết có bị mờ không?",
+        "answer": "Họa tiết lấy từ ảnh của bạn. Ảnh flatlay sắc nét, cạnh ngắn ít nhất 800 px sẽ cho họa tiết sắc nét nhất."
+      },
+      {
+        "question": "Ảnh trải phẳng mặt sau có làm ảnh mặt sau được không?",
+        "answer": "Được. Chọn Mặt sau ở mục “Mặt nào của sản phẩm?”. Ảnh mặt sau không vẽ phần cổ trong."
+      },
+      {
+        "question": "Giá bao nhiêu?",
+        "answer": "Chế độ Tiêu chuẩn dùng 2 tín dụng mỗi lần tạo. Tác vụ thất bại được hoàn tín dụng; mỗi phiên bản mới dùng thêm 2 tín dụng. Các gói được thanh toán một lần."
+      }
+    ]
+  },
+  "related_title": "Cách dùng khác"
+}

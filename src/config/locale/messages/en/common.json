@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "title": "PFPHive",
+    "description": "Free anime pfps, aesthetic pfps, matching pfps and Discord banners — original art, sized for Discord, Instagram and TikTok, plus a free PFP maker and an AI pfp generator."
+  },
+  "sign": {
+    "sign_in_title": "Sign In",
+    "sign_in_description": "Welcome back. Your credits and AI images are waiting.",
+    "sign_up_title": "Sign Up",
+    "sign_up_description": "Free account: 2 AI pfp generations after you verify your email.",
+    "email_title": "Email",
+    "email_placeholder": "Input your email here",
+    "password_title": "Password",
+    "password_placeholder": "Input your password here",
+    "forgot_password": "Forgot password?",
+    "or": "Or",
+    "continue": "Continue",
+    "no_account": "Don't have an account?",
+    "already_have_account": "Already have an account?",
+    "email_sign_in": "Sign in with Email",
+    "google_sign_in_title": "Sign in with Google",
+    "github_sign_in_title": "Sign in with GitHub",
+    "close_title": "Close",
+    "cancel_title": "Cancel",
+    "sign_out_title": "Sign Out",
+    "billing_title": "Billing",
+    "name_title": "Name",
+    "name_placeholder": "Input your name here",
+    "email_verification_hint": "Use an email address you can access. You must verify your email after signing up.",
+    "admin_title": "Admin System",
+    "credits_title": "Credits: {credits}",
+    "verification_delivery_failed": "We couldn’t send the verification email. Try Resend verification email.",
+    "verify_email_sent": "Verification email sent. Please check your inbox.",
+    "verify_email_required": "Please verify your email address before signing in.",
+    "resend_verification": "Resend verification email",
+    "resend_verification_sent": "Verification email resent. Please check your inbox.",
+    "verify_email_page_title": "Check your email",
+    "verify_email_page_description": "To continue, click the link sent to",
+    "verify_email_continue": "Continue",
+    "verify_email_tip": "After verifying, click “Continue”.",
+    "verify_email_not_verified_yet": "Not verified yet. Please click the link in your email first.",
+    "verify_email_account_mismatch": "Signed in as {current}. This page is waiting for {expected}.",
+    "resend_verification_countdown": "Resend verification email ({seconds}s)",
+    "resend_verification_wait": "Please wait {seconds}s before resending.",
+    "back_to_sign_in": "Back to Sign In",
+    "remember_me": "Remember me",
+    "popup_blocked": "Popup blocked. Trying redirect...",
+    "sign_in_failed": "Sign in failed",
+    "trial_note": "New accounts can try 1 Standard image ([[trialCredits]] trial credits). Watermarked preview; unlock one image for [[unlockPrice]] via PayPal.",
+    "admin_sign_in_title": "Administrator sign in",
+    "admin_sign_in_description": "Use your existing administrator email and password.",
+    "admin_sign_in_failed": "Check your email, password and administrator access, then try again.",
+    "admin_rate_limited": "Too many attempts. Wait a minute, then try again."
+  },
+  "payment": {
+    "choose_payment_method": "Choose Payment Method",
+    "choose_payment_method_description": "",
+    "cancel_title": "Cancel",
+    "unavailable": "No payment method is available for this plan.",
+    "monthly_waffo_only": "Monthly plans are available through Waffo only."
+  },
+  "locale_detector": {
+    "title": "We detected your browser language is {locale}. Switch to it?",
+    "switch_to": "Switch to {locale}"
+  },
+  "toast": {
+    "profile_updated": "Profile updated",
+    "apikey_updated": "API Key updated",
+    "apikey_deleted": "API Key deleted",
+    "apikey_created": "API Key created",
+    "subscription_canceled": "Subscription canceled",
+    "copied": "Copied"
+  },
+  "uploader": {
+    "upload": "Upload",
+    "max": "Max {size}MB",
+    "uploading": "Uploading...",
+    "failed": "Upload failed",
+    "replace": "Upload a new image to replace"
+  },
+  "payment_result": {
+    "pending": {
+      "title": "Payment processing",
+      "description": "We are waiting for the payment provider to confirm your order. Credits appear only after confirmation."
+    },
+    "paid": {
+      "title": "Payment confirmed",
+      "description": "Your payment is confirmed and the credits have been added to your account."
+    },
+    "failed": {
+      "title": "Payment unsuccessful",
+      "description": "This order has not been paid. Check your orders before starting another purchase."
+    },
+    "refunded": {
+      "title": "Payment refunded",
+      "description": "The payment has been refunded. Check your credit balance for the updated amount."
+    },
+    "manual_review": {
+      "title": "Order needs review",
+      "description": "This order needs a manual review. Contact us with your order number."
+    },
+    "error": {
+      "title": "Unable to verify payment",
+      "description": "We could not check this order. This does not mean your payment failed. Please check again."
+    },
+    "auth": {
+      "title": "Sign in to check your order",
+      "description": "Your session has expired. Sign in to the account used for this purchase."
+    },
+    "still_pending": "Confirmation is taking longer. You can check again or return to your orders later.",
+    "order": "Order",
+    "amount": "Order amount",
+    "credits": "Credits added",
+    "retry": "Check again",
+    "sign_in": "Sign in",
+    "balance": "View balance",
+    "orders": "View orders",
+    "contact": "Contact support",
+    "invalid_order": "Invalid order number.",
+    "image_unlocked": "Your original image is unlocked. Download it without a watermark; no new generation credits are included.",
+    "download_image": "Open image",
+    "back_photo": "Back to your photo",
+    "credited": "Your credits have been added."
+  },
+  "purchase": {
+    "starter": "Buy 10 images · [[pack1Price]]",
+    "locked": "Available after purchase",
+    "taxes": "Prices are in US dollars, before applicable taxes. Any applicable tax and the final total are shown at checkout. Credits are added after payment is confirmed.",
+    "summary": "{price} · {credits} credits · Standard uses [[standardCredits]] credits per image. Taxes shown at checkout.",
+    "single_summary": "{price} · 1 existing image · no generation credits"
+  },
+  "password_reset": {
+    "title": "Forgot password?",
+    "reset": "Reset password",
+    "email": "Email address",
+    "password": "New password (8–128 characters)",
+    "send": "Send reset link",
+    "sent": "If this email is registered, you will receive instructions shortly.",
+    "success": "Password updated. Sign in with your new password.",
+    "invalid": "This link is invalid or has expired. Request a new one.",
+    "retry": "Please wait a moment and try again.",
+    "unavailable": "Password recovery is currently unavailable.",
+    "sign_in": "Back to sign in",
+    "email_body": "Use this link within one hour to reset your password. It can only be used once.",
+    "google_only": "This account uses Google sign-in. Please sign in with Google; no password was created.",
+    "ignore": "If you did not request this email, you can ignore it."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "base": "http://localhost:3314",
+  "signup": true,
+  "emailMock": true,
+  "verification": true,
+  "logout": true,
+  "resetFromLoggedLink": true,
+  "newPasswordLogin": true,
+  "oldSessionRevoked": true,
+  "reuseRejected": true,
+  "enumerationResponseIdentical": true
+}

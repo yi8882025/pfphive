@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "title": "Flat Lay to Ghost Mannequin: Make 3D Clothing Photos With AI",
+    "description": "Turn flat lay clothing photos into ghost mannequin product images with AI. See inputs, credit use, examples and garment-detail checks before publishing."
+  },
+  "anchor": "Flat lay to ghost mannequin",
+  "breadcrumb": "Flat lay to 3D",
+  "h1": "Turn Flat Lay Photos Into Ghost Mannequin Images",
+  "subtitle": "Only have photos of your clothes laid flat? Upload one and the AI gives the garment a worn, 3D shape with an inner neck, as if it were on an invisible body, on a white or light gray background.",
+  "generate_label": "Make it 3D",
+  "sections": [
+    {
+      "title": "From your flat lay to a product image",
+      "steps": [
+        {
+          "title": "Upload your garment",
+          "body": "Sign in with email or Google and upload one clear flat lay photo. New accounts can try [[trialImages]] Standard image with a watermarked preview; trial credits require a verified account email."
+        },
+        {
+          "title": "Choose your output",
+          "body": "Keep Flat lay selected as the input. Choose the view, background, aspect ratio and padding. Use single-item processing to add collar or another-angle reference photos."
+        },
+        {
+          "title": "Generate and inspect",
+          "body": "Compare the generated photo with your source image and actual garment. A new version uses credits again; failed generations return the charge."
+        },
+        {
+          "title": "Download for your store",
+          "body": "Download the JPG after checking the details. Keep the original photograph and add detail shots to your listing when needed."
+        }
+      ]
+    },
+    {
+      "title": "Why Sellers Want the 3D Version",
+      "paragraphs": [
+        "A flat lay shows the outline of a garment from above. A ghost mannequin image gives it a generated worn presentation, with volume around the shoulders, sleeves and neckline. That shape can differ from the actual garment; it does not show measured fit.",
+        "Shooting a real ghost mannequin needs a mannequin with removable parts and two photos per garment. If you've already shot your stock flat, this gets you the 3D look without a reshoot."
+      ]
+    },
+    {
+      "title": "What Changes and What Doesn't",
+      "items": [
+        {
+          "title": "Taken from your photo as a reference",
+          "body": "Color, print, logo, text, stitching and texture are taken from your photo. The AI is told not to add or redesign any detail, but small details can still change, so check them. Colors, prints, lettering and texture may change because the whole image is regenerated."
+        },
+        {
+          "title": "Drawn by AI",
+          "body": "The 3D volume and the inside of the neck. A flat photo doesn't contain this information, so it's generated."
+        },
+        {
+          "title": "Set by you",
+          "body": "The background, aspect ratio and padding, the same for every product in your catalog."
+        }
+      ]
+    },
+    {
+      "title": "Where the AI Has the Most to Guess",
+      "paragraphs": [
+        "A flat photo shows the outline and the front of the garment. Everything that makes the 3D version look worn has to be drawn: the volume of the body, how the sleeves curve forward, the inside of the back neck and how the hem falls.",
+        "Simple tops have fewer hidden structural details to infer than tailored pieces. Blazers, structured coats and fitted dresses depend on shape that a flat photo cannot show. A mannequin or hanger photograph can provide additional visible shape; compare every generated result with the actual garment."
+      ]
+    },
+    {
+      "title": "Flat Lays That Convert Well",
+      "steps": [
+        {
+          "title": "Smooth and symmetrical",
+          "body": "Lay the garment flat with no folds, sleeves straight out or along the sides, and shoot from directly above."
+        },
+        {
+          "title": "Plain surface",
+          "body": "A light, plain surface that contrasts with the garment. Avoid patterned bedding and busy floors."
+        },
+        {
+          "title": "Tops work best",
+          "body": "T-shirts, shirts, sweaters and hoodies have the simplest shapes to turn 3D. Check fitted or unusual cuts carefully."
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Flat Lay to Ghost Mannequin FAQ",
+    "items": [
+      {
+        "question": "Is the 3D shape accurate to how my garment fits?",
+        "answer": "It's a realistic shape, not a measurement. The AI can't know exactly how your garment drapes, so compare the result with the real piece before you publish it."
+      },
+      {
+        "question": "Will the print stay sharp?",
+        "answer": "Start with a sharp, evenly lit photo. The AI is instructed to preserve the print, but lettering, logos and fine texture can change. Compare the result at full resolution with the original and actual garment."
+      },
+      {
+        "question": "Can I make a back view from a flat lay of the back?",
+        "answer": "Yes. Choose Back under \"Which side of the garment?\". No inner neck is added to back views."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "Standard uses 2 credits per generation. Failed generations return their credits; creating another version uses another 2 credits. Credit packs are one-time purchases."
+      }
+    ]
+  },
+  "related_title": "More ways to use it",
+  "overview": {
+    "title": "Can a flat lay become a ghost mannequin photo?",
+    "answer": "Yes. Ghost Mannequin Tool takes an existing flat lay clothing photo and generates a worn shape on a white or light gray background. The volume and hidden neckline are inferred by AI; the result is a product image, not a measurement of fit.",
+    "facts": [
+      {
+        "title": "Start with",
+        "body": "One garment, fully visible, photographed from above in even light. Use a photo you own or have permission to edit."
+      },
+      {
+        "title": "Get",
+        "body": "A JPG with a 2048 px short edge, in 1:1, 4:5 or 3:4. Choose framing and background before generation."
+      },
+      {
+        "title": "Check before publishing",
+        "body": "Compare color, print, seams, buttons, labels and shape against the actual garment. Small details and hidden areas can change."
+      }
+    ],
+    "links": [
+      {
+        "title": "Compare the examples below",
+        "href": "#sample-evidence"
+      },
+      {
+        "title": "See current pricing",
+        "href": "/pricing"
+      },
+      {
+        "title": "Use the Shopify workflow",
+        "href": "/shopify-clothing-photos"
+      }
+    ]
+  },
+  "evidence": {
+    "title": "What these examples can tell you",
+    "paragraphs": [
+      "Compare the flat lay originals with the ghost mannequin results. Open each image to inspect the neckline, print, fabric and shape.",
+      "For your own product, compare the original and result at full size beside the actual garment. Check the print, color, seams, buttons, labels and outline. Use an additional collar photo in single-item processing when that detail matters; hidden areas are still generated."
+    ],
+    "links": [
+      {
+        "title": "Inspect all original/result pairs",
+        "href": "/examples"
+      },
+      {
+        "title": "Prepare a clearer flat lay photo",
+        "href": "/guides/how-to-shoot-clothing-flat-lay"
+      }
+    ]
+  }
+}

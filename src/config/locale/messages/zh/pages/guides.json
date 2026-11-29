@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "title": "服装商品图指南",
+    "description": "服装商品图拍摄与制作指南：比较隐形模特和平铺效果，了解原图准备、参考照片、摄影成本和各平台图片要求，以及发布前要逐项核对的实物细节。"
+  },
+  "h1": "服装商品图指南",
+  "intro": "从原图拍摄、风格选择到平台要求，把店铺图片准备好。",
+  "read": "阅读指南",
+  "breadcrumb": "指南",
+  "updated": "最后更新：",
+  "more": "更多指南",
+  "related": "相关用途页面",
+  "tools": {
+    "ghost": "试用隐形模特工具",
+    "flatlay": "试用平铺工具"
+  },
+  "items": {
+    "ghost-mannequin-vs-flat-lay": {
+      "title": "隐形模特还是平铺：服装商品图怎么选",
+      "ctaTitle": "用现有照片制作两种效果",
+      "ctaBody": "上传一件衣服的照片，用相同背景、比例和留白生成隐形模特或平铺图。"
+    },
+    "how-to-photograph-clothes-for-ghost-mannequin": {
+      "title": "隐形模特原图怎么拍：服装拍摄指南",
+      "ctaTitle": "准备好试试你的照片了吗？",
+      "ctaBody": "上传人台、衣架、平铺或真人穿着照片，把生成的隐形模特图与原图对照。"
+    },
+    "clothing-product-photo-requirements": {
+      "title": "Shopify、Etsy、Amazon 服装商品图要求",
+      "ctaTitle": "按店铺需要的尺寸导出",
+      "ctaBody": "统一背景、比例和留白，生成整套目录一致的 2048 px 图片。"
+    },
+    "how-to-shoot-clothing-flat-lay": {
+      "title": "在家拍服装平铺图：手机拍摄指南",
+      "ctaTitle": "衣服摊不平？",
+      "ctaBody": "上传人台、衣架或真人穿着照片，在干净背景上生成俯视平铺图。"
+    },
+    "clothing-product-photography-cost": {
+      "title": "服装商品摄影要多少钱？",
+      "ctaTitle": "先试试自己的照片",
+      "ctaBody": "上传人台、衣架、平铺或真人穿着照片，先看隐形模特效果，再决定是否安排拍摄。"
+    }
+  }
+}

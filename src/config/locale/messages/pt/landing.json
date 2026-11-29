@@ -1,0 +1,192 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "",
+        "width": 512,
+        "height": 512
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Manequim invisível",
+          "url": "/ghost-mannequin"
+        },
+        {
+          "title": "Flat lay",
+          "url": "/flat-lay"
+        },
+        {
+          "title": "Preços",
+          "url": "/pricing"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "Minhas imagens",
+          "url": "/my-images",
+          "icon": "Images"
+        },
+        {
+          "title": "Cobrança",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "use_cases_title": "Para quem vende",
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "",
+      "description": "Fotos de produto com manequim invisível e flat lay a partir das fotos de roupa que você já tem.",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "",
+        "width": 512,
+        "height": 512
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Ferramentas",
+          "children": [
+            {
+              "title": "Manequim invisível",
+              "url": "/ghost-mannequin"
+            },
+            {
+              "title": "Flat lay",
+              "url": "/flat-lay"
+            },
+            {
+              "title": "Preços",
+              "url": "/pricing"
+            }
+          ]
+        },
+        {
+          "title": "Empresa",
+          "children": [
+            {
+              "title": "Sobre nós",
+              "url": "/about"
+            },
+            {
+              "title": "Contato",
+              "url": "/contact"
+            },
+            {
+              "title": "Privacidade",
+              "url": "/privacy-policy"
+            },
+            {
+              "title": "Termos",
+              "url": "/terms-of-service"
+            },
+            {
+              "title": "Política de uso aceitável",
+              "url": "/acceptable-use-policy"
+            }
+          ]
+        }
+      ]
+    },
+    "copyright": "Todos os direitos reservados."
+  },
+  "skip": "Pular para o conteúdo",
+  "menu_open": "Abrir menu",
+  "menu_close": "Fechar menu",
+  "nav": {
+    "tools": "Ferramentas",
+    "use_cases": "Casos de uso",
+    "examples": "Exemplos",
+    "guides": "Guias",
+    "pricing": "Preços",
+    "by_problem": "Pela sua foto",
+    "by_platform": "Por onde você vende",
+    "by_task": "Comece pela tarefa",
+    "all_use_cases": "Todos os casos de uso",
+    "all_examples": "Todos os exemplos",
+    "ghost_desc": "Foto no manequim, cabide ou flat lay vira foto com manequim invisível",
+    "flat_desc": "Foto no manequim, cabide ou vestida vira flat lay visto de cima",
+    "solutions": "Soluções",
+    "learn": "Aprender",
+    "all_guides": "Todos os guias",
+    "recolor": "Trocar cor de roupa",
+    "recolor_desc": "Uma imagem de produto em até seis cores novas, uma por cor",
+    "onmodel": "Modelo com IA",
+    "onmodel_desc": "Vista uma peça em modelos mulheres, homens, plus size ou crianças"
+  },
+  "hub": {
+    "home": {
+      "use_cases": {
+        "title": "Comece pela sua foto ou pela sua loja",
+        "intro": "Escolha o problema que quer resolver ou o marketplace onde vende.",
+        "all": "Todos os casos de uso"
+      },
+      "all_examples": "Ver todos os exemplos",
+      "guides": {
+        "title": "Guias",
+        "all": "Todos os guias"
+      },
+      "sized_for": "Prontas para",
+      "showcase": {
+        "title": "Arraste para comparar. Sem retoques.",
+        "intro": "Três peças, três tipos de foto: no cabide, estendida e no manequim. Arraste o divisor para ver a original e o resultado sem retoque.",
+        "drag": "Compare a original e o resultado de: {garment}",
+        "changed": "O que mudou"
+      }
+    },
+    "tool": {
+      "use_cases": "Casos de uso desta ferramenta",
+      "all_examples": "Ver todos os exemplos",
+      "sample_note": "Compare a foto original e o resultado: gola, estampa e tecido."
+    }
+  },
+  "conversion": {
+    "title": "Para pequenas lojas de roupas",
+    "start_title": "Tem uma foto de roupa parecida?",
+    "start_note": "Experimente com a sua peça. Uma foto principal nítida é suficiente; fotos da gola ou de outro ângulo são opcionais.",
+    "try": "Teste a sua foto",
+    "benefits": [
+      {
+        "title": "Use as fotos que você já tem",
+        "body": "Comece com uma foto nítida da peça no cabide, no manequim ou deitada. Fotos de referência opcionais ajudam com detalhes ocultos."
+      },
+      {
+        "title": "Uma peça ou um lote pequeno",
+        "body": "Teste primeiro uma peça e depois processe até 10 fotos com os mesmos ajustes. Confira cada resultado antes de publicar."
+      },
+      {
+        "title": "Compre quando precisar de mais",
+        "body": "Comece com [[pack1Images]] gerações Standard por [[pack1Price]]. Pagamento único, sem renovação automática; créditos válidos por [[pack1Days]] dias. Novas versões consomem créditos."
+      }
+    ],
+    "detail_title": "Veja os detalhes antes de decidir",
+    "detail_note": "Compare a foto original e o resultado: gola, estampa e tecido.",
+    "detail_labels": [
+      "Gola",
+      "Estampa",
+      "Tecido"
+    ],
+    "open": "Comparar detalhes"
+  }
+}

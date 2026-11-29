@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-26",
+  "scope": "Existing English task pages; no new routes or ChatGPT recommendation sampling.",
+  "pages": [
+    "/remove-hanger-from-photo",
+    "/remove-person-from-clothing-photo",
+    "/flat-lay"
+  ],
+  "research": [
+    {
+      "site": "Photoroom",
+      "urls": [
+        "https://www.photoroom.com/tools/flat-lay",
+        "https://www.photoroom.com/tools/ghost-mannequin",
+        "https://help.photoroom.com/en/articles/12380955-how-to-use-flat-lay",
+        "https://www.photoroom.com/pricing"
+      ],
+      "findings": "Separate flat-lay and dimensional outputs; explicit hanger/mannequin/model inputs; creation CTA and ghost-tool preset. Pricing captured: Pro $7.50/month billed yearly, 8000 AI credits; no inferred task cost."
+    },
+    {
+      "site": "Pixelcut",
+      "urls": [
+        "https://www.pixelcut.ai/ai-product-photography/flat-lay",
+        "https://www.pixelcut.ai/pricing"
+      ],
+      "findings": "General product top-down scenes and props, Product Studio CTA. Pro $8/month billed yearly, 600 credits/month. This does not establish clothing-detail fidelity."
+    }
+  ],
+  "evidence": "12 desktop/mobile read-only states: 3 competitor task pages and 3 existing own pages, at 1440/375. All HTTP 200. Research screenshots and page text retained outside the repo. Some competitor media did not load; no claims about their output quality or completed checkout.",
+  "changes": [
+    "Added shortcuts to existing examples, cost explanations and the matching output workflow.",
+    "Hanger removal explicitly generates a dimensional ghost mannequin; flat-lay alternative uses existing Hanger URL preset.",
+    "Flat-lay hanger guidance now returns to the flat-lay tool instead of a ghost-output page. Existing example headings name the task.",
+    "Worn-photo page explains occlusion reconstruction, trial/watermark/unlock costs and generation credits.",
+    "Removed absolute label/person guarantees; corrected Google sign-in and existing Back view facts.",
+    "Fixed pre-existing 320px header and progress-step overflow without shrinking image areas."
+  ],
+  "preserved": [
+    "Routes, page Title/H1/description and canonical logic",
+    "All existing cases, images and videos",
+    "Generation, payment and account behavior"
+  ],
+  "validation": {
+    "build": "Node 24.19.0, Next 16.0.7 production webpack build passed",
+    "types": "tsc --noEmit passed",
+    "browser": "19 passing checks: three pages at 320/375/414/768/1440 plus four shared/locale regressions.",
+    "assertions": [
+      "No horizontal overflow",
+      "Visible anchor destinations and loaded cases",
+      "44px shortcut targets",
+      "Uploaded photo retained through same-page navigation",
+      "Hanger alternative selects Hanger",
+      "No browser page errors",
+      "No generation/payment calls"
+    ],
+    "integrity": "Unchanged metadata/H1/assets/routes; FAQ JSON-LD matches visible FAQ.",
+    "limits": "Chromium mobile emulation and controlled local API responses; no live generation, payment, indexing or recommendation tests."
+  },
+  "release": {
+    "status": "LOCAL_ONLY_NOT_DEPLOYED",
+    "main": "cde49f08a6a4731adb93993a1dec06067e4a03c8",
+    "dependency": "Retains unmerged PR94 factual corrections at 82cab51, merged with current main. Original dirty repositories untouched.",
+    "patch": "existing-task-pages.patch",
+    "preview": "http://localhost:3246/remove-hanger-from-photo",
+    "next": "Review combined diff including PR94 before any release. This turn did not push, merge or deploy."
+  },
+  "other_threads": {
+    "GIFBloom": "01a176ed-5fe3-7253-b69b-67cb66ca0a02",
+    "Zombie": "01a176ed-6ef8-7963-a79e-a39585650f16",
+    "GIFSlim": "01a176ed-7d31-79c0-8a4c-af08bff92a68"
+  }
+}

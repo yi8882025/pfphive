@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "title": "Fotos de roupa para Instagram: flat lay para loja no Insta",
+    "description": "Crie fotos de roupa para o Instagram da sua loja: flat lays em linho, madeira ou branco, formato 4:5 para o feed e o mesmo estilo em todas as peças."
+  },
+  "anchor": "Fotos de roupa para Instagram",
+  "breadcrumb": "Instagram",
+  "h1": "Fotos de roupa para o Instagram da sua loja",
+  "subtitle": "Para quem vende pelo Instagram, o feed é a vitrine. Envie uma foto da peça no cabide ou no manequim e receba um flat lay sobre linho, madeira clara ou fundo liso, em 4:5 para ocupar mais tela no celular.",
+  "generate_label": "Criar foto para Instagram",
+  "sections": [
+    {
+      "title": "Um feed com cara de marca",
+      "paragraphs": [
+        "As lojas de roupa que vendem bem no Instagram têm uma coisa em comum: a grade do perfil é organizada. A mesma luz, o mesmo fundo e a peça sempre do mesmo tamanho fazem uma loja pequena parecer uma marca.",
+        "Com fotos tiradas em casa isso é difícil: a luz muda todo dia e cada peça fica de um jeito. Aqui você escolhe o estilo uma vez e todas as peças saem iguais."
+      ]
+    },
+    {
+      "title": "Configurações recomendadas",
+      "items": [
+        {
+          "title": "Formato 4:5",
+          "body": "O formato vertical ocupa mais espaço no celular do que o quadrado. Sai em 2048 × 2560."
+        },
+        {
+          "title": "Linho ou madeira clara",
+          "body": "Dão um ar natural que combina com moda sustentável, linho, algodão, moda praia e infantil. Para um estilo minimalista, branco ou cinza-claro."
+        },
+        {
+          "title": "Sombra suave",
+          "body": "Uma sombra leve sob a peça faz o flat lay parecer uma foto real sobre a superfície."
+        }
+      ]
+    },
+    {
+      "title": "Do feed para a venda",
+      "steps": [
+        {
+          "title": "Post",
+          "body": "O flat lay como primeira imagem do carrossel, depois detalhes do tecido e, se tiver, uma foto da peça vestida."
+        },
+        {
+          "title": "Catálogo",
+          "body": "Use as mesmas imagens no catálogo do Instagram Shopping e na sua Nuvemshop, para tudo ficar com a mesma cara."
+        },
+        {
+          "title": "Stories e anúncios",
+          "body": "Nos stories e anúncios, o fundo cinza-claro combina bem com as cores da marca; no branco, a peça se encaixa em qualquer modelo claro."
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Posso usar as imagens em anúncios no Instagram?",
+        "answer": "Pode, desde que tenha os direitos da foto original. Confira antes se o resultado bate com a peça."
+      },
+      {
+        "question": "E as partes que não aparecem na minha foto?",
+        "answer": "São desenhadas pela IA, como a parte de trás das mangas. Confira o resultado antes de postar."
+      },
+      {
+        "question": "Consigo fazer várias peças no mesmo estilo?",
+        "answer": "Sim. A ferramenta lembra o fundo, a proporção, a margem e a sombra que você escolheu."
+      },
+      {
+        "question": "Precisa pagar assinatura?",
+        "answer": "Não. Você compra créditos uma vez, cada imagem usa 1 e imagens com falha não custam nada."
+      }
+    ]
+  },
+  "related_title": "Outras formas de usar",
+  "task_navigation": {
+    "label": "Escolha a foto de partida",
+    "links": [
+      {
+        "title": "Ver os exemplos",
+        "href": "#task-examples"
+      },
+      {
+        "title": "Tenho foto no cabide",
+        "href": "/remover-cabide-foto-roupa#garment-upload"
+      },
+      {
+        "title": "Tenho foto vestida",
+        "href": "/tirar-pessoa-da-foto-de-roupa#garment-upload"
+      }
+    ]
+  }
+}
