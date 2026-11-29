@@ -6,7 +6,7 @@
  * through the Next image optimizer (which Cloudflare does not cache).
  * Keep VARIANTS in sync with scripts/pfp-thumbs.mjs.
  */
-export const VARIANTS = { pfp: [256, 512], banner: [480, 960] } as const;
+export const VARIANTS = { pfp: [256, 512, 768], banner: [480, 960] } as const;
 
 const BASE = (process.env.NEXT_PUBLIC_PFP_IMAGE_BASE || '').replace(/\/$/, '');
 
