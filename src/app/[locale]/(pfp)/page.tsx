@@ -5,6 +5,7 @@ import { languageAlternates, localizedUrl } from '@/shared/lib/seo';
 import { locales } from '@/config/locale';
 import { getHomeData } from '@/shared/pfp/data';
 import { Home, homeJsonLd } from '@/shared/pfp/Home';
+import { absUrl } from '@/shared/pfp/Inner';
 
 // The home page is translated into every site locale.
 const PAGE_LOCALES = locales;
@@ -20,7 +21,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { absolute: `${t('meta_home_title')} | ${envConfigs.app_name}` },
     description: t('meta_home_description'),
     alternates: { canonical: url, languages: languageAlternates('/', PAGE_LOCALES) },
-    openGraph: { title: t('meta_home_title'), description: t('meta_home_description'), url, siteName: envConfigs.app_name, type: 'website' },
+    openGraph: {
+      title: t('meta_home_title'),
+      description: t('meta_home_description'),
+      url,
+      siteName: envConfigs.app_name,
+      type: 'website',
+      images: [{ url: absUrl('/og.jpg'), width: 1200, height: 630 }],
+    },
+    twitter: { card: 'summary_large_image', title: t('meta_home_title'), description: t('meta_home_description'), images: [absUrl('/og.jpg')] },
   };
 }
 

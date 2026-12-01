@@ -8,6 +8,10 @@ import { absUrl, MIN_INDEX_IMAGES } from '@/shared/pfp/Inner';
 import { localesWithPage, OWN_LOCALES, siteFor } from '@/shared/pfp/site';
 import { TOOL_LOCALES } from '@/shared/pfp/tool-copy';
 
+// Render per request: the Docker build has no database, so a build-time sitemap
+// would list no gallery or image pages (every live count is 0 at build).
+export const dynamic = 'force-dynamic';
+
 /**
  * PFPHive sitemap: the home page in every locale, the English tool and legal
  * pages, and every gallery page (English + each locale's own keyword map)
